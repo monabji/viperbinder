@@ -15,8 +15,10 @@ from __future__ import annotations
 import json
 import os
 import secrets
+import time
 from datetime import datetime, timezone
 from pathlib import Path
+from functools import lru_cache
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException, Query, Request
@@ -55,11 +57,13 @@ def load_json(name: str) -> dict:
     return json.loads(path.read_text())
 
 
+@lru_cache(maxsize=1)
 def atlas() -> dict:
-    # loaded on each request; the file is small and this keeps the container stateless
+    # the export is immutable for the life of a container; cache it
     return load_json("candidates.json")
 
 
+@lru_cache(maxsize=1)
 def matrix() -> dict:
     return load_json("cross_reactivity.json")
 
@@ -98,6 +102,7 @@ class ShortlistOut(BaseModel):
     id: str
     candidate_ids: list[str]
     created_at: str
+    expires_at: int | None = None
     storage: Literal["dynamodb", "memory"]
 
 
@@ -211,7 +216,9 @@ def create_shortlist(payload: ShortlistIn) -> ShortlistOut:
         raise HTTPException(status_code=422, detail=f"unknown candidate ids: {unknown}")
     sid = secrets.token_urlsafe(8)
     created = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    record = {"id": sid, "candidate_ids": payload.candidate_ids, "created_at": created}
+    expires = int(time.time()) + 30 * 86400  # DynamoDB TTL: 30 days
+    record = {"id": sid, "candidate_ids": payload.candidate_ids, "created_at": created,
+              "expires_at": expires}
     table = ddb_table()
     if table is not None:
         table.put_item(Item=record)

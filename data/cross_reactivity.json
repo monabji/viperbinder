@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-11-29T08:22:08Z",
+  "generated_utc": "2026-11-29T08:38:55Z",
   "columns": [
     {
       "id": "daboia_pla2",
@@ -41,6 +41,21 @@
       "id": "daboia_rvvv",
       "label": "Factor V activator RVV-V gamma",
       "target": false
+    },
+    {
+      "id": "daboia_pla2_isoform",
+      "label": "Phospholipase A2 isoform (C49 monomer)",
+      "target": false
+    },
+    {
+      "id": "bothrops_pla2",
+      "label": "Lys49 phospholipase A2",
+      "target": false
+    },
+    {
+      "id": "crotalus_pla2",
+      "label": "Dimeric phospholipase A2",
+      "target": false
     }
   ],
   "threshold": 0.6,
@@ -53,12 +68,15 @@
       "scores": {
         "daboia_pla2": 0.4443,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.2035,
-        "gramineus_pla2": 0.1956,
-        "gramineus_disintegrin": 0.0598,
-        "daboia_pla2_siamensis": 0.3608,
-        "echis_echistatin": 0.0101,
-        "daboia_rvvv": 0.0
+        "echis_pla2": 0.4443,
+        "gramineus_pla2": 0.3631,
+        "gramineus_disintegrin": 0.0,
+        "daboia_pla2_siamensis": 0.4443,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.4443,
+        "bothrops_pla2": 0.3325,
+        "crotalus_pla2": 0.3432
       }
     },
     {
@@ -71,37 +89,62 @@
         "gramineus_disintegrin": 0.3134,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-003",
       "scores": {
-        "daboia_pla2": 0.0303,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.3508,
-        "echis_pla2": 0.0164,
-        "gramineus_pla2": 0.0921,
-        "gramineus_disintegrin": 0.0899,
+        "echis_pla2": 0.0,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0911,
-        "daboia_rvvv": 0.0762
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-004",
       "scores": {
-        "daboia_pla2": 0.0,
+        "daboia_pla2": 0.1509,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.2426,
-        "gramineus_pla2": 0.2108,
+        "echis_pla2": 0.1353,
+        "gramineus_pla2": 0.1331,
         "gramineus_disintegrin": 0.0,
-        "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.031,
-        "daboia_rvvv": 0.0
+        "daboia_pla2_siamensis": 0.1407,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.1509,
+        "bothrops_pla2": 0.1177,
+        "crotalus_pla2": 0.1422
       }
     },
     {
       "candidate_id": "VB-005",
+      "scores": {
+        "daboia_pla2": 0.1775,
+        "echis_ecarin": 0.0,
+        "echis_pla2": 0.1248,
+        "gramineus_pla2": 0.1675,
+        "gramineus_disintegrin": 0.0,
+        "daboia_pla2_siamensis": 0.1204,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.1775,
+        "bothrops_pla2": 0.1081,
+        "crotalus_pla2": 0.1775
+      }
+    },
+    {
+      "candidate_id": "VB-006",
       "scores": {
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
@@ -109,21 +152,11 @@
         "gramineus_pla2": 0.0,
         "gramineus_disintegrin": 0.1412,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0246,
-        "daboia_rvvv": 0.0
-      }
-    },
-    {
-      "candidate_id": "VB-006",
-      "scores": {
-        "daboia_pla2": 0.0111,
-        "echis_ecarin": 0.0,
-        "echis_pla2": 0.0,
-        "gramineus_pla2": 0.1211,
-        "gramineus_disintegrin": 0.1736,
-        "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.1412,
-        "daboia_rvvv": 0.1436
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -133,10 +166,13 @@
         "echis_ecarin": 0.2585,
         "echis_pla2": 0.0,
         "gramineus_pla2": 0.0,
-        "gramineus_disintegrin": 0.0718,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0391,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -145,50 +181,62 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.2882,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.0833,
+        "gramineus_pla2": 0.0,
         "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0876,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-009",
       "scores": {
-        "daboia_pla2": 0.1291,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.2773,
-        "gramineus_pla2": 0.1378,
-        "gramineus_disintegrin": 0.0067,
+        "echis_pla2": 0.2426,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0207,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-010",
       "scores": {
-        "daboia_pla2": 0.2713,
+        "daboia_pla2": 0.2851,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.0306,
-        "gramineus_pla2": 0.0,
+        "echis_pla2": 0.1836,
+        "gramineus_pla2": 0.1641,
         "gramineus_disintegrin": 0.0,
-        "daboia_pla2_siamensis": 0.0027,
-        "echis_echistatin": 0.0144,
-        "daboia_rvvv": 0.0
+        "daboia_pla2_siamensis": 0.203,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.2528,
+        "bothrops_pla2": 0.2225,
+        "crotalus_pla2": 0.2202
       }
     },
     {
       "candidate_id": "VB-011",
       "scores": {
-        "daboia_pla2": 0.0,
+        "daboia_pla2": 0.2713,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.1329,
-        "gramineus_disintegrin": 0.0067,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -197,11 +245,14 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.1415,
-        "gramineus_disintegrin": 0.0472,
+        "gramineus_pla2": 0.1329,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -210,11 +261,14 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.0368,
-        "gramineus_disintegrin": 0.1239,
+        "gramineus_pla2": 0.1415,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0761,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -223,11 +277,14 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.1302,
-        "gramineus_disintegrin": 0.0,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.1239,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0581,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -236,24 +293,30 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.1697,
-        "gramineus_disintegrin": 0.029,
+        "gramineus_pla2": 0.1302,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-016",
       "scores": {
-        "daboia_pla2": 0.0368,
-        "echis_ecarin": 0.1941,
-        "echis_pla2": 0.0055,
-        "gramineus_pla2": 0.0,
-        "gramineus_disintegrin": 0.0552,
+        "daboia_pla2": 0.0,
+        "echis_ecarin": 0.0,
+        "echis_pla2": 0.0,
+        "gramineus_pla2": 0.1697,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0809
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -263,23 +326,29 @@
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
         "gramineus_pla2": 0.0,
-        "gramineus_disintegrin": 0.1178,
+        "gramineus_disintegrin": 0.1336,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0991,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-018",
       "scores": {
-        "daboia_pla2": 0.0288,
-        "echis_ecarin": 0.0,
+        "daboia_pla2": 0.0,
+        "echis_ecarin": 0.1538,
         "echis_pla2": 0.0,
         "gramineus_pla2": 0.0,
-        "gramineus_disintegrin": 0.1336,
-        "daboia_pla2_siamensis": 0.0433,
-        "echis_echistatin": 0.0665,
-        "daboia_rvvv": 0.0
+        "gramineus_disintegrin": 0.0,
+        "daboia_pla2_siamensis": 0.0,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -287,103 +356,127 @@
       "scores": {
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.1572,
-        "gramineus_pla2": 0.0962,
-        "gramineus_disintegrin": 0.0554,
+        "echis_pla2": 0.0,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.1245,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0366,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-020",
       "scores": {
-        "daboia_pla2": 0.0197,
-        "echis_ecarin": 0.1538,
-        "echis_pla2": 0.0,
-        "gramineus_pla2": 0.0557,
-        "gramineus_disintegrin": 0.0336,
+        "daboia_pla2": 0.0,
+        "echis_ecarin": 0.0,
+        "echis_pla2": 0.2773,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0091,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-021",
       "scores": {
         "daboia_pla2": 0.0,
-        "echis_ecarin": 0.0,
+        "echis_ecarin": 0.1941,
         "echis_pla2": 0.0,
         "gramineus_pla2": 0.0,
-        "gramineus_disintegrin": 0.1245,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0469,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-022",
       "scores": {
-        "daboia_pla2": 0.2851,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.2382,
-        "gramineus_disintegrin": 0.2011,
-        "daboia_pla2_siamensis": 0.0176,
-        "echis_echistatin": 0.0434,
-        "daboia_rvvv": 0.0
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.1736,
+        "daboia_pla2_siamensis": 0.0,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-023",
       "scores": {
-        "daboia_pla2": 0.1509,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.0841,
-        "gramineus_pla2": 0.048,
-        "gramineus_disintegrin": 0.0235,
+        "echis_pla2": 0.0,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.1178,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0614
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-024",
       "scores": {
-        "daboia_pla2": 0.1775,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.0,
-        "gramineus_pla2": 0.1447,
-        "gramineus_disintegrin": 0.0584,
+        "echis_pla2": 0.0886,
+        "gramineus_pla2": 0.0,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.045,
-        "daboia_rvvv": 0.0648
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-025",
       "scores": {
-        "daboia_pla2": 0.0051,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.0886,
+        "echis_pla2": 0.1572,
         "gramineus_pla2": 0.0,
-        "gramineus_disintegrin": 0.0132,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-026",
       "scores": {
-        "daboia_pla2": 0.0771,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.1999,
-        "gramineus_pla2": 0.0472,
+        "gramineus_pla2": 0.0,
         "gramineus_disintegrin": 0.0,
-        "daboia_pla2_siamensis": 0.046,
-        "echis_echistatin": 0.0712,
-        "daboia_rvvv": 0.0
+        "daboia_pla2_siamensis": 0.0,
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -392,11 +485,14 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.1018,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.0195,
+        "gramineus_pla2": 0.0,
         "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
         "echis_echistatin": 0.0,
-        "daboia_rvvv": 0.0
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -406,10 +502,13 @@
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
         "gramineus_pla2": 0.119,
-        "gramineus_disintegrin": 0.013,
+        "gramineus_disintegrin": 0.0,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0121,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
@@ -418,24 +517,30 @@
         "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
         "echis_pla2": 0.0,
-        "gramineus_pla2": 0.0522,
+        "gramineus_pla2": 0.0,
         "gramineus_disintegrin": 0.0982,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0712,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     },
     {
       "candidate_id": "VB-030",
       "scores": {
-        "daboia_pla2": 0.0057,
+        "daboia_pla2": 0.0,
         "echis_ecarin": 0.0,
-        "echis_pla2": 0.0013,
-        "gramineus_pla2": 0.0198,
+        "echis_pla2": 0.0,
+        "gramineus_pla2": 0.0,
         "gramineus_disintegrin": 0.1199,
         "daboia_pla2_siamensis": 0.0,
-        "echis_echistatin": 0.0913,
-        "daboia_rvvv": 0.0
+        "echis_echistatin": 0.0,
+        "daboia_rvvv": 0.0,
+        "daboia_pla2_isoform": 0.0,
+        "bothrops_pla2": 0.0,
+        "crotalus_pla2": 0.0
       }
     }
   ],
@@ -460,20 +565,20 @@
     },
     {
       "candidate_id": "VB-004",
-      "column_id": "echis_pla2",
-      "value": 0.2426,
+      "column_id": "daboia_pla2",
+      "value": 0.1509,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-005",
-      "column_id": "gramineus_disintegrin",
-      "value": 0.1412,
+      "column_id": "daboia_pla2",
+      "value": 0.1775,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-006",
       "column_id": "gramineus_disintegrin",
-      "value": 0.1736,
+      "value": 0.1412,
       "source": "boltz-2"
     },
     {
@@ -491,103 +596,103 @@
     {
       "candidate_id": "VB-009",
       "column_id": "echis_pla2",
-      "value": 0.2773,
+      "value": 0.2426,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-010",
       "column_id": "daboia_pla2",
-      "value": 0.2713,
+      "value": 0.2851,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-011",
-      "column_id": "gramineus_pla2",
-      "value": 0.1329,
+      "column_id": "daboia_pla2",
+      "value": 0.2713,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-012",
       "column_id": "gramineus_pla2",
-      "value": 0.1415,
+      "value": 0.1329,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-013",
+      "column_id": "gramineus_pla2",
+      "value": 0.1415,
+      "source": "boltz-2"
+    },
+    {
+      "candidate_id": "VB-014",
       "column_id": "gramineus_disintegrin",
       "value": 0.1239,
       "source": "boltz-2"
     },
     {
-      "candidate_id": "VB-014",
+      "candidate_id": "VB-015",
       "column_id": "gramineus_pla2",
       "value": 0.1302,
       "source": "boltz-2"
     },
     {
-      "candidate_id": "VB-015",
+      "candidate_id": "VB-016",
       "column_id": "gramineus_pla2",
       "value": 0.1697,
       "source": "boltz-2"
     },
     {
-      "candidate_id": "VB-016",
-      "column_id": "echis_ecarin",
-      "value": 0.1941,
-      "source": "boltz-2"
-    },
-    {
       "candidate_id": "VB-017",
-      "column_id": "gramineus_disintegrin",
-      "value": 0.1178,
-      "source": "boltz-2"
-    },
-    {
-      "candidate_id": "VB-018",
       "column_id": "gramineus_disintegrin",
       "value": 0.1336,
       "source": "boltz-2"
     },
     {
-      "candidate_id": "VB-019",
-      "column_id": "echis_pla2",
-      "value": 0.1572,
-      "source": "boltz-2"
-    },
-    {
-      "candidate_id": "VB-020",
+      "candidate_id": "VB-018",
       "column_id": "echis_ecarin",
       "value": 0.1538,
       "source": "boltz-2"
     },
     {
-      "candidate_id": "VB-021",
+      "candidate_id": "VB-019",
       "column_id": "gramineus_disintegrin",
       "value": 0.1245,
       "source": "boltz-2"
     },
     {
+      "candidate_id": "VB-020",
+      "column_id": "echis_pla2",
+      "value": 0.2773,
+      "source": "boltz-2"
+    },
+    {
+      "candidate_id": "VB-021",
+      "column_id": "echis_ecarin",
+      "value": 0.1941,
+      "source": "boltz-2"
+    },
+    {
       "candidate_id": "VB-022",
-      "column_id": "daboia_pla2",
-      "value": 0.2851,
+      "column_id": "gramineus_disintegrin",
+      "value": 0.1736,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-023",
-      "column_id": "daboia_pla2",
-      "value": 0.1509,
+      "column_id": "gramineus_disintegrin",
+      "value": 0.1178,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-024",
-      "column_id": "daboia_pla2",
-      "value": 0.1775,
+      "column_id": "echis_pla2",
+      "value": 0.0886,
       "source": "boltz-2"
     },
     {
       "candidate_id": "VB-025",
       "column_id": "echis_pla2",
-      "value": 0.0886,
+      "value": 0.1572,
       "source": "boltz-2"
     },
     {

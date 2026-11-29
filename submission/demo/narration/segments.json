@@ -16,8 +16,8 @@
   },
   {
     "id": "04_app",
-    "text": "Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eight-column cross-reactivity matrix. Each score is component-level: binding, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report.",
-    "seconds": 21.74
+    "text": "Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eleven-column cross-reactivity matrix. Each score is component-level: interface, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report.",
+    "seconds": 22.03
   },
   {
     "id": "05_india",

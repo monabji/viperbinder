@@ -11,17 +11,17 @@ ViperBinder is a ranked atlas of small protein binders against five Indian viper
 Five targets with real structures or labelled AlphaFold models. A surface hotspot set for each. Six stable scaffolds are docked to the hotspots, ProteinMPNN redesigns the interface, and Boltz-2 predicts each complex. Every candidate carries pLDDT, interface confidence, buried area and developability scores.
 
 4
-00:00:59,920 --> 00:01:21,660
-Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eight-column cross-reactivity matrix. Each score is component-level: binding, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report.
+00:00:59,920 --> 00:01:21,950
+Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eleven-column cross-reactivity matrix. Each score is component-level: interface, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report.
 
 5
-00:01:22,460 --> 00:01:39,380
+00:01:22,750 --> 00:01:39,670
 The matrix asks a practical question: if a binder works on one viper toxin, does it recognise its relatives? That is what a field shortlist needs. The candidates are small, cysteine-poor domains that are cheap to express.
 
 6
-00:01:40,180 --> 00:01:57,320
+00:01:40,470 --> 00:01:57,610
 These are computational candidates. None has been synthesised or tested. The predicted interface confidence is low to moderate, and the app says so instead of hiding it. The next step is synthesis and a binding assay.
 
 7
-00:01:58,120 --> 00:02:15,400
+00:01:58,410 --> 00:02:15,690
 ViperBinder is a static site built for S3 and CloudFront, with a FastAPI Lambda for shortlists and filters. The design run is offline and reproducible. ViperBinder: a first shortlist for antivenom research.

@@ -55,6 +55,60 @@
         "file": "structures/daboia_rvvv.pdb",
         "construct": "Chain A, residues 16-245"
       }
+    },
+    {
+      "id": "daboia_pla2_isoform",
+      "name": "Phospholipase A2 isoform (C49 monomer)",
+      "species_id": "daboia_russelii",
+      "species_name": "Daboia russelii",
+      "toxin_family": "Phospholipase A2 (group IIA)",
+      "uniprot": "P59071",
+      "relation": "Second D. russelii PLA2 crystal structure (1Q6V); tests whether the binder tolerates an isoform from the same venom.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1Q6V",
+        "chain": "A",
+        "method": "X-ray diffraction",
+        "resolution_a": 1.86,
+        "file": "structures/daboia_pla2_isoform.pdb",
+        "construct": "Chain A, residues 1-133"
+      }
+    },
+    {
+      "id": "bothrops_pla2",
+      "name": "Lys49 phospholipase A2",
+      "species_id": "bothrops_moojeni",
+      "species_name": "Bothrops moojeni",
+      "toxin_family": "Phospholipase A2 (group IIA, Lys49)",
+      "uniprot": "P0C8M0",
+      "relation": "New World viper PLA2 (1XXS); a distant group IIA homologue used to test the breadth of the interface.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1XXS",
+        "chain": "A",
+        "method": "X-ray diffraction",
+        "resolution_a": 1.8,
+        "file": "structures/bothrops_pla2.pdb",
+        "construct": "Chain A, residues 1-133"
+      }
+    },
+    {
+      "id": "crotalus_pla2",
+      "name": "Dimeric phospholipase A2",
+      "species_id": "crotalus_atrox",
+      "species_name": "Crotalus atrox",
+      "toxin_family": "Phospholipase A2 (group IIA)",
+      "uniprot": "P0C8M1",
+      "relation": "Western diamondback rattlesnake PLA2 (1PP2); a further group IIA homologue for the matrix.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1PP2",
+        "chain": "L",
+        "method": "X-ray diffraction",
+        "resolution_a": 2.5,
+        "file": "structures/crotalus_pla2.pdb",
+        "construct": "Chain L, residues 1-133"
+      }
     }
   ]
 }

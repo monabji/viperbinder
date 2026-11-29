@@ -6,12 +6,12 @@
 
 ## What ships
 
-- A static atlas: target selector, weight sliders, filters, sortable candidate ledger, candidate detail with a 3D predicted complex, sequence, metric cards, eight-column cross-reactivity heatmap, shortlist, share link and printable report.
+- A static atlas: target selector, weight sliders, filters, sortable candidate ledger, candidate detail with a 3D predicted complex, sequence, metric cards, eleven-column cross-reactivity heatmap, shortlist, share link and printable report.
 - 30 ranked candidates across five toxins and three species.
 - A FastAPI service for filters and shortlists, packaged as a Lambda container with a Function URL and a DynamoDB table.
 - The reproducible offline pipeline and the exported data.
 
-## AWS services and why
+## AWS services and why (deployment package)
 
 | Service | Role | Why this service |
 |---|---|---|
@@ -33,7 +33,7 @@ The original plan was RFdiffusion or BoltzGen backbones, ProteinMPNN sequences a
 3. **Docking.** Six cysteine-poor scaffold domains (ubiquitin, GB1, Z domain, SH3, FN3, titin I27) are placed on the hotspot patch by rigid-body surface-pair alignment, spun in the interface plane, translated along the patch normal, and scored on hotspot coverage, contacts, clashes and buried area.
 4. **Sequence design.** ProteinMPNN v_48_020 redesigns surface and interface positions; the buried scaffold core and all cysteines are fixed.
 5. **Folding.** Boltz-2 2.2.1 predicts each complex from sequence in single-sequence mode and reports pLDDT, pTM and ipTM. The predicted complex, not the docked pose, supplies the metrics.
-6. **Scoring.** Binding averages normalised interface confidence, ipTM and interface area. Stability combines pLDDT, ESM-2 pseudo-likelihood, charge and cysteine penalties. Coverage is the fraction of eight homologue columns at or above 0.60. Final = 0.60 binding + 0.25 stability + 0.15 coverage.
+6. **Scoring.** The interface score (field `binding`) averages normalised ipSAE, ipTM and interface area. Stability combines pLDDT, ESM-2 pseudo-likelihood, charge and cysteine penalties. Coverage is the fraction of the homologue columns retaining at least 40% of the measured cognate score (floor 0.08); the absolute 0.60 count is zero in Round 1 and is reported as such. Final = 0.60 binding + 0.25 stability + 0.15 coverage.
 
 ## Data sources
 
@@ -42,7 +42,7 @@ Experimental structures from RCSB PDB (1FB2, 9CLP, 1OZ6, 1OQS, 1RO3, 3S9A); pred
 ## What the build proves
 
 - The whole path — public structures, design, folding, scoring, export, API, static app — runs end to end and is reproducible from the recorded commands and seeds.
-- The candidate records are complete: sequence, seven metrics, three component scores, eight cross-reactivity values, a predicted complex and a method trail.
+- The candidate records are complete: sequence, seven metrics, three component scores, eleven cross-reactivity values, a predicted complex and a method trail.
 - The app is responsive at 390 px, keyboard accessible, and keeps the caveat on every screen.
 
 ## Limitations
@@ -50,7 +50,7 @@ Experimental structures from RCSB PDB (1FB2, 9CLP, 1OZ6, 1OQS, 1RO3, 3S9A); pred
 - **No wet-lab validation.** The candidates are predictions. Nothing was synthesised or assayed.
 - **Low interface confidence.** The current rigid-scaffold designs mostly fall below the strict ipTM ≥ 0.60 floor. They are flagged as low-confidence starting points, not presented as validated binders.
 - **Not RFdiffusion.** The design step is scaffold docking plus ProteinMPNN. De novo backbone generation is the next step, not a claim of this round.
-- **Cross-reactivity is a transfer estimate.** One measured Boltz column per candidate; the other seven columns use homologue superposition and retained contacts. It is not eight independent folding runs.
+- **Cross-reactivity is a transfer estimate.** One measured Boltz column per candidate; the other homologue columns use superposition and retained contacts. It is not an independent folding run for every pair.
 - **Ecarin is a construct.** The catalytic domain (195–410), not the full 616-residue ectodomain.
 - **Two targets are AlphaFold models.** P20476 and P17495 are predictions; they are labelled in the app.
 - **AWS deployment is prepared, not executed.** The build machine had no AWS credentials. `deploy.sh`, `Dockerfile` and the API are tested locally; the live URL must be created by the team leader with account access.

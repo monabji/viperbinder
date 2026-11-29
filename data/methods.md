@@ -48,7 +48,7 @@ Boltz-2 2.2.1, model `boltz2`, sampled on the RTX 5070 Laptop GPU with 50 sampli
 
 All component scores are in [0, 1].
 
-### Binding
+### Interface score (field `binding`)
 
 ```
 binding = ( min(ipSAE / 0.8, 1)
@@ -58,15 +58,17 @@ binding = ( min(ipSAE / 0.8, 1)
 
 `ipSAE` is the published Dunbrack (2025) score with a 10 Å PAE cutoff. It is harsh: when the cross-chain PAE median is about 15 Å, as in most of these predictions, ipSAE is near zero even when ipTM is moderate. Both are shown, and neither is replaced by the other.
 
-`ipSAE` is a PAE-derived interface score computed from the Boltz PAE matrix:
+`ipSAE` is the published Dunbrack (2025) score computed from the Boltz PAE matrix with a 10 Å cutoff:
 
 ```
-d0      = max(1.0, 1.24 * (min(LA, LB) - 15)^(1/3) - 1.8)
 w(i,j)  = 1 / (1 + (PAE(i,j) / d0)^2)
-ipSAE   = max( mean_i max_j w(i,j), mean_j max_i w(i,j) )
+ipSAE(A->B) = max over i in A of mean over j in B with PAE(i,j)<10 of w(i,j)
+d0 = 1.24 * (L - 15)^(1/3) - 1.8   for L >= 27
+d0 = 1.0                            for L < 27
+ipSAE = max(ipSAE(A->B), ipSAE(B->A))
 ```
 
-This is the AlphaFold-style interface TM construction applied to the cross-chain PAE block; it is labelled `ipsae` in the data and “PAE interface” in the app.
+`L` is the number of partner residues with any sub-cutoff PAE. The implementation is `pipeline/ipsae.py`; it is labelled `ipsae` in the data and “PAE interface” in the app.
 
 ### Stability
 
@@ -86,7 +88,7 @@ The PRD defines coverage as the fraction of homologue columns at or above 0.60. 
 
 ```
 threshold = max(0.08, 0.40 * measured_cognate_confidence)
-coverage  = fraction of the seven homologue columns with score >= threshold
+coverage  = fraction of the homologue columns with score >= threshold
 ```
 
 This asks whether a candidate retains at least 40% of its cognate interface score on related toxins. It is a relative breadth measure, not a claim that the homologue complexes pass 0.60. The absolute count (`strict_absolute_coverage_pass`) is reported as 0. This deviation is recorded in `docs/DECISIONS.md`.
@@ -101,7 +103,7 @@ The web app recomputes this from the three component scores when the weight slid
 
 ## 4. Cross-reactivity
 
-The cognate column is the measured Boltz-2 interface confidence `max(ipTM, ipSAE)`. The other seven columns are a homology-transfer estimate, anchored to the measured cognate confidence so that a homologue cannot claim more confidence than the measured target:
+The cognate column is the measured Boltz-2 interface confidence `max(ipTM, ipSAE)`. The other homologue columns are a homology-transfer estimate, anchored to the measured cognate confidence so that a homologue cannot claim more confidence than the measured target:
 
 1. Align the homologue sequence to the cognate toxin sequence (BLOSUM62, global, gap open −10, extend −0.5).
 2. Superpose the homologous CA atoms onto the predicted complex's toxin chain.

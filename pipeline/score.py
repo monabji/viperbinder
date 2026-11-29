@@ -124,19 +124,31 @@ def transfer_score(complex_path: Path, homolog_path: Path, cognate_contacts: int
     hom_res = list(load_residues(homolog_path).values())[0]
     hom_seq = "".join(THREE_TO_ONE.get(r.resname, "X") for r in hom_res)
     pairs, identity = align_sequences(tox_seq, hom_seq)
-    if len(pairs) < 30 or identity < 0.25:
+    min_len = min(len(tox_seq), len(hom_seq))
+    if len(pairs) < 30 or identity < 0.30 or len(pairs) / max(1, min_len) < 0.65:
         return 0.0, {"identity": round(identity, 3), "aligned": len(pairs), "contacts": 0, "clashes": 0}
 
     fixed = [toxin_res[i]["CA"] for i, _ in pairs]
     moving = [hom_res[j]["CA"] for _, j in pairs]
     sup = Superimposer()
     sup.set_atoms(fixed, moving)
+    # A sequence alignment across folds can be spuriously "identical" (a PLA2
+    # versus a disintegrin shares cysteines and tiny residues). Require the
+    # aligned CA atoms to superpose within 4 A before transferring the binder.
+    if sup.rms is None or sup.rms > 4.0:
+        return 0.0, {
+            "identity": round(identity, 3),
+            "aligned": len(pairs),
+            "rmsd": round(float(sup.rms), 2) if sup.rms is not None else None,
+            "contacts": 0,
+            "clashes": 0,
+        }
     binder_xyz = np.array([a.coord for r in binder_res for a in r if a.element != "H"])
-    # Superimposer maps the homologue (moving) onto the predicted toxin (fixed):
-    #   fixed = moving @ R.T + t.  The binder is in the fixed frame, so apply
-    #   the inverse: moving = (fixed - t) @ R.
+    # Biopython maps the homologue (moving) onto the predicted toxin (fixed)
+    # with the right-multiplying convention fixed = moving @ R + t.  The binder
+    # is in the fixed frame, so apply the inverse: moving = (fixed - t) @ R.T.
     R, t = sup.rotran
-    binder_xyz = (binder_xyz - t) @ R
+    binder_xyz = (binder_xyz - t) @ R.T
     hom_xyz = np.array([a.coord for r in hom_res for a in r if a.element != "H"])
     dist, _ = cKDTree(hom_xyz).query(binder_xyz)
     contacts = int((dist < 4.5).sum())
@@ -146,6 +158,7 @@ def transfer_score(complex_path: Path, homolog_path: Path, cognate_contacts: int
     return float(min(1.0, max(0.0, score))), {
         "identity": round(identity, 3),
         "aligned": len(pairs),
+        "rmsd": round(float(sup.rms), 2),
         "contacts": contacts,
         "clashes": clashes,
     }
@@ -283,7 +296,7 @@ def main() -> int:
         c["cross_reactivity"] = scores
         # Absolute 0.60 coverage is unattainable in Round 1 (the best measured
         # interface confidence is below 0.45). Coverage is therefore relative to
-        # the measured cognate interface: the fraction of the seven homologue
+        # the measured cognate interface: the fraction of the homologue
         # columns that retain at least 40% of the cognate score (floor 0.08).
         # The absolute pass count is reported separately and is zero.
         cog = c["interface_confidence"]
@@ -421,7 +434,7 @@ def main() -> int:
             "Other columns: homologue superposition onto the cognate toxin and transfer of the "
             "predicted binder, scored by retained contacts divided by cognate contacts, weighted "
             "by sequence identity and a clash penalty, then anchored to the measured cognate "
-            "confidence. Coverage is the fraction of the seven homologue columns at or above "
+            "confidence. Coverage is the fraction of the homologue columns at or above "
             "max(0.08, 0.4 x cognate confidence); the absolute 0.60 floor is reported separately "
             "and is zero in Round 1. See data/methods.md."
         ),

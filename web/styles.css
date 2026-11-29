@@ -7,7 +7,7 @@
   --paper-deep: #DFD3BC;
   --ink: #101A16;
   --ink-soft: #3C4A42;
-  --ink-faint: #6B776E;
+  --ink-faint: #52605A;
   --green: #6C8A5A;
   --green-deep: #3F543B;
   --sage: #CBD4BF;
@@ -534,6 +534,8 @@ input[type="range"]::-moz-range-thumb {
 .ledger-table tbody tr:focus-within { background: rgba(108, 138, 90, 0.10); }
 .ledger-table td.col-rank { font-family: var(--mono); color: var(--ink-faint); font-size: 12px; }
 .ledger-table td.col-id { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
+.row-link { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; }
+.row-link:hover { border-bottom-color: var(--rust); }
 .ledger-table td.col-toxin { font-size: 12.5px; line-height: 1.3; }
 .ledger-table td.col-toxin small { display: block; color: var(--ink-faint); font-size: 11px; }
 .ledger-table td.col-num { font-family: var(--mono); font-size: 12.5px; }
@@ -551,7 +553,8 @@ input[type="range"]::-moz-range-thumb {
   appearance: none;
   border: 1px solid var(--line-strong);
   background: transparent;
-  width: 25px; height: 25px;
+  width: 28px; height: 28px;
+  min-width: 28px; min-height: 28px;
   font-family: var(--mono);
   font-size: 14px;
   line-height: 1;
@@ -686,8 +689,9 @@ input[type="range"]::-moz-range-thumb {
   border: 1px solid var(--line-strong);
   background: transparent;
   font-family: var(--mono);
-  font-size: 10.5px;
-  padding: 3px 8px;
+  font-size: 11px;
+  padding: 5px 9px;
+  min-height: 28px;
   cursor: pointer;
   color: var(--ink-soft);
 }

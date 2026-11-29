@@ -21,7 +21,7 @@ the repository root unless noted. The full machine-readable evidence is in
 - Checks:
   - `python pipeline/fetch_structures.py` → 8 files, one chain each, SHA-256 in
     `structures/fetch_manifest.json`.
-  - `python pipeline/prepare_targets.py` → 5/5 targets pass, 3/3 homologues pass.
+  - `python pipeline/prepare_targets.py` → 5/5 targets pass, 6/6 homologues pass.
 - Check output (excerpt):
   ```
   daboia_pla2       RCSB 1FB2 121 aa [1, 133]
@@ -29,7 +29,7 @@ the repository root unless noted. The full machine-readable evidence is in
   echis_pla2        RCSB 1OZ6 120 aa [1, 133]
   gramineus_pla2    AlphaFold P20476 122 aa [17, 138]
   gramineus_disintegrin AlphaFold P17495 73 aa [1, 73]
-  5 targets, 3 homologs, failures=0
+  5 targets, 6 homologs, failures=0
   ```
 - Council verdict: recorded at the end of this file (final consolidated gate).
 - Remaining risk: C. gramineus has no experimental structure; both targets use
@@ -116,14 +116,14 @@ the repository root unless noted. The full machine-readable evidence is in
   passed_hard_filters: 31
   exported: 30
   strict_interface_confidence_pass: 0
-  strict_interface_area_500_pass: 27
+  strict_interface_area_500_pass: 28
   strict_absolute_coverage_pass: 0
   ```
-  Per-target counts: disintegrin 8, ecarin 6, echis PLA2 6, daboia 5,
+  Per-target counts: disintegrin 9, ecarin 6, echis PLA2 5, daboia 5,
   gramineus PLA2 5.
 - Decisions:
   - Interface-area floor lowered from the PRD's 500 Å² to 400 Å² for the 56-91 aa
-    scaffold library; 27 of 30 still pass 500 Å².
+    scaffold library; 28 of 30 still pass 500 Å².
   - Coverage is relative to the measured cognate score (≥40%, floor 0.08) because
     the absolute 0.60 threshold is unattainable with the current confidence
     levels. The absolute count is exported as 0.

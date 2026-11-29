@@ -597,6 +597,171 @@
         "confidence_ok": true
       },
       "pass": true
+    },
+    {
+      "id": "daboia_pla2_isoform",
+      "file": "structures/daboia_pla2_isoform.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 121,
+      "residue_range": [
+        1,
+        133
+      ],
+      "sequence": "SLLEFGKMILEETGKLAIPSYSSYGCYCGGCGSGTPKDATDRCCFVHCCCYGNLPDCNPKSDRYKYKRVNGAIVCEKGTSCENRICECDKAAAICFRQNLNTYSGKYMLYPDFLCKGELKC",
+      "sequence_length": 121,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          15,
+          15
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          123,
+          123
+        ],
+        [
+          132,
+          132
+        ]
+      ],
+      "mean_bfactor": 30.01,
+      "hotspots": [],
+      "hotspot_patch_span_a": null,
+      "centroid": [
+        51.57,
+        35.2,
+        0.06
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true
+      },
+      "pass": true
+    },
+    {
+      "id": "bothrops_pla2",
+      "file": "structures/bothrops_pla2.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 122,
+      "residue_range": [
+        1,
+        133
+      ],
+      "sequence": "SLFELGKMILQETGKNPAKSYGVYGCNCGVGGRGKPKDATDRCCYVHKCCYKKLTGCDPKKDRYSYSWKDKTIVCGENNSCLKELCECDKAVAICLRENLDTYNKKYRYNYLKPACKKADPC",
+      "sequence_length": 122,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          14,
+          14
+        ],
+        [
+          54,
+          56
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          124,
+          124
+        ]
+      ],
+      "mean_bfactor": 33.33,
+      "hotspots": [],
+      "hotspot_patch_span_a": null,
+      "centroid": [
+        24.27,
+        37.81,
+        22.07
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true
+      },
+      "pass": true
+    },
+    {
+      "id": "crotalus_pla2",
+      "file": "structures/crotalus_pla2.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 122,
+      "residue_range": [
+        1,
+        133
+      ],
+      "sequence": "SLVQFETLIMKIAGRSGLLWYSAYGCYCGWGGHGLPQDATDRCCFVHDCCYGKATDCNPKTVSYTYSEENGEIICGGDDPCGTQICECDKAAAICFRDNIPSYDNKYWLFPPKDCREEPEPC",
+      "sequence_length": 122,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          15,
+          15
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          123,
+          123
+        ]
+      ],
+      "mean_bfactor": 11.81,
+      "hotspots": [],
+      "hotspot_patch_span_a": null,
+      "centroid": [
+        30.28,
+        29.37,
+        33.99
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true
+      },
+      "pass": true
     }
   ]
 }

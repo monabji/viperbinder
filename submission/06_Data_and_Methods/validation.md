@@ -6,8 +6,8 @@ Checks: 885 · passed: 885 · failed: 0
 |---|---|---|
 | five targets | pass | 5 targets |
 | three species | pass | 3 species |
-| eight matrix columns | pass | 8 columns |
-| eight homologues listed | pass | 5 targets + 3 homologues |
+| six to ten homologues | pass | 6 homologues |
+| matrix columns = targets + homologues | pass | 11 columns |
 | target daboia_pla2: species exists | pass |  |
 | target daboia_pla2: 3-8 hotspots | pass | 6 |
 | target daboia_pla2: rationale written | pass |  |
@@ -96,8 +96,8 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-001: cysteine count matches | pass |  |
 | VB-001: binding range | pass | 0.3774 |
 | VB-001: stability range | pass | 0.7463 |
-| VB-001: coverage range | pass | 0.4286 |
-| VB-001: final score reproducible | pass | 0.4773 vs 0.4773 |
+| VB-001: coverage range | pass | 0.6 |
+| VB-001: final score reproducible | pass | 0.5030 vs 0.503 |
 | VB-001: structure file exists | pass | structures/candidates/VB-001.pdb |
 | VB-001: cross-reactivity keys | pass |  |
 | VB-001: cross-reactivity range | pass |  |
@@ -169,16 +169,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-004: metric esm2_likelihood present | pass |  |
 | VB-004: metric interface_contacts present | pass |  |
 | VB-004: metric polar_contacts present | pass |  |
-| VB-004: pLDDT range | pass | 86.31 |
-| VB-004: ipTM range | pass | 0.2426 |
-| VB-004: ipSAE range | pass | 0.0124 |
-| VB-004: interface area positive | pass | 736.6 |
-| VB-004: net charge plausible | pass | -2.0 |
+| VB-004: pLDDT range | pass | 85.05 |
+| VB-004: ipTM range | pass | 0.1509 |
+| VB-004: ipSAE range | pass | 0.0 |
+| VB-004: interface area positive | pass | 537.2 |
+| VB-004: net charge plausible | pass | -1.0 |
 | VB-004: cysteine count matches | pass |  |
-| VB-004: binding range | pass | 0.3791 |
-| VB-004: stability range | pass | 0.7511 |
-| VB-004: coverage range | pass | 0.1429 |
-| VB-004: final score reproducible | pass | 0.4367 vs 0.4367 |
+| VB-004: binding range | pass | 0.2618 |
+| VB-004: stability range | pass | 0.7414 |
+| VB-004: coverage range | pass | 0.6 |
+| VB-004: final score reproducible | pass | 0.4324 vs 0.4324 |
 | VB-004: structure file exists | pass | structures/candidates/VB-004.pdb |
 | VB-004: cross-reactivity keys | pass |  |
 | VB-004: cross-reactivity range | pass |  |
@@ -196,16 +196,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-005: metric esm2_likelihood present | pass |  |
 | VB-005: metric interface_contacts present | pass |  |
 | VB-005: metric polar_contacts present | pass |  |
-| VB-005: pLDDT range | pass | 86.73 |
-| VB-005: ipTM range | pass | 0.1412 |
+| VB-005: pLDDT range | pass | 87.84 |
+| VB-005: ipTM range | pass | 0.1775 |
 | VB-005: ipSAE range | pass | 0.0 |
-| VB-005: interface area positive | pass | 904.0 |
-| VB-005: net charge plausible | pass | -2.9 |
+| VB-005: interface area positive | pass | 479.9 |
+| VB-005: net charge plausible | pass | 0.1 |
 | VB-005: cysteine count matches | pass |  |
-| VB-005: binding range | pass | 0.3922 |
-| VB-005: stability range | pass | 0.7683 |
-| VB-005: coverage range | pass | 0.0 |
-| VB-005: final score reproducible | pass | 0.4274 vs 0.4274 |
+| VB-005: binding range | pass | 0.2517 |
+| VB-005: stability range | pass | 0.7555 |
+| VB-005: coverage range | pass | 0.6 |
+| VB-005: final score reproducible | pass | 0.4299 vs 0.4299 |
 | VB-005: structure file exists | pass | structures/candidates/VB-005.pdb |
 | VB-005: cross-reactivity keys | pass |  |
 | VB-005: cross-reactivity range | pass |  |
@@ -223,16 +223,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-006: metric esm2_likelihood present | pass |  |
 | VB-006: metric interface_contacts present | pass |  |
 | VB-006: metric polar_contacts present | pass |  |
-| VB-006: pLDDT range | pass | 84.99 |
-| VB-006: ipTM range | pass | 0.1736 |
+| VB-006: pLDDT range | pass | 86.73 |
+| VB-006: ipTM range | pass | 0.1412 |
 | VB-006: ipSAE range | pass | 0.0 |
-| VB-006: interface area positive | pass | 557.8 |
-| VB-006: net charge plausible | pass | -1.8 |
+| VB-006: interface area positive | pass | 904.0 |
+| VB-006: net charge plausible | pass | -2.9 |
 | VB-006: cysteine count matches | pass |  |
-| VB-006: binding range | pass | 0.2789 |
-| VB-006: stability range | pass | 0.7725 |
-| VB-006: coverage range | pass | 0.4286 |
-| VB-006: final score reproducible | pass | 0.4248 vs 0.4248 |
+| VB-006: binding range | pass | 0.3922 |
+| VB-006: stability range | pass | 0.7683 |
+| VB-006: coverage range | pass | 0.0 |
+| VB-006: final score reproducible | pass | 0.4274 vs 0.4274 |
 | VB-006: structure file exists | pass | structures/candidates/VB-006.pdb |
 | VB-006: cross-reactivity keys | pass |  |
 | VB-006: cross-reactivity range | pass |  |
@@ -304,16 +304,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-009: metric esm2_likelihood present | pass |  |
 | VB-009: metric interface_contacts present | pass |  |
 | VB-009: metric polar_contacts present | pass |  |
-| VB-009: pLDDT range | pass | 87.64 |
-| VB-009: ipTM range | pass | 0.2773 |
-| VB-009: ipSAE range | pass | 0.0 |
-| VB-009: interface area positive | pass | 500.4 |
+| VB-009: pLDDT range | pass | 86.31 |
+| VB-009: ipTM range | pass | 0.2426 |
+| VB-009: ipSAE range | pass | 0.0124 |
+| VB-009: interface area positive | pass | 736.6 |
 | VB-009: net charge plausible | pass | -2.0 |
 | VB-009: cysteine count matches | pass |  |
-| VB-009: binding range | pass | 0.3009 |
-| VB-009: stability range | pass | 0.7474 |
-| VB-009: coverage range | pass | 0.2857 |
-| VB-009: final score reproducible | pass | 0.4102 vs 0.4102 |
+| VB-009: binding range | pass | 0.3791 |
+| VB-009: stability range | pass | 0.7511 |
+| VB-009: coverage range | pass | 0.0 |
+| VB-009: final score reproducible | pass | 0.4152 vs 0.4152 |
 | VB-009: structure file exists | pass | structures/candidates/VB-009.pdb |
 | VB-009: cross-reactivity keys | pass |  |
 | VB-009: cross-reactivity range | pass |  |
@@ -331,16 +331,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-010: metric esm2_likelihood present | pass |  |
 | VB-010: metric interface_contacts present | pass |  |
 | VB-010: metric polar_contacts present | pass |  |
-| VB-010: pLDDT range | pass | 80.01 |
-| VB-010: ipTM range | pass | 0.2713 |
+| VB-010: pLDDT range | pass | 87.03 |
+| VB-010: ipTM range | pass | 0.2851 |
 | VB-010: ipSAE range | pass | 0.0 |
-| VB-010: interface area positive | pass | 762.7 |
+| VB-010: interface area positive | pass | 483.3 |
 | VB-010: net charge plausible | pass | -5.9 |
 | VB-010: cysteine count matches | pass |  |
-| VB-010: binding range | pass | 0.3955 |
-| VB-010: stability range | pass | 0.6526 |
-| VB-010: coverage range | pass | 0.0 |
-| VB-010: final score reproducible | pass | 0.4004 vs 0.4004 |
+| VB-010: binding range | pass | 0.2978 |
+| VB-010: stability range | pass | 0.5856 |
+| VB-010: coverage range | pass | 0.6 |
+| VB-010: final score reproducible | pass | 0.4151 vs 0.4151 |
 | VB-010: structure file exists | pass | structures/candidates/VB-010.pdb |
 | VB-010: cross-reactivity keys | pass |  |
 | VB-010: cross-reactivity range | pass |  |
@@ -358,16 +358,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-011: metric esm2_likelihood present | pass |  |
 | VB-011: metric interface_contacts present | pass |  |
 | VB-011: metric polar_contacts present | pass |  |
-| VB-011: pLDDT range | pass | 83.84 |
-| VB-011: ipTM range | pass | 0.1329 |
+| VB-011: pLDDT range | pass | 80.01 |
+| VB-011: ipTM range | pass | 0.2713 |
 | VB-011: ipSAE range | pass | 0.0 |
-| VB-011: interface area positive | pass | 1044.0 |
-| VB-011: net charge plausible | pass | 2.1 |
+| VB-011: interface area positive | pass | 762.7 |
+| VB-011: net charge plausible | pass | -5.9 |
 | VB-011: cysteine count matches | pass |  |
-| VB-011: binding range | pass | 0.3887 |
-| VB-011: stability range | pass | 0.6513 |
+| VB-011: binding range | pass | 0.3955 |
+| VB-011: stability range | pass | 0.6526 |
 | VB-011: coverage range | pass | 0.0 |
-| VB-011: final score reproducible | pass | 0.3960 vs 0.396 |
+| VB-011: final score reproducible | pass | 0.4004 vs 0.4004 |
 | VB-011: structure file exists | pass | structures/candidates/VB-011.pdb |
 | VB-011: cross-reactivity keys | pass |  |
 | VB-011: cross-reactivity range | pass |  |
@@ -385,16 +385,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-012: metric esm2_likelihood present | pass |  |
 | VB-012: metric interface_contacts present | pass |  |
 | VB-012: metric polar_contacts present | pass |  |
-| VB-012: pLDDT range | pass | 85.01 |
-| VB-012: ipTM range | pass | 0.1415 |
+| VB-012: pLDDT range | pass | 83.84 |
+| VB-012: ipTM range | pass | 0.1329 |
 | VB-012: ipSAE range | pass | 0.0 |
-| VB-012: interface area positive | pass | 839.2 |
-| VB-012: net charge plausible | pass | -1.9 |
+| VB-012: interface area positive | pass | 1044.0 |
+| VB-012: net charge plausible | pass | 2.1 |
 | VB-012: cysteine count matches | pass |  |
-| VB-012: binding range | pass | 0.3698 |
-| VB-012: stability range | pass | 0.6798 |
+| VB-012: binding range | pass | 0.3887 |
+| VB-012: stability range | pass | 0.6513 |
 | VB-012: coverage range | pass | 0.0 |
-| VB-012: final score reproducible | pass | 0.3918 vs 0.3918 |
+| VB-012: final score reproducible | pass | 0.3960 vs 0.396 |
 | VB-012: structure file exists | pass | structures/candidates/VB-012.pdb |
 | VB-012: cross-reactivity keys | pass |  |
 | VB-012: cross-reactivity range | pass |  |
@@ -412,16 +412,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-013: metric esm2_likelihood present | pass |  |
 | VB-013: metric interface_contacts present | pass |  |
 | VB-013: metric polar_contacts present | pass |  |
-| VB-013: pLDDT range | pass | 90.77 |
-| VB-013: ipTM range | pass | 0.1239 |
+| VB-013: pLDDT range | pass | 85.01 |
+| VB-013: ipTM range | pass | 0.1415 |
 | VB-013: ipSAE range | pass | 0.0 |
-| VB-013: interface area positive | pass | 780.4 |
-| VB-013: net charge plausible | pass | -5.0 |
+| VB-013: interface area positive | pass | 839.2 |
+| VB-013: net charge plausible | pass | -1.9 |
 | VB-013: cysteine count matches | pass |  |
-| VB-013: binding range | pass | 0.3407 |
-| VB-013: stability range | pass | 0.7458 |
+| VB-013: binding range | pass | 0.3698 |
+| VB-013: stability range | pass | 0.6798 |
 | VB-013: coverage range | pass | 0.0 |
-| VB-013: final score reproducible | pass | 0.3909 vs 0.3909 |
+| VB-013: final score reproducible | pass | 0.3918 vs 0.3918 |
 | VB-013: structure file exists | pass | structures/candidates/VB-013.pdb |
 | VB-013: cross-reactivity keys | pass |  |
 | VB-013: cross-reactivity range | pass |  |
@@ -439,16 +439,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-014: metric esm2_likelihood present | pass |  |
 | VB-014: metric interface_contacts present | pass |  |
 | VB-014: metric polar_contacts present | pass |  |
-| VB-014: pLDDT range | pass | 84.79 |
-| VB-014: ipTM range | pass | 0.1302 |
+| VB-014: pLDDT range | pass | 90.77 |
+| VB-014: ipTM range | pass | 0.1239 |
 | VB-014: ipSAE range | pass | 0.0 |
-| VB-014: interface area positive | pass | 834.2 |
-| VB-014: net charge plausible | pass | 1.0 |
+| VB-014: interface area positive | pass | 780.4 |
+| VB-014: net charge plausible | pass | -5.0 |
 | VB-014: cysteine count matches | pass |  |
-| VB-014: binding range | pass | 0.3632 |
-| VB-014: stability range | pass | 0.6888 |
+| VB-014: binding range | pass | 0.3407 |
+| VB-014: stability range | pass | 0.7458 |
 | VB-014: coverage range | pass | 0.0 |
-| VB-014: final score reproducible | pass | 0.3901 vs 0.3901 |
+| VB-014: final score reproducible | pass | 0.3909 vs 0.3909 |
 | VB-014: structure file exists | pass | structures/candidates/VB-014.pdb |
 | VB-014: cross-reactivity keys | pass |  |
 | VB-014: cross-reactivity range | pass |  |
@@ -466,14 +466,14 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-015: metric esm2_likelihood present | pass |  |
 | VB-015: metric interface_contacts present | pass |  |
 | VB-015: metric polar_contacts present | pass |  |
-| VB-015: pLDDT range | pass | 86.91 |
-| VB-015: ipTM range | pass | 0.1697 |
+| VB-015: pLDDT range | pass | 84.79 |
+| VB-015: ipTM range | pass | 0.1302 |
 | VB-015: ipSAE range | pass | 0.0 |
-| VB-015: interface area positive | pass | 742.8 |
-| VB-015: net charge plausible | pass | 0.1 |
+| VB-015: interface area positive | pass | 834.2 |
+| VB-015: net charge plausible | pass | 1.0 |
 | VB-015: cysteine count matches | pass |  |
-| VB-015: binding range | pass | 0.3458 |
-| VB-015: stability range | pass | 0.7305 |
+| VB-015: binding range | pass | 0.3632 |
+| VB-015: stability range | pass | 0.6888 |
 | VB-015: coverage range | pass | 0.0 |
 | VB-015: final score reproducible | pass | 0.3901 vs 0.3901 |
 | VB-015: structure file exists | pass | structures/candidates/VB-015.pdb |
@@ -493,16 +493,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-016: metric esm2_likelihood present | pass |  |
 | VB-016: metric interface_contacts present | pass |  |
 | VB-016: metric polar_contacts present | pass |  |
-| VB-016: pLDDT range | pass | 85.76 |
-| VB-016: ipTM range | pass | 0.1941 |
+| VB-016: pLDDT range | pass | 86.91 |
+| VB-016: ipTM range | pass | 0.1697 |
 | VB-016: ipSAE range | pass | 0.0 |
-| VB-016: interface area positive | pass | 716.8 |
-| VB-016: net charge plausible | pass | -3.9 |
+| VB-016: interface area positive | pass | 742.8 |
+| VB-016: net charge plausible | pass | 0.1 |
 | VB-016: cysteine count matches | pass |  |
-| VB-016: binding range | pass | 0.3464 |
-| VB-016: stability range | pass | 0.6138 |
-| VB-016: coverage range | pass | 0.1429 |
-| VB-016: final score reproducible | pass | 0.3827 vs 0.3827 |
+| VB-016: binding range | pass | 0.3458 |
+| VB-016: stability range | pass | 0.7305 |
+| VB-016: coverage range | pass | 0.0 |
+| VB-016: final score reproducible | pass | 0.3901 vs 0.3901 |
 | VB-016: structure file exists | pass | structures/candidates/VB-016.pdb |
 | VB-016: cross-reactivity keys | pass |  |
 | VB-016: cross-reactivity range | pass |  |
@@ -520,16 +520,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-017: metric esm2_likelihood present | pass |  |
 | VB-017: metric interface_contacts present | pass |  |
 | VB-017: metric polar_contacts present | pass |  |
-| VB-017: pLDDT range | pass | 91.02 |
-| VB-017: ipTM range | pass | 0.1178 |
+| VB-017: pLDDT range | pass | 87.7 |
+| VB-017: ipTM range | pass | 0.1336 |
 | VB-017: ipSAE range | pass | 0.0 |
-| VB-017: interface area positive | pass | 607.0 |
-| VB-017: net charge plausible | pass | 0.0 |
+| VB-017: interface area positive | pass | 733.3 |
+| VB-017: net charge plausible | pass | -5.0 |
 | VB-017: cysteine count matches | pass |  |
-| VB-017: binding range | pass | 0.2739 |
-| VB-017: stability range | pass | 0.7836 |
-| VB-017: coverage range | pass | 0.1429 |
-| VB-017: final score reproducible | pass | 0.3817 vs 0.3817 |
+| VB-017: binding range | pass | 0.3273 |
+| VB-017: stability range | pass | 0.7309 |
+| VB-017: coverage range | pass | 0.0 |
+| VB-017: final score reproducible | pass | 0.3791 vs 0.3791 |
 | VB-017: structure file exists | pass | structures/candidates/VB-017.pdb |
 | VB-017: cross-reactivity keys | pass |  |
 | VB-017: cross-reactivity range | pass |  |
@@ -547,16 +547,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-018: metric esm2_likelihood present | pass |  |
 | VB-018: metric interface_contacts present | pass |  |
 | VB-018: metric polar_contacts present | pass |  |
-| VB-018: pLDDT range | pass | 87.7 |
-| VB-018: ipTM range | pass | 0.1336 |
+| VB-018: pLDDT range | pass | 86.41 |
+| VB-018: ipTM range | pass | 0.1538 |
 | VB-018: ipSAE range | pass | 0.0 |
-| VB-018: interface area positive | pass | 733.3 |
-| VB-018: net charge plausible | pass | -5.0 |
+| VB-018: interface area positive | pass | 777.9 |
+| VB-018: net charge plausible | pass | -2.9 |
 | VB-018: cysteine count matches | pass |  |
-| VB-018: binding range | pass | 0.3273 |
-| VB-018: stability range | pass | 0.7309 |
+| VB-018: binding range | pass | 0.3522 |
+| VB-018: stability range | pass | 0.6671 |
 | VB-018: coverage range | pass | 0.0 |
-| VB-018: final score reproducible | pass | 0.3791 vs 0.3791 |
+| VB-018: final score reproducible | pass | 0.3781 vs 0.3781 |
 | VB-018: structure file exists | pass | structures/candidates/VB-018.pdb |
 | VB-018: cross-reactivity keys | pass |  |
 | VB-018: cross-reactivity range | pass |  |
@@ -574,16 +574,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-019: metric esm2_likelihood present | pass |  |
 | VB-019: metric interface_contacts present | pass |  |
 | VB-019: metric polar_contacts present | pass |  |
-| VB-019: pLDDT range | pass | 87.55 |
-| VB-019: ipTM range | pass | 0.1572 |
+| VB-019: pLDDT range | pass | 88.46 |
+| VB-019: ipTM range | pass | 0.1245 |
 | VB-019: ipSAE range | pass | 0.0 |
-| VB-019: interface area positive | pass | 658.9 |
-| VB-019: net charge plausible | pass | -6.0 |
+| VB-019: interface area positive | pass | 729.3 |
+| VB-019: net charge plausible | pass | -5.0 |
 | VB-019: cysteine count matches | pass |  |
-| VB-019: binding range | pass | 0.3095 |
-| VB-019: stability range | pass | 0.6856 |
-| VB-019: coverage range | pass | 0.1429 |
-| VB-019: final score reproducible | pass | 0.3785 vs 0.3785 |
+| VB-019: binding range | pass | 0.322 |
+| VB-019: stability range | pass | 0.7237 |
+| VB-019: coverage range | pass | 0.0 |
+| VB-019: final score reproducible | pass | 0.3741 vs 0.3741 |
 | VB-019: structure file exists | pass | structures/candidates/VB-019.pdb |
 | VB-019: cross-reactivity keys | pass |  |
 | VB-019: cross-reactivity range | pass |  |
@@ -601,16 +601,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-020: metric esm2_likelihood present | pass |  |
 | VB-020: metric interface_contacts present | pass |  |
 | VB-020: metric polar_contacts present | pass |  |
-| VB-020: pLDDT range | pass | 86.41 |
-| VB-020: ipTM range | pass | 0.1538 |
+| VB-020: pLDDT range | pass | 87.64 |
+| VB-020: ipTM range | pass | 0.2773 |
 | VB-020: ipSAE range | pass | 0.0 |
-| VB-020: interface area positive | pass | 777.9 |
-| VB-020: net charge plausible | pass | -2.9 |
+| VB-020: interface area positive | pass | 500.4 |
+| VB-020: net charge plausible | pass | -2.0 |
 | VB-020: cysteine count matches | pass |  |
-| VB-020: binding range | pass | 0.3522 |
-| VB-020: stability range | pass | 0.6671 |
+| VB-020: binding range | pass | 0.3009 |
+| VB-020: stability range | pass | 0.7474 |
 | VB-020: coverage range | pass | 0.0 |
-| VB-020: final score reproducible | pass | 0.3781 vs 0.3781 |
+| VB-020: final score reproducible | pass | 0.3674 vs 0.3674 |
 | VB-020: structure file exists | pass | structures/candidates/VB-020.pdb |
 | VB-020: cross-reactivity keys | pass |  |
 | VB-020: cross-reactivity range | pass |  |
@@ -628,16 +628,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-021: metric esm2_likelihood present | pass |  |
 | VB-021: metric interface_contacts present | pass |  |
 | VB-021: metric polar_contacts present | pass |  |
-| VB-021: pLDDT range | pass | 88.46 |
-| VB-021: ipTM range | pass | 0.1245 |
+| VB-021: pLDDT range | pass | 85.76 |
+| VB-021: ipTM range | pass | 0.1941 |
 | VB-021: ipSAE range | pass | 0.0 |
-| VB-021: interface area positive | pass | 729.3 |
-| VB-021: net charge plausible | pass | -5.0 |
+| VB-021: interface area positive | pass | 716.8 |
+| VB-021: net charge plausible | pass | -3.9 |
 | VB-021: cysteine count matches | pass |  |
-| VB-021: binding range | pass | 0.322 |
-| VB-021: stability range | pass | 0.7237 |
+| VB-021: binding range | pass | 0.3464 |
+| VB-021: stability range | pass | 0.6138 |
 | VB-021: coverage range | pass | 0.0 |
-| VB-021: final score reproducible | pass | 0.3741 vs 0.3741 |
+| VB-021: final score reproducible | pass | 0.3613 vs 0.3613 |
 | VB-021: structure file exists | pass | structures/candidates/VB-021.pdb |
 | VB-021: cross-reactivity keys | pass |  |
 | VB-021: cross-reactivity range | pass |  |
@@ -655,16 +655,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-022: metric esm2_likelihood present | pass |  |
 | VB-022: metric interface_contacts present | pass |  |
 | VB-022: metric polar_contacts present | pass |  |
-| VB-022: pLDDT range | pass | 87.03 |
-| VB-022: ipTM range | pass | 0.2851 |
+| VB-022: pLDDT range | pass | 84.99 |
+| VB-022: ipTM range | pass | 0.1736 |
 | VB-022: ipSAE range | pass | 0.0 |
-| VB-022: interface area positive | pass | 483.3 |
-| VB-022: net charge plausible | pass | -5.9 |
+| VB-022: interface area positive | pass | 557.8 |
+| VB-022: net charge plausible | pass | -1.8 |
 | VB-022: cysteine count matches | pass |  |
-| VB-022: binding range | pass | 0.2978 |
-| VB-022: stability range | pass | 0.5856 |
-| VB-022: coverage range | pass | 0.2857 |
-| VB-022: final score reproducible | pass | 0.3679 vs 0.3679 |
+| VB-022: binding range | pass | 0.2789 |
+| VB-022: stability range | pass | 0.7725 |
+| VB-022: coverage range | pass | 0.0 |
+| VB-022: final score reproducible | pass | 0.3605 vs 0.3605 |
 | VB-022: structure file exists | pass | structures/candidates/VB-022.pdb |
 | VB-022: cross-reactivity keys | pass |  |
 | VB-022: cross-reactivity range | pass |  |
@@ -682,16 +682,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-023: metric esm2_likelihood present | pass |  |
 | VB-023: metric interface_contacts present | pass |  |
 | VB-023: metric polar_contacts present | pass |  |
-| VB-023: pLDDT range | pass | 85.05 |
-| VB-023: ipTM range | pass | 0.1509 |
+| VB-023: pLDDT range | pass | 91.02 |
+| VB-023: ipTM range | pass | 0.1178 |
 | VB-023: ipSAE range | pass | 0.0 |
-| VB-023: interface area positive | pass | 537.2 |
-| VB-023: net charge plausible | pass | -1.0 |
+| VB-023: interface area positive | pass | 607.0 |
+| VB-023: net charge plausible | pass | 0.0 |
 | VB-023: cysteine count matches | pass |  |
-| VB-023: binding range | pass | 0.2618 |
-| VB-023: stability range | pass | 0.7414 |
-| VB-023: coverage range | pass | 0.1429 |
-| VB-023: final score reproducible | pass | 0.3639 vs 0.3639 |
+| VB-023: binding range | pass | 0.2739 |
+| VB-023: stability range | pass | 0.7836 |
+| VB-023: coverage range | pass | 0.0 |
+| VB-023: final score reproducible | pass | 0.3602 vs 0.3602 |
 | VB-023: structure file exists | pass | structures/candidates/VB-023.pdb |
 | VB-023: cross-reactivity keys | pass |  |
 | VB-023: cross-reactivity range | pass |  |
@@ -709,16 +709,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-024: metric esm2_likelihood present | pass |  |
 | VB-024: metric interface_contacts present | pass |  |
 | VB-024: metric polar_contacts present | pass |  |
-| VB-024: pLDDT range | pass | 87.84 |
-| VB-024: ipTM range | pass | 0.1775 |
+| VB-024: pLDDT range | pass | 84.33 |
+| VB-024: ipTM range | pass | 0.0886 |
 | VB-024: ipSAE range | pass | 0.0 |
-| VB-024: interface area positive | pass | 479.9 |
-| VB-024: net charge plausible | pass | 0.1 |
+| VB-024: interface area positive | pass | 685.3 |
+| VB-024: net charge plausible | pass | -0.9 |
 | VB-024: cysteine count matches | pass |  |
-| VB-024: binding range | pass | 0.2517 |
-| VB-024: stability range | pass | 0.7555 |
-| VB-024: coverage range | pass | 0.1429 |
-| VB-024: final score reproducible | pass | 0.3613 vs 0.3613 |
+| VB-024: binding range | pass | 0.2907 |
+| VB-024: stability range | pass | 0.739 |
+| VB-024: coverage range | pass | 0.0 |
+| VB-024: final score reproducible | pass | 0.3592 vs 0.3592 |
 | VB-024: structure file exists | pass | structures/candidates/VB-024.pdb |
 | VB-024: cross-reactivity keys | pass |  |
 | VB-024: cross-reactivity range | pass |  |
@@ -736,16 +736,16 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-025: metric esm2_likelihood present | pass |  |
 | VB-025: metric interface_contacts present | pass |  |
 | VB-025: metric polar_contacts present | pass |  |
-| VB-025: pLDDT range | pass | 84.33 |
-| VB-025: ipTM range | pass | 0.0886 |
+| VB-025: pLDDT range | pass | 87.55 |
+| VB-025: ipTM range | pass | 0.1572 |
 | VB-025: ipSAE range | pass | 0.0 |
-| VB-025: interface area positive | pass | 685.3 |
-| VB-025: net charge plausible | pass | -0.9 |
+| VB-025: interface area positive | pass | 658.9 |
+| VB-025: net charge plausible | pass | -6.0 |
 | VB-025: cysteine count matches | pass |  |
-| VB-025: binding range | pass | 0.2907 |
-| VB-025: stability range | pass | 0.739 |
+| VB-025: binding range | pass | 0.3095 |
+| VB-025: stability range | pass | 0.6856 |
 | VB-025: coverage range | pass | 0.0 |
-| VB-025: final score reproducible | pass | 0.3592 vs 0.3592 |
+| VB-025: final score reproducible | pass | 0.3571 vs 0.3571 |
 | VB-025: structure file exists | pass | structures/candidates/VB-025.pdb |
 | VB-025: cross-reactivity keys | pass |  |
 | VB-025: cross-reactivity range | pass |  |
@@ -879,8 +879,8 @@ Checks: 885 · passed: 885 · failed: 0
 | VB-030: cysteine count matches | pass |  |
 | VB-030: binding range | pass | 0.2682 |
 | VB-030: stability range | pass | 0.6141 |
-| VB-030: coverage range | pass | 0.1429 |
-| VB-030: final score reproducible | pass | 0.3359 vs 0.3359 |
+| VB-030: coverage range | pass | 0.0 |
+| VB-030: final score reproducible | pass | 0.3144 vs 0.3144 |
 | VB-030: structure file exists | pass | structures/candidates/VB-030.pdb |
 | VB-030: cross-reactivity keys | pass |  |
 | VB-030: cross-reactivity range | pass |  |

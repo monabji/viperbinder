@@ -30,7 +30,7 @@ label it on screen. The caveat must appear on screen and in the narration.
 **Visual:** select the Russell's viper PLA2; sort by binding; open the top candidate; rotate the structure; scroll the metrics; hover the heatmap; add to shortlist.
 
 **Narration:**
-"Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eight-column cross-reactivity matrix. Each score is component-level: binding, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report."
+"Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eleven-column cross-reactivity matrix. Each score is component-level: interface, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report."
 
 ## 1:50–2:15 — The India story and cross-reactivity
 

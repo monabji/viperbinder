@@ -20,6 +20,7 @@
     filters: { binding: null, length: null, cys: null, coverage: null },
     sort: "final",
     shortlist: parseShortlistFromUrl() || loadShortlist(),
+    shareId: (() => { try { return localStorage.getItem("viperbinder.share.v1") || null; } catch { return null; } })(),
     detailId: null,
     viewer: null,
     heroViewer: null,
@@ -214,11 +215,11 @@
       const band = confidenceBand(c.interface_confidence);
       const confWidth = Math.max(3, Math.round(c.interface_confidence * 100));
       const inList = state.shortlist.includes(c.id);
-      return `<tr data-id="${esc(c.id)}" tabindex="0" aria-label="Open ${esc(c.id)}, ${esc(c.target_short_name)}">
+      return `<tr data-id="${esc(c.id)}">
         <td class="col-rank">${idx + 1}</td>
-        <td class="col-id">${esc(c.id)}</td>
+        <td class="col-id"><a class="row-link" href="#/candidate/${esc(c.id)}">${esc(c.id)}</a></td>
         <td class="col-toxin">${esc(c.target_short_name)}<small>${esc(c.species_common_name)} · ${esc(c.scaffold)}</small></td>
-        <td class="col-num" data-label="Binding">${fmt(c.component_scores.binding)}</td>
+        <td class="col-num" data-label="Interface">${fmt(c.component_scores.binding)}</td>
         <td class="col-num" data-label="Stability">${fmt(c.component_scores.stability)}</td>
         <td class="col-num" data-label="Coverage">${pct(c.component_scores.coverage)}</td>
         <td class="col-num" data-label="Final">${fmt(weightedScore(c))}</td>
@@ -236,12 +237,6 @@
         if (ev.target.closest("[data-add]")) return;
         location.hash = `#/candidate/${tr.dataset.id}`;
       });
-      tr.addEventListener("keydown", (ev) => {
-        if (ev.key === "Enter" || ev.key === " ") {
-          ev.preventDefault();
-          location.hash = `#/candidate/${tr.dataset.id}`;
-        }
-      });
     });
     $$("[data-add]").forEach((btn) => {
       btn.addEventListener("click", (ev) => {
@@ -252,18 +247,18 @@
   }
 
   function renderFilterSummary() {
+    const c = state.data.counts;
     const rows = [
-      ["pLDDT", `≥ ${state.data.thresholds.plddt_min}`],
-      ["Interface confidence", `≥ ${state.data.thresholds.interface_confidence_min} (strict)`],
-      ["Interface area", `≥ ${state.data.thresholds.interface_area_min} Å² (PRD floor ${state.data.thresholds.interface_area_prd})`],
-      ["Cysteines", `≤ ${state.data.thresholds.cysteines_max}`],
-      ["Net charge", `${state.data.thresholds.net_charge_min} to ${state.data.thresholds.net_charge_max}`],
-      ["Homopolymer repeat", `≤ ${state.data.thresholds.repeat_max}`],
+      ["pLDDT", `≥ ${state.data.thresholds.plddt_min}`, `${c.exported}/${c.exported} exported pass`],
+      ["Interface confidence", `≥ ${state.data.thresholds.interface_confidence_min} (strict)`, `${c.strict_interface_confidence_pass}/${c.exported} pass; low-confidence kept and flagged`],
+      ["Interface area", `≥ ${state.data.thresholds.interface_area_min} Å² (PRD floor ${state.data.thresholds.interface_area_prd})`, `${c.strict_interface_area_500_pass}/${c.exported} pass at 500 Å²`],
+      ["Cysteines", `≤ ${state.data.thresholds.cysteines_max}`, "applied"],
+      ["Net charge", `${state.data.thresholds.net_charge_min} to ${state.data.thresholds.net_charge_max}`, "applied"],
+      ["Homopolymer repeat", `≤ ${state.data.thresholds.repeat_max}`, "applied"],
     ];
     const host = $("#methods-filters");
     if (!host) return;
-    host.innerHTML = rows.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td>applied</td></tr>`).join("");
-    const c = state.data.counts;
+    host.innerHTML = rows.map(([a, b, status]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td>${esc(status)}</td></tr>`).join("");
     const note = $("#methods-filter-note");
     if (note) {
       note.textContent = `${c.strict_interface_confidence_pass} of ${c.exported} exported candidates pass the strict 0.60 interface-confidence floor; ` +
@@ -307,7 +302,7 @@
       `<div class="metric"><dt>${esc(label)}</dt><dd>${esc(value)} <small>${esc(note)}</small></dd></div>`).join("");
 
     $("#score-strip").innerHTML = `
-      <div class="score"><div class="score-label">Binding</div><div class="score-value">${fmt(c.component_scores.binding)}</div></div>
+      <div class="score"><div class="score-label">Interface</div><div class="score-value">${fmt(c.component_scores.binding)}</div></div>
       <div class="score"><div class="score-label">Stability</div><div class="score-value">${fmt(c.component_scores.stability)}</div></div>
       <div class="score"><div class="score-label">Coverage</div><div class="score-value">${pct(c.component_scores.coverage)}</div></div>
       <div class="score final"><div class="score-label">Final score</div><div class="score-value">${fmt(weightedScore(c))}</div></div>`;
@@ -422,7 +417,7 @@
 
   // -------------------------------- shortlist ---------------------------------
 
-  function toggleShortlist(id) {
+  async function toggleShortlist(id) {
     const idx = state.shortlist.indexOf(id);
     if (idx >= 0) state.shortlist.splice(idx, 1);
     else if (state.shortlist.length >= MAX_SHORTLIST) {
@@ -430,7 +425,7 @@
       return;
     } else state.shortlist.push(id);
     saveShortlist();
-    syncShortlistToApi();
+    await syncShortlistToApi();
     renderShortlistCount();
     setShortlistButton();
     if (state.view === "atlas") renderLedger();
@@ -451,14 +446,35 @@
   }
 
   async function syncShortlistToApi() {
-    if (!API) return;
+    if (!API) return null;
     try {
-      await fetch(`${API}/shortlist`, {
+      const res = await fetch(`${API}/shortlist`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ candidate_ids: state.shortlist }),
       });
-    } catch { /* offline is fine; localStorage is the source of truth in the browser */ }
+      if (!res.ok) throw new Error(res.statusText);
+      const body = await res.json();
+      state.shareId = body.id;
+      try { localStorage.setItem("viperbinder.share.v1", body.id); } catch { /* private mode */ }
+      return body.id;
+    } catch {
+      return null; // offline is fine; the URL fragment remains the fallback
+    }
+  }
+
+  async function loadSharedShortlist(shareId) {
+    if (!API) return false;
+    try {
+      const res = await fetch(`${API}/shortlist/${encodeURIComponent(shareId)}`);
+      if (!res.ok) return false;
+      const body = await res.json();
+      state.shortlist = body.candidate_ids.slice(0, MAX_SHORTLIST);
+      state.shareId = body.id;
+      saveShortlist();
+      renderShortlistCount();
+      return true;
+    } catch { return false; }
   }
 
   function renderShortlist() {
@@ -483,7 +499,7 @@
       ["Interface area", (c) => `${fmt(c.metrics.interface_area, 0)} Å²`],
       ["Net charge", (c) => fmt(c.metrics.net_charge, 1)],
       ["Cysteines", (c) => c.metrics.cysteines],
-      ["Binding", (c) => fmt(c.component_scores.binding)],
+      ["Interface", (c) => fmt(c.component_scores.binding)],
       ["Stability", (c) => fmt(c.component_scores.stability)],
       ["Coverage", (c) => pct(c.component_scores.coverage)],
       ["Final score", (c) => fmt(weightedScore(c))],
@@ -507,13 +523,14 @@
     $("#report-date").textContent = new Date().toISOString().slice(0, 10);
     $("#report-body").innerHTML = cands.map((c) => `
       <h3>${esc(c.id)} · ${esc(c.target_name)} · ${esc(c.species_name)}</h3>
+      <img class="report-structure" src="../structures/candidates/${esc(c.id)}.png" alt="Predicted complex for ${esc(c.id)}: chain A toxin, chain B binder">
       <p class="report-seq">${esc(c.sequence)}</p>
       <table>
         <tbody>
           <tr><th>Scaffold</th><td>${esc(c.scaffold)} (${esc(c.scaffold_pdb || "")})</td><th>Length</th><td>${c.length} aa</td></tr>
           <tr><th>pLDDT</th><td>${fmt(c.metrics.plddt, 1)}</td><th>ipTM / ipSAE</th><td>${fmt(c.metrics.iptm)} / ${fmt(c.metrics.ipsae)}</td></tr>
           <tr><th>Interface area</th><td>${fmt(c.metrics.interface_area, 0)} Å²</td><th>Net charge</th><td>${fmt(c.metrics.net_charge, 1)}</td></tr>
-          <tr><th>Binding</th><td>${fmt(c.component_scores.binding)}</td><th>Stability</th><td>${fmt(c.component_scores.stability)}</td></tr>
+          <tr><th>Interface</th><td>${fmt(c.component_scores.binding)}</td><th>Stability</th><td>${fmt(c.component_scores.stability)}</td></tr>
           <tr><th>Coverage</th><td>${pct(c.component_scores.coverage)}</td><th>Final score</th><td>${fmt(weightedScore(c))}</td></tr>
         </tbody>
       </table>`).join("");
@@ -551,13 +568,20 @@
       showView("detail");
       renderDetail(arg);
     } else if (route === "shortlist") {
+      const query = new URLSearchParams(raw.split("?")[1] || "");
+      const sid = query.get("sid");
+      showView("shortlist");
+      if (sid && API) {
+        renderShortlist();
+        loadSharedShortlist(sid).then((ok) => { if (ok) renderShortlist(); });
+        return;
+      }
       const fromUrl = parseShortlistFromUrl();
       if (fromUrl) {
         state.shortlist = [...new Set([...fromUrl, ...state.shortlist])].slice(0, MAX_SHORTLIST);
         saveShortlist();
         renderShortlistCount();
       }
-      showView("shortlist");
       renderShortlist();
     } else if (route === "methods") {
       showView("methods");
@@ -582,12 +606,13 @@
       <div class="report-head"><h2>Candidate report</h2><p class="mono">${esc(c.id)} · ${new Date().toISOString().slice(0, 10)}</p></div>
       <p class="report-caveat"><strong>Computational candidate only.</strong> No therapeutic, dose, treatment plan or clinical recommendation. No neutralisation or efficacy is claimed. Laboratory validation is required.</p>
       <h3>${esc(c.target_name)} · ${esc(c.species_name)}</h3>
+      <img class="report-structure" src="../structures/candidates/${esc(c.id)}.png" alt="Predicted complex for ${esc(c.id)}: chain A toxin, chain B binder">
       <p class="report-seq">${esc(c.sequence)}</p>
       <table><tbody>
         <tr><th>Scaffold</th><td>${esc(c.scaffold)} (${esc(c.scaffold_pdb || "")})</td><th>Length</th><td>${c.length} aa</td></tr>
         <tr><th>pLDDT</th><td>${fmt(c.metrics.plddt, 1)}</td><th>ipTM / ipSAE</th><td>${fmt(c.metrics.iptm)} / ${fmt(c.metrics.ipsae)}</td></tr>
         <tr><th>Interface area</th><td>${fmt(c.metrics.interface_area, 0)} Å²</td><th>Net charge</th><td>${fmt(c.metrics.net_charge, 1)}</td></tr>
-        <tr><th>Binding</th><td>${fmt(c.component_scores.binding)}</td><th>Stability</th><td>${fmt(c.component_scores.stability)}</td></tr>
+        <tr><th>Interface</th><td>${fmt(c.component_scores.binding)}</td><th>Stability</th><td>${fmt(c.component_scores.stability)}</td></tr>
         <tr><th>Coverage</th><td>${pct(c.component_scores.coverage)}</td><th>Final score</th><td>${fmt(weightedScore(c))}</td></tr>
       </tbody></table>
       <h3>Method</h3>
@@ -646,7 +671,9 @@
     };
     $("#retry-load").onclick = load;
     $("#copy-link").onclick = async () => {
-      const url = `${location.origin}${location.pathname}#/shortlist?ids=${state.shortlist.join(",")}`;
+      const url = (API && state.shareId)
+        ? `${location.origin}${location.pathname}#/shortlist?sid=${encodeURIComponent(state.shareId)}`
+        : `${location.origin}${location.pathname}#/shortlist?ids=${state.shortlist.join(",")}`;
       try {
         await navigator.clipboard.writeText(url);
         flashStatus("Share link copied.");
@@ -658,6 +685,8 @@
     $("#print-now").onclick = () => window.print();
     $("#clear-shortlist").onclick = () => {
       state.shortlist = [];
+      state.shareId = null;
+      try { localStorage.removeItem("viperbinder.share.v1"); } catch { /* private mode */ }
       saveShortlist();
       renderShortlistCount();
       renderShortlist();

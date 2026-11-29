@@ -37,35 +37,50 @@ TOPIC="${STACK}-alerts"
 
 echo "account ${ACCOUNT} · region ${REGION} · bucket ${BUCKET}"
 
-# ---------------------------------------------------------------- 1. budget
-if [ "${VB_BUDGET_CONFIRMED:-0}" != "1" ]; then
-  cat >&2 <<EOF
-Refusing to deploy without the budget alarm (PRD section 12).
-
-Create it first, or set VB_BUDGET_CONFIRMED=1 once it exists:
-
-  cat > /tmp/budget.json <<'JSON'
-  {"BudgetName":"viperbinder-20","BudgetLimit":{"Amount":"${BUDGET_USD}","Unit":"USD"},
-   "TimeUnit":"MONTHLY","BudgetType":"COST"}
-  JSON
-  cat > /tmp/notify.json <<'JSON'
-  [{"Notification":{"NotificationType":"ACTUAL","ComparisonOperator":"GREATER_THAN",
-     "Threshold":80,"ThresholdType":"PERCENTAGE","Destination":"${TOPIC}"},
-    "Subscribers":[{"SubscriptionType":"EMAIL","Address":"${VB_ALERT_EMAIL:-you@example.com}"}]}]
-  JSON
-  aws budgets create-budget --account-id ${ACCOUNT} \\
-    --budget file:///tmp/budget.json --notifications-with-subscribers file:///tmp/notify.json
-EOF
-  exit 2
-fi
-
-# ----------------------------------------------------------------- 2. topic
-TOPIC_ARN="$(aws sns create-topic --name "$TOPIC" --region "$REGION" --query TopicArn --output text || true)"
+# --------------------------------------------------------- 1. alerts topic
+TOPIC_ARN="$(aws sns create-topic --name "$TOPIC" --region "$REGION" --query TopicArn --output text)"
 if [ -n "${VB_ALERT_EMAIL:-}" ]; then
   aws sns subscribe --topic-arn "$TOPIC_ARN" --protocol email \
     --notification-endpoint "$VB_ALERT_EMAIL" --region "$REGION" >/dev/null || true
 fi
 echo "topic ${TOPIC_ARN}"
+
+# ---------------------------------------------------------------- 2. budget
+# The PRD requires the $20 alarm before the first deploy. Create and verify it
+# here rather than trusting a flag.
+BUDGET_NAME="${STACK}-${BUDGET_USD}"
+if ! aws budgets describe-budget --account-id "$ACCOUNT" --budget-name "$BUDGET_NAME" >/dev/null 2>&1; then
+  if [ -z "${VB_ALERT_EMAIL:-}" ]; then
+    echo "ERROR: set VB_ALERT_EMAIL so the budget alarm can be created." >&2
+    echo "       The PRD requires the \$${BUDGET_USD} alarm before deployment." >&2
+    exit 2
+  fi
+  cat > /tmp/viperbinder-budget.json <<BUDGET
+{"BudgetName":"${BUDGET_NAME}",
+ "BudgetLimit":{"Amount":"${BUDGET_USD}","Unit":"USD"},
+ "TimeUnit":"MONTHLY","BudgetType":"COST"}
+BUDGET
+  cat > /tmp/viperbinder-budget-notify.json <<NOTIFY
+[{"Notification":{"NotificationType":"ACTUAL","ComparisonOperator":"GREATER_THAN",
+   "Threshold":80,"ThresholdType":"PERCENTAGE","Destination":"${TOPIC_ARN}"},
+  "Subscribers":[{"SubscriptionType":"EMAIL","Address":"${VB_ALERT_EMAIL}"}]},
+ {"Notification":{"NotificationType":"FORECASTED","ComparisonOperator":"GREATER_THAN",
+   "Threshold":100,"ThresholdType":"PERCENTAGE","Destination":"${TOPIC_ARN}"},
+  "Subscribers":[{"SubscriptionType":"EMAIL","Address":"${VB_ALERT_EMAIL}"}]}]
+NOTIFY
+  aws budgets create-budget --account-id "$ACCOUNT" \
+    --budget file:///tmp/viperbinder-budget.json \
+    --notifications-with-subscribers file:///tmp/viperbinder-budget-notify.json >/dev/null
+  echo "created budget ${BUDGET_NAME} (${BUDGET_USD} USD/month)"
+fi
+if ! aws budgets describe-budget --account-id "$ACCOUNT" --budget-name "$BUDGET_NAME" >/dev/null 2>&1; then
+  echo "ERROR: budget ${BUDGET_NAME} could not be verified; refusing to deploy." >&2
+  exit 2
+fi
+if [ "${VB_BUDGET_CONFIRMED:-0}" != "1" ]; then
+  echo "Budget verified. Set VB_BUDGET_CONFIRMED=1 to acknowledge and continue." >&2
+  exit 2
+fi
 
 # -------------------------------------------------------------- 3. dynamodb
 aws dynamodb describe-table --table-name "$TABLE" --region "$REGION" >/dev/null 2>&1 || \
@@ -73,6 +88,8 @@ aws dynamodb describe-table --table-name "$TABLE" --region "$REGION" >/dev/null 
     --attribute-definitions AttributeName=id,AttributeType=S \
     --key-schema AttributeName=id,KeyType=HASH \
     --billing-mode PAY_PER_REQUEST >/dev/null
+aws dynamodb update-time-to-live --table-name "$TABLE" --region "$REGION" \
+  --time-to-live-specification Enabled=true,AttributeName=expires_at >/dev/null 2>&1 || true
 echo "table ${TABLE}"
 
 # ------------------------------------------------------------------- 4. iam
@@ -110,12 +127,12 @@ if aws lambda get-function --function-name "$FN" --region "$REGION" >/dev/null 2
     --image-uri "$IMAGE" >/dev/null
   aws lambda update-function-configuration --function-name "$FN" --region "$REGION" \
     --memory-size 1024 --timeout 30 \
-    --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=${TABLE},ALLOWED_ORIGINS=*,AWS_REGION=${REGION}}" >/dev/null
+    --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=${TABLE},ALLOWED_ORIGINS=*}" >/dev/null
 else
   aws lambda create-function --function-name "$FN" --region "$REGION" \
     --package-type Image --code ImageUri="$IMAGE" --role "$ROLE_ARN" \
     --memory-size 1024 --timeout 30 \
-    --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=${TABLE},ALLOWED_ORIGINS=*,AWS_REGION=${REGION}}" >/dev/null
+    --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=${TABLE},ALLOWED_ORIGINS=*}" >/dev/null
 fi
 aws lambda wait function-active --function-name "$FN" --region "$REGION"
 
@@ -148,7 +165,8 @@ window.VB_API = "${API_URL}";
 EOF
 
 aws s3 sync web/ "s3://${BUCKET}/" --delete \
-  --exclude "config.js" --cache-control "public,max-age=300"
+  --exclude "config.js" --exclude "data/*" --exclude "structures/*" \
+  --cache-control "public,max-age=300"
 aws s3 cp web/index.html "s3://${BUCKET}/index.html" --cache-control "no-cache"
 aws s3 cp web/config.js "s3://${BUCKET}/config.js" --cache-control "no-cache"
 aws s3 sync data/ "s3://${BUCKET}/data/" --cache-control "public,max-age=300"
@@ -181,8 +199,6 @@ if [ "$DIST_ID" = "None" ] || [ -z "$DIST_ID" ]; then
    "AllowedMethods":{"Quantity":2,"Items":["GET","HEAD"]},
    "Compress":true,
    "CachePolicyId":"658327ea-f89d-4fab-a63d-7e88639e58f6"},
- "CustomErrorResponses":{"Quantity":1,"Items":[{
-   "ErrorCode":403,"ResponsePagePath":"/index.html","ResponseCode":"200"}]},
  "PriceClass":"PriceClass_100"}
 EOF
   DIST_ID="$(aws cloudfront create-distribution \
@@ -192,6 +208,11 @@ fi
 DIST_ARN="arn:aws:cloudfront::${ACCOUNT}:distribution/${DIST_ID}"
 DIST_DOMAIN="$(aws cloudfront get-distribution --id "$DIST_ID" \
   --query 'Distribution.DomainName' --output text)"
+
+# Restrict CORS to the site after the distribution exists (PRD section 12).
+aws lambda update-function-configuration --function-name "$FN" --region "$REGION" \
+  --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=${TABLE},ALLOWED_ORIGINS=https://${DIST_DOMAIN}}" >/dev/null
+aws lambda wait function-updated --function-name "$FN" --region "$REGION" || true
 
 cat > /tmp/viperbinder-bucket-policy.json <<EOF
 {"Version":"2012-10-17","Statement":[{

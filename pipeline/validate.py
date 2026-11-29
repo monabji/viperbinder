@@ -28,8 +28,11 @@ def main() -> int:
 
     check("five targets", len(targets["targets"]) == 5, f'{len(targets["targets"])} targets')
     check("three species", len(targets["species"]) == 3, f'{len(targets["species"])} species')
-    check("eight matrix columns", len(matrix["columns"]) == 8, f'{len(matrix["columns"])} columns')
-    check("eight homologues listed", len(homologs["toxins"]) == 3, "5 targets + 3 homologues")
+    check("six to ten homologues", 6 <= len(homologs["toxins"]) <= 10,
+          f'{len(homologs["toxins"])} homologues')
+    check("matrix columns = targets + homologues",
+          len(matrix["columns"]) == len(targets["targets"]) + len(homologs["toxins"]),
+          f'{len(matrix["columns"])} columns')
 
     species_ids = {s["id"] for s in targets["species"]}
     target_ids = set()

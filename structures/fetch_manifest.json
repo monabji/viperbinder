@@ -14,7 +14,7 @@
     ],
     "sequence": "SLLEFGKMILEETGKLAIPSYSSYGCYCGWGGKGTPKDATDRCCFVHDCCYGNLPDCNPKSDRYKYKRVNGAIVCEKGTSCENRICECDKAAAICFRQNLNTYSKKYMLYPDFLCKGELKC",
     "sha256": "e5f239d713ad96434d3b4751c00303cbc39564d80582fcc1da9af8102259bb50",
-    "downloaded_utc": "2026-11-29T07:24:19Z",
+    "downloaded_utc": "2026-11-29T08:38:38Z",
     "url": "https://files.rcsb.org/download/1fb2.pdb"
   },
   {
@@ -35,7 +35,7 @@
     ],
     "sequence": "ERKFEKKFIELVVVVDHSMVTKYNNDSTAIRTWIYEMLNTVNEIYLPFNIRVALVGLEFWCNGDLINVTSTADDTLHSFGEWRASDLLNRKRHDHAQLLTNVTLDHSTLGITFVYGMCKSDRSVELILDYSNITFNMAYIIAHEMGHSLGMLHDTKFCTCGAKPCIMFGKESIPPPKEFSSCSYDQYNKYLLKYNPKCILDPPLRKDIASPAVCGN",
     "sha256": "cefd5e0dcc44b45a417d2cc4273d62e57443d7da802e5b78f4b0d9d5a4a71379",
-    "downloaded_utc": "2026-11-29T07:24:19Z",
+    "downloaded_utc": "2026-11-29T08:38:38Z",
     "url": "https://files.rcsb.org/download/9clp.pdb"
   },
   {
@@ -53,7 +53,7 @@
     ],
     "sequence": "NLYQFGRMIWNRTGKLPILSYGSYGCYCGWGGQGPPKDATDRCCLVHDCCYTRVGDCSPKMTLYSYRFENGDIICDNKDPCKRAVCECDREAAICLGENVNTYDKKYKSYEDCTEEVQEC",
     "sha256": "0a8375fa0681292139594721e1e4eb8f48705b7723e74c37c66b8fc74fb4dfdd",
-    "downloaded_utc": "2026-11-29T07:24:19Z",
+    "downloaded_utc": "2026-11-29T08:38:38Z",
     "url": "https://files.rcsb.org/download/1oz6.pdb"
   },
   {
@@ -74,7 +74,7 @@
     ],
     "sequence": "HLMQFETLIMKVAGRSGVWYYGSYGCFCGAGGQGRPQDASDRCCFVHDCCYGKVNGCDPKKDFYTYSEENGAIVCGGDDPCKKEICECDKDAAICFRDNKDTYDNKYWFFPAKNCQEESEPC",
     "sha256": "5729faab5948710df2c8a5bfbfcffc365bbf71ad93917c2472a2e78e91ae5cc1",
-    "downloaded_utc": "2026-11-29T07:24:20Z",
+    "downloaded_utc": "2026-11-29T08:38:42Z",
     "url": "https://alphafold.ebi.ac.uk/files/AF-P20476-F1-model_v6.pdb"
   },
   {
@@ -92,7 +92,7 @@
     ],
     "sequence": "EAGKDCDCGSPANPCCDAATCKLLPGAQCGEGPCCDQCSFMKKGTICRRARGDDLDDYCNGRSAGCPRNPFHA",
     "sha256": "e7a1e491ee655543289a4910683f0d8352b3b568736baccdc611aac18d1bfe12",
-    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "downloaded_utc": "2026-11-29T08:38:42Z",
     "url": "https://alphafold.ebi.ac.uk/files/AF-P17495-F1-model_v6.pdb"
   },
   {
@@ -110,7 +110,7 @@
     ],
     "sequence": "NLFQFGEMILQKTGKEVVHSYAIYGCYCGWGGQGRAQDATDRCCFVHDCCYGTVNDCNPKTATYSYSFENGDIVCGDNDLCLRTVCECDRAAAICLGQNVNTYDKNYEYYSISHCTEESEQC",
     "sha256": "d53d505e1e964b985f2fdc98edd2abd5baf589aa66a95c01893f1567d6d0ad0c",
-    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "downloaded_utc": "2026-11-29T08:38:43Z",
     "url": "https://files.rcsb.org/download/1oqs.pdb"
   },
   {
@@ -128,7 +128,7 @@
     ],
     "sequence": "ECESGPCCRNCKFLKEGTICKRARGDDMDDYCNGKTCDCPRNPHKGPAT",
     "sha256": "5c9e11778037e67c38dd3069b300e0e85c2ff6a721ecf4d2e5e9db941b1e1546",
-    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "downloaded_utc": "2026-11-29T08:38:43Z",
     "url": "https://files.rcsb.org/download/1ro3.pdb"
   },
   {
@@ -146,7 +146,61 @@
     ],
     "sequence": "VVGGDECNINEHPFLVALYTSSSTIHCAGALINREWVLTAAHCDRRNIRIKLGMHSKNIRNEDEQIRVPRGKYFCLNTKPNGLDKDIMLIRLRRPVTYSTHIAPVSLPSRSRGVGSRCRIMGWGKISTTTYPDVPHCTNIFIVKHKWCEPLYWVPADSRTLCAGILGRDTCHGDSGGPLICNGEMHGIVAGGSEPCGHLKPAVYTKVFDYNNWIQSIIAGN",
     "sha256": "e74e1476f85d7bb059d9f5039c1ca1d3f44cb1f5351089ba0fe59e4c2b9e14bd",
-    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "downloaded_utc": "2026-11-29T08:38:43Z",
     "url": "https://files.rcsb.org/download/3s9a.pdb"
+  },
+  {
+    "target_id": "daboia_pla2_isoform",
+    "structure_file": "structures/daboia_pla2_isoform.pdb",
+    "source": "RCSB",
+    "pdb_id": "1Q6V",
+    "uniprot": "P59071",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 121,
+    "residue_numbering": [
+      1,
+      133
+    ],
+    "sequence": "SLLEFGKMILEETGKLAIPSYSSYGCYCGGCGSGTPKDATDRCCFVHCCCYGNLPDCNPKSDRYKYKRVNGAIVCEKGTSCENRICECDKAAAICFRQNLNTYSGKYMLYPDFLCKGELKC",
+    "sha256": "b51575a4d9603aa006208381ae37c980cf7fb0d75237f08092dbc8e71c33d0e2",
+    "downloaded_utc": "2026-11-29T08:38:43Z",
+    "url": "https://files.rcsb.org/download/1q6v.pdb"
+  },
+  {
+    "target_id": "bothrops_pla2",
+    "structure_file": "structures/bothrops_pla2.pdb",
+    "source": "RCSB",
+    "pdb_id": "1XXS",
+    "uniprot": "P0C8M0",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 122,
+    "residue_numbering": [
+      1,
+      133
+    ],
+    "sequence": "SLFELGKMILQETGKNPAKSYGVYGCNCGVGGRGKPKDATDRCCYVHKCCYKKLTGCDPKKDRYSYSWKDKTIVCGENNSCLKELCECDKAVAICLRENLDTYNKKYRYNYLKPACKKADPC",
+    "sha256": "70c75b98e78813c3734209e52346766350756a0b21a7ea9ee70951eaed765f16",
+    "downloaded_utc": "2026-11-29T08:38:43Z",
+    "url": "https://files.rcsb.org/download/1xxs.pdb"
+  },
+  {
+    "target_id": "crotalus_pla2",
+    "structure_file": "structures/crotalus_pla2.pdb",
+    "source": "RCSB",
+    "pdb_id": "1PP2",
+    "uniprot": "P0C8M1",
+    "chain": "L",
+    "residue_range": null,
+    "n_residues": 122,
+    "residue_numbering": [
+      1,
+      133
+    ],
+    "sequence": "SLVQFETLIMKIAGRSGLLWYSAYGCYCGWGGHGLPQDATDRCCFVHDCCYGKATDCNPKTVSYTYSEENGEIICGGDDPCGTQICECDKAAAICFRDNIPSYDNKYWLFPPKDCREEPEPC",
+    "sha256": "1d53324088f848611e412710f42c59666d19d9385632f2ca921efb9c13d500de",
+    "downloaded_utc": "2026-11-29T08:38:43Z",
+    "url": "https://files.rcsb.org/download/1pp2.pdb"
   }
 ]

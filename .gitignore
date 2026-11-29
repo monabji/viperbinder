@@ -22,3 +22,16 @@ runs/**/designs/mpnn_raw/
 .DS_Store
 
 runs/**/boltz_out/
+
+# Prior ideation/scratch from earlier sessions (not part of ViperBinder)
+ASSUMPTIONS.md
+BIOTECH.md
+IDEAS.md
+REPORT.md
+assets/
+millet-blend/
+probes/
+raw/
+run2/
+submissions/
+waves/

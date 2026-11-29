@@ -14,13 +14,13 @@ The gap is not a lack of design tools. It is a lack of a curated, comparable, fi
 
 ## Who it helps
 
-The primary user is a structural biology or antivenom R&D group. They want a shortlist of binder candidates for synthesis and binding assays, and they care about target choice, predicted binding, stability, expression and cross-reactivity. The secondary user is a reviewer who needs to understand the problem, the pipeline, the evidence and the limits in under three minutes. Patients and clinicians are explicitly not users: the app gives no medical advice.
+The primary user is a structural biology or antivenom R&D group. They want a shortlist of binder candidates for synthesis and binding assays, and they care about target choice, predicted interface score, stability, expression and cross-reactivity. The secondary user is a reviewer who needs to understand the problem, the pipeline, the evidence and the limits in under three minutes. Patients and clinicians are explicitly not users: the app gives no medical advice.
 
 ## How the app works
 
 1. Pick one of five toxins from three Indian viper species. Each target shows its structure source, toxin family, hotspot residues and the reason for those hotspots.
-2. Rank candidates by predicted binding, stability and cross-reactivity, or change the weights. The component scores are always visible; the final score is their weighted sum.
-3. Open a candidate to see the predicted complex in 3D, the sequence, pLDDT, ipTM, ipSAE, interface area, net charge, cysteine count and the eight-column cross-reactivity heatmap.
+2. Rank candidates by predicted interface score, stability and cross-reactivity, or change the weights. The component scores are always visible; the final score is their weighted sum.
+3. Open a candidate to see the predicted complex in 3D, the sequence, pLDDT, ipTM, ipSAE, interface area, net charge, cysteine count and the eleven-column cross-reactivity heatmap.
 4. Add up to ten candidates to a shortlist, copy a share link, or print a comparison report with the caveat.
 
 ## What is new
@@ -32,8 +32,8 @@ The primary user is a structural biology or antivenom R&D group. They want a sho
 
 ## What the Round 1 build proves
 
-- A complete, reproducible pipeline can go from public structures to a ranked atlas offline: five targets, 30 exported candidates, eight cross-reactivity columns, predicted complexes and a live app.
-- The atlas runs as a static site on S3 + CloudFront with a FastAPI Lambda for the shortlist and filters.
+- A complete, reproducible pipeline can go from public structures to a ranked atlas offline: five targets, 30 exported candidates, eleven cross-reactivity columns, predicted complexes and a working app (built and tested locally; the AWS URL is pending account credentials).
+- The atlas is packaged to run as a static site on S3 + CloudFront with a FastAPI Lambda for the shortlist and filters; the package and deploy script are in the repository, and the live URL is the remaining external step.
 - The bottleneck is measurable: rigid scaffold docking plus ProteinMPNN produces real complexes, but the predicted interface confidence is low to moderate. That is the honest result, and it defines the next step.
 
 ## The next step

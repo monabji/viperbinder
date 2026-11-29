@@ -76,7 +76,7 @@ def test_candidate_detail_and_matrix():
     body = r.json()
     assert body["candidate"]["id"] == listed["id"]
     assert body["cross_reactivity"]["scores"][listed["target_id"]] is not None
-    assert len(body["cross_reactivity"]["scores"]) == 8
+    assert len(body["cross_reactivity"]["scores"]) == len(client.get("/cross_reactivity").json()["columns"])
 
 
 def test_candidate_404():

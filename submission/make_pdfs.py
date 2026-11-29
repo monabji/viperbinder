@@ -24,18 +24,18 @@ TEMPLATE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>{title}</title>
 <style>
-@page {{ size: A4; margin: 18mm 17mm; }}
+@page {{ size: A4; margin: 15mm 15mm; }}
 * {{ box-sizing: border-box; }}
 body {{ font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
-  font-size: 9.8pt; line-height: 1.5; color: #101A16; margin: 0; }}
-h1 {{ font-family: Georgia, "Times New Roman", serif; font-size: 23pt; line-height: 1.06;
+  font-size: 9.2pt; line-height: 1.42; color: #101A16; margin: 0; }}
+h1 {{ font-family: Georgia, "Times New Roman", serif; font-size: 21pt; line-height: 1.06;
   letter-spacing: -0.02em; margin: 0 0 6pt; }}
-h2 {{ font-family: Georgia, serif; font-size: 13pt; margin: 14pt 0 4pt; }}
+h2 {{ font-family: Georgia, serif; font-size: 12pt; margin: 11pt 0 3pt; }}
 h3 {{ font-size: 10.5pt; margin: 10pt 0 3pt; }}
 p {{ margin: 0 0 6pt; }}
 ul, ol {{ margin: 0 0 7pt; padding-left: 16pt; }}
 li {{ margin-bottom: 2.5pt; }}
-table {{ width: 100%; border-collapse: collapse; font-size: 8.6pt; margin: 6pt 0 9pt; }}
+table {{ width: 100%; border-collapse: collapse; font-size: 8.2pt; margin: 6pt 0 9pt; }}
 th, td {{ border-bottom: 0.5pt solid #bbb; padding: 3pt 4pt; text-align: left; vertical-align: top; }}
 th {{ font-size: 7.6pt; text-transform: uppercase; letter-spacing: 0.04em; color: #555; }}
 blockquote {{ margin: 8pt 0; padding: 7pt 9pt; border-left: 2.5pt solid #B5452A;

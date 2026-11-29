@@ -36,7 +36,7 @@ Query parameters for `/candidates`:
 | `min_binding` | 0–1 | component score floor |
 | `max_length` | 10–300 | residues |
 | `max_cysteines` | 0–20 | |
-| `min_coverage` | 0–1 | fraction of matrix columns at or above 0.60 |
+| `min_coverage` | 0–1 | component coverage score (relative to the measured cognate score across the non-cognate panel columns; see `data/methods.md`) |
 | `limit` | 1–200 | default 100 |
 
 ## Examples

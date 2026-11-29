@@ -39,6 +39,7 @@ The PRD describes RFdiffusion/BoltzGen backbones, ProteinMPNN sequences and Bolt
 ## Submission
 
 - The demo video is recorded from the live app if a live URL exists; otherwise from the local production build and clearly labelled as a local preview. The script follows PRD section 15.
+- The public repository is https://github.com/monabji/viperbinder.
 - No Google Drive credentials are available. The `submission/` folder is built to the Drive structure so it can be uploaded in one step.
 
 ## Open questions

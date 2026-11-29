@@ -5,7 +5,7 @@ Indian viper venoms. Round 1 submission for the Campus to Cloud Hackathon
 (sponsored by AWS), Techfest 2026–27.
 
 **Live URL:** pending AWS credentials; see `docs/deploy.md` and `submission/05_Live_URL.txt`.
-**Repository:** this folder.
+**Repository:** https://github.com/monabji/viperbinder
 
 > ViperBinder is a computational research tool. It ranks protein candidates for
 > laboratory testing. It does not provide a therapeutic, a dose, a treatment plan

@@ -216,8 +216,9 @@ the repository root unless noted. The full machine-readable evidence is in
   - `ffprobe` → 140.0 s, under the 3-minute limit.
   - The caveat appears in the video (masthead, detail, spoken), the brief, the
     build summary and the app.
-- Remaining risk: the repository is not public yet and the Drive folder is not
-  uploaded (no credentials / no final live URL). The folder is ready to upload.
+- Repository: https://github.com/monabji/viperbinder (public, pushed 2026-11-29).
+- Remaining risk: the live AWS URL is pending credentials, and the Drive folder
+  is not uploaded (no Drive credentials). The folder is ready to upload.
 
 ## Council gate
 
@@ -278,4 +279,4 @@ Both are labelled PENDING in `submission/04_Repository_Link.txt` and
 | 4. API | done | round 2 council |
 | 5. UI | done | round 2 council |
 | 6. AWS deployment | blocked on AWS credentials | local checks pass |
-| 7. Submission package | package ready | external blockers: public repo + live URL |
+| 7. Submission package | package ready | public repo done; live URL pending credentials |

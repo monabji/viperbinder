@@ -15,7 +15,7 @@ The product definition is in [`PRD.md`](./PRD.md). The operating rules are in [`
 | 4. API | done | consolidated final gate | 2026-11-29 | 14 tests pass; local curl evidence in docs/api_checks.txt |
 | 5. UI | done | consolidated final gate | 2026-11-29 | 390 px and 1440 px screenshots; caveat on every screen |
 | 6. AWS deployment | blocked | local checks pass | 2026-11-29 | no AWS CLI or credentials; deploy.sh ready |
-| 7. Submission package | in progress | pending final gate | 2026-11-29 | briefs, video, evidence folder; public repo and live URL pending |
+| 7. Submission package | in progress | pending final gate | 2026-11-29 | briefs, video, evidence folder; public repo done; live URL pending |
 
 Status values: not started, in progress, blocked, done. Council values: not run, pass, pass with issues, fail.
 

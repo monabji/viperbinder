@@ -18,7 +18,7 @@ Indian viper venoms. Round 1 submission for the Campus to Cloud Hackathon
 - Three species: *Daboia russelii*, *Echis carinatus*, *Craspedocephalus gramineus*.
 - Five toxins: Russell's viper PLA2, saw-scaled viper ecarin and PLA2, bamboo pit
   viper PLA2 and trigramin.
-- 30 ranked candidates with predicted binding, stability and cross-reactivity
+- 30 ranked candidates with predicted interface scores, stability and cross-reactivity
   across a panel of eleven viper toxins.
 - Candidate detail: predicted complex, sequence, metrics, heatmap, method notes.
 - Shortlist, share link, printable comparison report.

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ubiquitin",
+    "pdb_id": "1UBQ",
+    "chain": "A",
+    "file": "structures/scaffolds/ubiquitin.pdb",
+    "n_residues": 76,
+    "sha256": "f011608ef7b842701fddf4b3beb320e0037ee9c2d89c526061776fde058fd8c7",
+    "downloaded_utc": "2026-11-29T07:30:03Z"
+  },
+  {
+    "id": "gb1",
+    "pdb_id": "1GB1",
+    "chain": "A",
+    "file": "structures/scaffolds/gb1.pdb",
+    "n_residues": 56,
+    "sha256": "f09cb9c92acb52da1a81bdd7b0ac168957e8d2ad2e4d59271c0533422912adba",
+    "downloaded_utc": "2026-11-29T07:30:03Z"
+  },
+  {
+    "id": "zdomain",
+    "pdb_id": "1Q2N",
+    "chain": "A",
+    "file": "structures/scaffolds/zdomain.pdb",
+    "n_residues": 58,
+    "sha256": "5dc33e85748882f1b3d88b13d7b7c8a328d22756b95768ded7a1727bd5e57c13",
+    "downloaded_utc": "2026-11-29T07:30:03Z"
+  },
+  {
+    "id": "sh3",
+    "pdb_id": "1SHG",
+    "chain": "A",
+    "file": "structures/scaffolds/sh3.pdb",
+    "n_residues": 57,
+    "sha256": "7c6c784bfbe6ba9295d1ef5839f63521dfd7ecd75e88e23cf62a12bf80da416c",
+    "downloaded_utc": "2026-11-29T07:30:03Z"
+  },
+  {
+    "id": "fn3",
+    "pdb_id": "1FNA",
+    "chain": "A",
+    "file": "structures/scaffolds/fn3.pdb",
+    "n_residues": 91,
+    "sha256": "ed2ee0c3b5458bd8085549b8fef839284933bdbc4312822144f9d08a41cfe626",
+    "downloaded_utc": "2026-11-29T07:30:03Z"
+  },
+  {
+    "id": "titin_i27",
+    "pdb_id": "1TIT",
+    "chain": "A",
+    "file": "structures/scaffolds/titin_i27.pdb",
+    "n_residues": 89,
+    "sha256": "b1c84363cf8eaf989b9e6ccea430f88d234ea3de92b2c5cd8a1d61e1538dd26c",
+    "downloaded_utc": "2026-11-29T07:30:03Z"
+  }
+]

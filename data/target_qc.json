@@ -1,0 +1,602 @@
+{
+  "targets": [
+    {
+      "id": "daboia_pla2",
+      "file": "structures/daboia_pla2.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 121,
+      "residue_range": [
+        1,
+        133
+      ],
+      "sequence": "SLLEFGKMILEETGKLAIPSYSSYGCYCGWGGKGTPKDATDRCCFVHDCCYGNLPDCNPKSDRYKYKRVNGAIVCEKGTSCENRICECDKAAAICFRQNLNTYSKKYMLYPDFLCKGELKC",
+      "sequence_length": 121,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          15,
+          15
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          123,
+          123
+        ],
+        [
+          132,
+          132
+        ]
+      ],
+      "mean_bfactor": 47.12,
+      "hotspots": [
+        {
+          "resseq": 46,
+          "expected": "PHE",
+          "found": "PHE",
+          "name_matches": true,
+          "sasa_a2": 30.2,
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 47,
+          "expected": "VAL",
+          "found": "VAL",
+          "name_matches": true,
+          "sasa_a2": 85.5,
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 52,
+          "expected": "TYR",
+          "found": "TYR",
+          "name_matches": true,
+          "sasa_a2": 38.2,
+          "role": "Substrate channel wall"
+        },
+        {
+          "resseq": 54,
+          "expected": "ASN",
+          "found": "ASN",
+          "name_matches": true,
+          "sasa_a2": 107.2,
+          "role": "Channel rim, hydrogen-bond anchor"
+        },
+        {
+          "resseq": 69,
+          "expected": "LYS",
+          "found": "LYS",
+          "name_matches": true,
+          "sasa_a2": 123.3,
+          "role": "Exposed interfacial lysine"
+        },
+        {
+          "resseq": 72,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 163.7,
+          "role": "Exposed interfacial arginine"
+        }
+      ],
+      "hotspot_patch_span_a": 21.1,
+      "centroid": [
+        13.49,
+        23.96,
+        -10.21
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true,
+        "hotspots_present": true,
+        "hotspot_count_3_to_8": true,
+        "compact_patch": true
+      },
+      "pass": true
+    },
+    {
+      "id": "echis_ecarin",
+      "file": "structures/echis_ecarin.pdb",
+      "source": "RCSB",
+      "method": "Cryo-EM",
+      "n_residues": 216,
+      "residue_range": [
+        195,
+        410
+      ],
+      "sequence": "ERKFEKKFIELVVVVDHSMVTKYNNDSTAIRTWIYEMLNTVNEIYLPFNIRVALVGLEFWCNGDLINVTSTADDTLHSFGEWRASDLLNRKRHDHAQLLTNVTLDHSTLGITFVYGMCKSDRSVELILDYSNITFNMAYIIAHEMGHSLGMLHDTKFCTCGAKPCIMFGKESIPPPKEFSSCSYDQYNKYLLKYNPKCILDPPLRKDIASPAVCGN",
+      "sequence_length": 216,
+      "hetero": [],
+      "missing_residue_runs": [],
+      "mean_bfactor": 64.03,
+      "hotspots": [
+        {
+          "resseq": 399,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 220.1,
+          "role": "Exposed C-terminal loop (exosite-adjacent)"
+        },
+        {
+          "resseq": 400,
+          "expected": "LYS",
+          "found": "LYS",
+          "name_matches": true,
+          "sasa_a2": 162.2,
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 401,
+          "expected": "ASP",
+          "found": "ASP",
+          "name_matches": true,
+          "sasa_a2": 80.8,
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 404,
+          "expected": "SER",
+          "found": "SER",
+          "name_matches": true,
+          "sasa_a2": 35.1,
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 405,
+          "expected": "PRO",
+          "found": "PRO",
+          "name_matches": true,
+          "sasa_a2": 74.7,
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 406,
+          "expected": "ALA",
+          "found": "ALA",
+          "name_matches": true,
+          "sasa_a2": 109.6,
+          "role": "Exposed C-terminal loop"
+        }
+      ],
+      "hotspot_patch_span_a": 12.0,
+      "centroid": [
+        154.32,
+        144.06,
+        126.63
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true,
+        "hotspots_present": true,
+        "hotspot_count_3_to_8": true,
+        "compact_patch": true
+      },
+      "pass": true
+    },
+    {
+      "id": "echis_pla2",
+      "file": "structures/echis_pla2.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 120,
+      "residue_range": [
+        1,
+        133
+      ],
+      "sequence": "NLYQFGRMIWNRTGKLPILSYGSYGCYCGWGGQGPPKDATDRCCLVHDCCYTRVGDCSPKMTLYSYRFENGDIICDNKDPCKRAVCECDREAAICLGENVNTYDKKYKSYEDCTEEVQEC",
+      "sequence_length": 120,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          15,
+          15
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          66
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          123,
+          124
+        ],
+        [
+          132,
+          132
+        ]
+      ],
+      "mean_bfactor": 31.33,
+      "hotspots": [
+        {
+          "resseq": 47,
+          "expected": "VAL",
+          "found": "VAL",
+          "name_matches": true,
+          "sasa_a2": 67.4,
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 52,
+          "expected": "TYR",
+          "found": "TYR",
+          "name_matches": true,
+          "sasa_a2": 50.4,
+          "role": "Substrate channel wall"
+        },
+        {
+          "resseq": 54,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 158.3,
+          "role": "Exposed channel rim"
+        },
+        {
+          "resseq": 69,
+          "expected": "LYS",
+          "found": "LYS",
+          "name_matches": true,
+          "sasa_a2": 132.3,
+          "role": "Exposed interfacial lysine"
+        },
+        {
+          "resseq": 72,
+          "expected": "LEU",
+          "found": "LEU",
+          "name_matches": true,
+          "sasa_a2": 112.4,
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 100,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 75.0,
+          "role": "Exposed interfacial arginine"
+        }
+      ],
+      "hotspot_patch_span_a": 20.6,
+      "centroid": [
+        51.31,
+        7.25,
+        4.93
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true,
+        "hotspots_present": true,
+        "hotspot_count_3_to_8": true,
+        "compact_patch": true
+      },
+      "pass": true
+    },
+    {
+      "id": "gramineus_pla2",
+      "file": "structures/gramineus_pla2.pdb",
+      "source": "AlphaFold",
+      "method": "AlphaFold 2 prediction",
+      "n_residues": 122,
+      "residue_range": [
+        17,
+        138
+      ],
+      "sequence": "HLMQFETLIMKVAGRSGVWYYGSYGCFCGAGGQGRPQDASDRCCFVHDCCYGKVNGCDPKKDFYTYSEENGAIVCGGDDPCKKEICECDKDAAICFRDNKDTYDNKYWFFPAKNCQEESEPC",
+      "sequence_length": 122,
+      "hetero": [],
+      "missing_residue_runs": [],
+      "mean_bfactor": 96.24,
+      "hotspots": [
+        {
+          "resseq": 63,
+          "expected": "HIS",
+          "found": "HIS",
+          "name_matches": true,
+          "sasa_a2": 22.7,
+          "role": "Catalytic histidine"
+        },
+        {
+          "resseq": 64,
+          "expected": "ASP",
+          "found": "ASP",
+          "name_matches": true,
+          "sasa_a2": 57.9,
+          "role": "Calcium-coordinating aspartate"
+        },
+        {
+          "resseq": 67,
+          "expected": "TYR",
+          "found": "TYR",
+          "name_matches": true,
+          "sasa_a2": 21.9,
+          "role": "Substrate channel wall"
+        },
+        {
+          "resseq": 69,
+          "expected": "LYS",
+          "found": "LYS",
+          "name_matches": true,
+          "sasa_a2": 123.9,
+          "role": "Exposed channel rim"
+        },
+        {
+          "resseq": 106,
+          "expected": "LYS",
+          "found": "LYS",
+          "name_matches": true,
+          "sasa_a2": 29.2,
+          "role": "Exposed interfacial lysine"
+        },
+        {
+          "resseq": 113,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 112.9,
+          "role": "Exposed interfacial arginine"
+        }
+      ],
+      "hotspot_patch_span_a": 23.2,
+      "centroid": [
+        -0.31,
+        -1.96,
+        -0.79
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true,
+        "hotspots_present": true,
+        "hotspot_count_3_to_8": true,
+        "compact_patch": true
+      },
+      "pass": true
+    },
+    {
+      "id": "gramineus_disintegrin",
+      "file": "structures/gramineus_disintegrin.pdb",
+      "source": "AlphaFold",
+      "method": "AlphaFold 2 prediction",
+      "n_residues": 73,
+      "residue_range": [
+        1,
+        73
+      ],
+      "sequence": "EAGKDCDCGSPANPCCDAATCKLLPGAQCGEGPCCDQCSFMKKGTICRRARGDDLDDYCNGRSAGCPRNPFHA",
+      "sequence_length": 73,
+      "hetero": [],
+      "missing_residue_runs": [],
+      "mean_bfactor": 87.32,
+      "hotspots": [
+        {
+          "resseq": 49,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 167.0,
+          "role": "RGD-flanking basic residue"
+        },
+        {
+          "resseq": 51,
+          "expected": "ARG",
+          "found": "ARG",
+          "name_matches": true,
+          "sasa_a2": 204.9,
+          "role": "RGD arginine"
+        },
+        {
+          "resseq": 52,
+          "expected": "GLY",
+          "found": "GLY",
+          "name_matches": true,
+          "sasa_a2": 81.6,
+          "role": "RGD glycine"
+        },
+        {
+          "resseq": 53,
+          "expected": "ASP",
+          "found": "ASP",
+          "name_matches": true,
+          "sasa_a2": 157.7,
+          "role": "RGD aspartate, integrin metal-ion-dependent adhesion site contact"
+        },
+        {
+          "resseq": 54,
+          "expected": "ASP",
+          "found": "ASP",
+          "name_matches": true,
+          "sasa_a2": 72.0,
+          "role": "RGD+1 aspartate"
+        }
+      ],
+      "hotspot_patch_span_a": 11.1,
+      "centroid": [
+        1.28,
+        1.16,
+        2.58
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true,
+        "hotspots_present": true,
+        "hotspot_count_3_to_8": true,
+        "compact_patch": true
+      },
+      "pass": true
+    }
+  ],
+  "homologs": [
+    {
+      "id": "daboia_pla2_siamensis",
+      "file": "structures/daboia_pla2_siamensis.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 122,
+      "residue_range": [
+        1,
+        133
+      ],
+      "sequence": "NLFQFGEMILQKTGKEVVHSYAIYGCYCGWGGQGRAQDATDRCCFVHDCCYGTVNDCNPKTATYSYSFENGDIVCGDNDLCLRTVCECDRAAAICLGQNVNTYDKNYEYYSISHCTEESEQC",
+      "sequence_length": 122,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          15,
+          15
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          67
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          123,
+          123
+        ]
+      ],
+      "mean_bfactor": 23.92,
+      "hotspots": [],
+      "hotspot_patch_span_a": null,
+      "centroid": [
+        32.45,
+        37.41,
+        36.95
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true
+      },
+      "pass": true
+    },
+    {
+      "id": "echis_echistatin",
+      "file": "structures/echis_echistatin.pdb",
+      "source": "RCSB",
+      "method": "NMR, 20 conformers",
+      "n_residues": 49,
+      "residue_range": [
+        1,
+        49
+      ],
+      "sequence": "ECESGPCCRNCKFLKEGTICKRARGDDMDDYCNGKTCDCPRNPHKGPAT",
+      "sequence_length": 49,
+      "hetero": [],
+      "missing_residue_runs": [],
+      "mean_bfactor": 0.0,
+      "hotspots": [],
+      "hotspot_patch_span_a": null,
+      "centroid": [
+        0.26,
+        -0.7,
+        -0.18
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true
+      },
+      "pass": true
+    },
+    {
+      "id": "daboia_rvvv",
+      "file": "structures/daboia_rvvv.pdb",
+      "source": "RCSB",
+      "method": "X-ray diffraction",
+      "n_residues": 234,
+      "residue_range": [
+        16,
+        245
+      ],
+      "sequence": "VVGGDECNINEHPFLVALYTSASSTIHCAGALINREWVLTAAHCDRRNIRIKLGMHSKNIRNEDEQIRVPRGKYFCLNTKFPNGLDKDIMLIRLRRPVTYSTHIAPVSLPSRSRGVGSRCRIMGWGKISTTTYPDVPHCTNIFIVKHKWCEPLYPWVPADSRTLCAGILKGGRDTCHGDSGGPLICNGEMHGIVAGGSEPCGQHLKPAVYTKVFDYNNWIQSIIAGNRTVTCPP",
+      "sequence_length": 234,
+      "hetero": [],
+      "missing_residue_runs": [
+        [
+          61,
+          61
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          150,
+          151
+        ],
+        [
+          203,
+          206
+        ]
+      ],
+      "mean_bfactor": 28.59,
+      "hotspots": [],
+      "hotspot_patch_span_a": null,
+      "centroid": [
+        21.83,
+        14.65,
+        28.24
+      ],
+      "checks": {
+        "single_chain": true,
+        "no_waters": true,
+        "no_ligands": true,
+        "confidence_ok": true
+      },
+      "pass": true
+    }
+  ]
+}

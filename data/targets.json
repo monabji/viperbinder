@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-11-29",
+  "note": "Targets for the ViperBinder Round 1 atlas. Residue numbers refer to the structure file in structures/, not to UniProt numbering. Hotspots are surface-exposed residues that define the binder epitope; catalytic residues at the base of the site are named in the rationale. Every value is traceable to RCSB PDB, UniProt or AlphaFold DB; see data/sources.md.",
+  "species": [
+    {
+      "id": "daboia_russelii",
+      "common_name": "Russell's viper",
+      "scientific_name": "Daboia russelii",
+      "region": "Indian subcontinent",
+      "medical_note": "A leading cause of snakebite death in India; venom causes coagulopathy, bleeding and acute kidney injury."
+    },
+    {
+      "id": "echis_carinatus",
+      "common_name": "Indian saw-scaled viper",
+      "scientific_name": "Echis carinatus",
+      "region": "Indian subcontinent",
+      "medical_note": "Small, aggressive viper; venom is strongly procoagulant and causes uncontrolled bleeding."
+    },
+    {
+      "id": "craspedocephalus_gramineus",
+      "common_name": "Indian bamboo pit viper",
+      "scientific_name": "Craspedocephalus gramineus",
+      "region": "Western Ghats and peninsular India",
+      "medical_note": "Arboreal pit viper; bites cause local tissue damage and haemostatic disturbance. No experimental structure of its venom toxins is available, so AlphaFold DB models are used."
+    }
+  ],
+  "targets": [
+    {
+      "id": "daboia_pla2",
+      "name": "Basic phospholipase A2 VRV-PL-VIIIa",
+      "short_name": "Russell's viper PLA2",
+      "species_id": "daboia_russelii",
+      "toxin_family": "Phospholipase A2 (group IIA)",
+      "uniprot": "P59071",
+      "role_in_envenoming": "Hydrolyses membrane phospholipids and drives local inflammation, myotoxicity and oedema. A major abundant toxin in Russell's viper venom.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1FB2",
+        "chain": "A",
+        "method": "X-ray diffraction",
+        "resolution_a": 1.95,
+        "file": "structures/daboia_pla2.pdb",
+        "construct": "Mature chain A, residues 1-133 (121 resolved residues)"
+      },
+      "hotspots": [
+        {
+          "resseq": 46,
+          "resname": "PHE",
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 47,
+          "resname": "VAL",
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 52,
+          "resname": "TYR",
+          "role": "Substrate channel wall"
+        },
+        {
+          "resseq": 54,
+          "resname": "ASN",
+          "role": "Channel rim, hydrogen-bond anchor"
+        },
+        {
+          "resseq": 69,
+          "resname": "LYS",
+          "role": "Exposed interfacial lysine"
+        },
+        {
+          "resseq": 72,
+          "resname": "ARG",
+          "role": "Exposed interfacial arginine"
+        }
+      ],
+      "catalytic_residues": [
+        48,
+        49,
+        99
+      ],
+      "hotspot_rationale": "The catalytic dyad His48-Asp99 sits at the base of a hydrophobic substrate channel, with Asp49 coordinating the catalytic calcium. The chosen hotspots are the surface-exposed rim of that channel (Phe46, Val47, Tyr52, Asn54, Lys69, Arg72). A binder that covers this rim can occlude the channel entrance without needing to reach the buried catalytic dyad. Residue surface accessibilities were computed with Shrake-Rupley on the deposited coordinates.",
+      "references": [
+        "RCSB 1FB2",
+        "UniProt P59071"
+      ]
+    },
+    {
+      "id": "echis_ecarin",
+      "name": "Ecarin (zinc metalloproteinase prothrombin activator)",
+      "short_name": "Saw-scaled viper ecarin",
+      "species_id": "echis_carinatus",
+      "toxin_family": "Snake venom metalloproteinase (M12B, ADAM-like)",
+      "uniprot": "Q90495",
+      "role_in_envenoming": "Activates prothrombin to meizothrombin and consumes clotting factors, producing the defibrination and bleeding seen in saw-scaled viper bites.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "9CLP",
+        "chain": "A",
+        "method": "Cryo-EM",
+        "resolution_a": 3.43,
+        "file": "structures/echis_ecarin.pdb",
+        "construct": "Catalytic metalloproteinase domain, residues 195-410 of chain A (the deposited chain runs 195-614; the disintegrin and cysteine-rich domains are removed)",
+        "residue_range": [
+          195,
+          410
+        ]
+      },
+      "hotspots": [
+        {
+          "resseq": 399,
+          "resname": "ARG",
+          "role": "Exposed C-terminal loop (exosite-adjacent)"
+        },
+        {
+          "resseq": 400,
+          "resname": "LYS",
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 401,
+          "resname": "ASP",
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 404,
+          "resname": "SER",
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 405,
+          "resname": "PRO",
+          "role": "Exposed C-terminal loop"
+        },
+        {
+          "resseq": 406,
+          "resname": "ALA",
+          "role": "Exposed C-terminal loop"
+        }
+      ],
+      "catalytic_residues": [
+        337,
+        338,
+        341
+      ],
+      "hotspot_rationale": "Ecarin is a metzincin. The HEXXH zinc site (His337-Glu338-His341) and the S1 cleft are buried in a narrow groove; rigid scaffolds cannot reach them without severe clashes. The chosen epitope is the exposed, convex C-terminal loop at the junction with the disintegrin-like domain (Arg399-Lys400-Asp401-Ser404-Pro405-Ala406). It is accessible in 9CLP (per-residue SASA 72-220 A^2) and is a plausible exosite-adjacent surface: a binder there may sterically interfere with prothrombin engagement, but this is a hypothesis, not a demonstrated mechanism. The catalytic residues are recorded separately and are not used as docking hotspots.",
+      "references": [
+        "RCSB 9CLP",
+        "UniProt Q90495"
+      ]
+    },
+    {
+      "id": "echis_pla2",
+      "name": "Acidic phospholipase A2 EC-I",
+      "short_name": "Saw-scaled viper PLA2",
+      "species_id": "echis_carinatus",
+      "toxin_family": "Phospholipase A2 (group IIA)",
+      "uniprot": "Q7T3S7",
+      "role_in_envenoming": "Phospholipase activity contributes to local tissue damage and platelet inhibition; the C-terminal region has been linked to platelet-aggregation inhibition.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1OZ6",
+        "chain": "A",
+        "method": "X-ray diffraction",
+        "resolution_a": 2.6,
+        "file": "structures/echis_pla2.pdb",
+        "construct": "Mature chain A, residues 1-133 (120 resolved residues)"
+      },
+      "hotspots": [
+        {
+          "resseq": 47,
+          "resname": "VAL",
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 52,
+          "resname": "TYR",
+          "role": "Substrate channel wall"
+        },
+        {
+          "resseq": 54,
+          "resname": "ARG",
+          "role": "Exposed channel rim"
+        },
+        {
+          "resseq": 69,
+          "resname": "LYS",
+          "role": "Exposed interfacial lysine"
+        },
+        {
+          "resseq": 72,
+          "resname": "LEU",
+          "role": "Hydrophobic channel rim"
+        },
+        {
+          "resseq": 100,
+          "resname": "ARG",
+          "role": "Exposed interfacial arginine"
+        }
+      ],
+      "catalytic_residues": [
+        48,
+        49,
+        99
+      ],
+      "hotspot_rationale": "Same group IIA architecture as the Russell's viper PLA2: catalytic His48 and Asp99 with the calcium-coordinating Asp49. The selected surface residues (Val47, Tyr52, Arg54, Lys69, Leu72, Arg100) line the channel entrance. Covering them is expected to obstruct phospholipid substrate entry.",
+      "references": [
+        "RCSB 1OZ6",
+        "UniProt Q7T3S7"
+      ]
+    },
+    {
+      "id": "gramineus_pla2",
+      "name": "Acidic phospholipase A2 1",
+      "short_name": "Bamboo pit viper PLA2",
+      "species_id": "craspedocephalus_gramineus",
+      "toxin_family": "Phospholipase A2 (group IIA)",
+      "uniprot": "P20476",
+      "role_in_envenoming": "Venom phospholipase associated with local inflammation and tissue damage in bites by Indian pit vipers.",
+      "structure": {
+        "source": "AlphaFold",
+        "uniprot": "P20476",
+        "afdb_id": "AF-P20476-F1",
+        "afdb_version": 6,
+        "chain": "A",
+        "method": "AlphaFold 2 prediction",
+        "mean_plddt": 90.5,
+        "file": "structures/gramineus_pla2.pdb",
+        "construct": "Mature chain, residues 17-138 (signal peptide 1-16 removed)",
+        "residue_range": [
+          17,
+          138
+        ]
+      },
+      "hotspots": [
+        {
+          "resseq": 63,
+          "resname": "HIS",
+          "role": "Catalytic histidine"
+        },
+        {
+          "resseq": 64,
+          "resname": "ASP",
+          "role": "Calcium-coordinating aspartate"
+        },
+        {
+          "resseq": 67,
+          "resname": "TYR",
+          "role": "Substrate channel wall"
+        },
+        {
+          "resseq": 69,
+          "resname": "LYS",
+          "role": "Exposed channel rim"
+        },
+        {
+          "resseq": 106,
+          "resname": "LYS",
+          "role": "Exposed interfacial lysine"
+        },
+        {
+          "resseq": 113,
+          "resname": "ARG",
+          "role": "Exposed interfacial arginine"
+        }
+      ],
+      "catalytic_residues": [
+        63,
+        105
+      ],
+      "hotspot_rationale": "No experimental structure exists for this species, so the AlphaFold DB model (mean pLDDT 90.5) is used. The model aligns to the Russell's viper PLA2 with the same group IIA fold; catalytic His63 and Asp105 are 7.2 A apart (CA), consistent with the catalytic dyad. The hotspot set is the exposed channel rim (Asp64, Tyr67, Lys69, Lys106, Arg113) around that dyad. The model is a prediction, not an experimental structure, and is labelled as such in the app.",
+      "references": [
+        "AlphaFold DB AF-P20476-F1",
+        "UniProt P20476"
+      ]
+    },
+    {
+      "id": "gramineus_disintegrin",
+      "name": "Disintegrin trigramin-beta-2",
+      "short_name": "Bamboo pit viper disintegrin",
+      "species_id": "craspedocephalus_gramineus",
+      "toxin_family": "Disintegrin (RGD-containing)",
+      "uniprot": "P17495",
+      "role_in_envenoming": "RGD-containing disintegrin that competes with fibrinogen for platelet integrin alphaIIb-beta3 and inhibits platelet aggregation, contributing to bleeding.",
+      "structure": {
+        "source": "AlphaFold",
+        "uniprot": "P17495",
+        "afdb_id": "AF-P17495-F1",
+        "afdb_version": 6,
+        "chain": "A",
+        "method": "AlphaFold 2 prediction",
+        "mean_plddt": 87.06,
+        "file": "structures/gramineus_disintegrin.pdb",
+        "construct": "Full mature chain, residues 1-73"
+      },
+      "hotspots": [
+        {
+          "resseq": 49,
+          "resname": "ARG",
+          "role": "RGD-flanking basic residue"
+        },
+        {
+          "resseq": 51,
+          "resname": "ARG",
+          "role": "RGD arginine"
+        },
+        {
+          "resseq": 52,
+          "resname": "GLY",
+          "role": "RGD glycine"
+        },
+        {
+          "resseq": 53,
+          "resname": "ASP",
+          "role": "RGD aspartate, integrin metal-ion-dependent adhesion site contact"
+        },
+        {
+          "resseq": 54,
+          "resname": "ASP",
+          "role": "RGD+1 aspartate"
+        }
+      ],
+      "catalytic_residues": [],
+      "hotspot_rationale": "The RGD tripeptide (Arg51-Gly52-Asp53) is the integrin-binding motif and is fully solvent-exposed in the AlphaFold model (per-residue SASA 205, 82 and 158 A2). Arg49 and Asp54 flank the motif and form the extended recognition loop. A binder covering this loop is expected to compete with integrin alphaIIb-beta3.",
+      "references": [
+        "AlphaFold DB AF-P17495-F1",
+        "UniProt P17495"
+      ]
+    }
+  ]
+}

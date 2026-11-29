@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "note": "Related toxins used as columns of the cross-reactivity matrix. They are not selectable targets in Round 1. Structures are handled exactly like targets: one chain, protein atoms only.",
+  "toxins": [
+    {
+      "id": "daboia_pla2_siamensis",
+      "name": "Acidic phospholipase A2 RV-7",
+      "species_id": "daboia_siamensis",
+      "species_name": "Daboia siamensis",
+      "toxin_family": "Phospholipase A2 (group IIA)",
+      "uniprot": "P31100",
+      "relation": "Eastern Russell's viper orthologue of the Daboia russelii PLA2; used to test whether a binder tolerates a natural PLA2 isoform.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1OQS",
+        "chain": "A",
+        "method": "X-ray diffraction",
+        "resolution_a": 1.9,
+        "file": "structures/daboia_pla2_siamensis.pdb",
+        "construct": "Chain A, residues 1-133"
+      }
+    },
+    {
+      "id": "echis_echistatin",
+      "name": "Echistatin",
+      "species_id": "echis_carinatus",
+      "species_name": "Echis carinatus",
+      "toxin_family": "Disintegrin (RGD-containing)",
+      "uniprot": "P17347",
+      "relation": "Short RGD disintegrin from the same venom as ecarin; sequence-distant from the disintegrin target and structurally compact, so it is a useful negative control.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "1RO3",
+        "chain": "A",
+        "method": "NMR, 20 conformers",
+        "resolution_a": null,
+        "file": "structures/echis_echistatin.pdb",
+        "construct": "Model 1, residues 1-49"
+      }
+    },
+    {
+      "id": "daboia_rvvv",
+      "name": "Factor V activator RVV-V gamma",
+      "species_id": "daboia_siamensis",
+      "species_name": "Daboia siamensis",
+      "toxin_family": "Snake venom serine protease (S1)",
+      "uniprot": "P18965",
+      "relation": "Russell's viper serine protease that activates factor V. Different fold and function from the five targets, included as an out-of-family specificity control.",
+      "structure": {
+        "source": "RCSB",
+        "pdb_id": "3S9A",
+        "chain": "A",
+        "method": "X-ray diffraction",
+        "resolution_a": 1.9,
+        "file": "structures/daboia_rvvv.pdb",
+        "construct": "Chain A, residues 16-245"
+      }
+    }
+  ]
+}

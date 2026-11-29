@@ -1,0 +1,152 @@
+[
+  {
+    "target_id": "daboia_pla2",
+    "structure_file": "structures/daboia_pla2.pdb",
+    "source": "RCSB",
+    "pdb_id": "1FB2",
+    "uniprot": "P59071",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 121,
+    "residue_numbering": [
+      1,
+      133
+    ],
+    "sequence": "SLLEFGKMILEETGKLAIPSYSSYGCYCGWGGKGTPKDATDRCCFVHDCCYGNLPDCNPKSDRYKYKRVNGAIVCEKGTSCENRICECDKAAAICFRQNLNTYSKKYMLYPDFLCKGELKC",
+    "sha256": "e5f239d713ad96434d3b4751c00303cbc39564d80582fcc1da9af8102259bb50",
+    "downloaded_utc": "2026-11-29T07:24:19Z",
+    "url": "https://files.rcsb.org/download/1fb2.pdb"
+  },
+  {
+    "target_id": "echis_ecarin",
+    "structure_file": "structures/echis_ecarin.pdb",
+    "source": "RCSB",
+    "pdb_id": "9CLP",
+    "uniprot": "Q90495",
+    "chain": "A",
+    "residue_range": [
+      195,
+      410
+    ],
+    "n_residues": 216,
+    "residue_numbering": [
+      195,
+      410
+    ],
+    "sequence": "ERKFEKKFIELVVVVDHSMVTKYNNDSTAIRTWIYEMLNTVNEIYLPFNIRVALVGLEFWCNGDLINVTSTADDTLHSFGEWRASDLLNRKRHDHAQLLTNVTLDHSTLGITFVYGMCKSDRSVELILDYSNITFNMAYIIAHEMGHSLGMLHDTKFCTCGAKPCIMFGKESIPPPKEFSSCSYDQYNKYLLKYNPKCILDPPLRKDIASPAVCGN",
+    "sha256": "cefd5e0dcc44b45a417d2cc4273d62e57443d7da802e5b78f4b0d9d5a4a71379",
+    "downloaded_utc": "2026-11-29T07:24:19Z",
+    "url": "https://files.rcsb.org/download/9clp.pdb"
+  },
+  {
+    "target_id": "echis_pla2",
+    "structure_file": "structures/echis_pla2.pdb",
+    "source": "RCSB",
+    "pdb_id": "1OZ6",
+    "uniprot": "Q7T3S7",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 120,
+    "residue_numbering": [
+      1,
+      133
+    ],
+    "sequence": "NLYQFGRMIWNRTGKLPILSYGSYGCYCGWGGQGPPKDATDRCCLVHDCCYTRVGDCSPKMTLYSYRFENGDIICDNKDPCKRAVCECDREAAICLGENVNTYDKKYKSYEDCTEEVQEC",
+    "sha256": "0a8375fa0681292139594721e1e4eb8f48705b7723e74c37c66b8fc74fb4dfdd",
+    "downloaded_utc": "2026-11-29T07:24:19Z",
+    "url": "https://files.rcsb.org/download/1oz6.pdb"
+  },
+  {
+    "target_id": "gramineus_pla2",
+    "structure_file": "structures/gramineus_pla2.pdb",
+    "source": "AlphaFold",
+    "pdb_id": null,
+    "uniprot": "P20476",
+    "chain": "A",
+    "residue_range": [
+      17,
+      138
+    ],
+    "n_residues": 122,
+    "residue_numbering": [
+      17,
+      138
+    ],
+    "sequence": "HLMQFETLIMKVAGRSGVWYYGSYGCFCGAGGQGRPQDASDRCCFVHDCCYGKVNGCDPKKDFYTYSEENGAIVCGGDDPCKKEICECDKDAAICFRDNKDTYDNKYWFFPAKNCQEESEPC",
+    "sha256": "5729faab5948710df2c8a5bfbfcffc365bbf71ad93917c2472a2e78e91ae5cc1",
+    "downloaded_utc": "2026-11-29T07:24:20Z",
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P20476-F1-model_v6.pdb"
+  },
+  {
+    "target_id": "gramineus_disintegrin",
+    "structure_file": "structures/gramineus_disintegrin.pdb",
+    "source": "AlphaFold",
+    "pdb_id": null,
+    "uniprot": "P17495",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 73,
+    "residue_numbering": [
+      1,
+      73
+    ],
+    "sequence": "EAGKDCDCGSPANPCCDAATCKLLPGAQCGEGPCCDQCSFMKKGTICRRARGDDLDDYCNGRSAGCPRNPFHA",
+    "sha256": "e7a1e491ee655543289a4910683f0d8352b3b568736baccdc611aac18d1bfe12",
+    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "url": "https://alphafold.ebi.ac.uk/files/AF-P17495-F1-model_v6.pdb"
+  },
+  {
+    "target_id": "daboia_pla2_siamensis",
+    "structure_file": "structures/daboia_pla2_siamensis.pdb",
+    "source": "RCSB",
+    "pdb_id": "1OQS",
+    "uniprot": "P31100",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 122,
+    "residue_numbering": [
+      1,
+      133
+    ],
+    "sequence": "NLFQFGEMILQKTGKEVVHSYAIYGCYCGWGGQGRAQDATDRCCFVHDCCYGTVNDCNPKTATYSYSFENGDIVCGDNDLCLRTVCECDRAAAICLGQNVNTYDKNYEYYSISHCTEESEQC",
+    "sha256": "d53d505e1e964b985f2fdc98edd2abd5baf589aa66a95c01893f1567d6d0ad0c",
+    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "url": "https://files.rcsb.org/download/1oqs.pdb"
+  },
+  {
+    "target_id": "echis_echistatin",
+    "structure_file": "structures/echis_echistatin.pdb",
+    "source": "RCSB",
+    "pdb_id": "1RO3",
+    "uniprot": "P17347",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 49,
+    "residue_numbering": [
+      1,
+      49
+    ],
+    "sequence": "ECESGPCCRNCKFLKEGTICKRARGDDMDDYCNGKTCDCPRNPHKGPAT",
+    "sha256": "5c9e11778037e67c38dd3069b300e0e85c2ff6a721ecf4d2e5e9db941b1e1546",
+    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "url": "https://files.rcsb.org/download/1ro3.pdb"
+  },
+  {
+    "target_id": "daboia_rvvv",
+    "structure_file": "structures/daboia_rvvv.pdb",
+    "source": "RCSB",
+    "pdb_id": "3S9A",
+    "uniprot": "P18965",
+    "chain": "A",
+    "residue_range": null,
+    "n_residues": 221,
+    "residue_numbering": [
+      16,
+      245
+    ],
+    "sequence": "VVGGDECNINEHPFLVALYTSSSTIHCAGALINREWVLTAAHCDRRNIRIKLGMHSKNIRNEDEQIRVPRGKYFCLNTKPNGLDKDIMLIRLRRPVTYSTHIAPVSLPSRSRGVGSRCRIMGWGKISTTTYPDVPHCTNIFIVKHKWCEPLYWVPADSRTLCAGILGRDTCHGDSGGPLICNGEMHGIVAGGSEPCGHLKPAVYTKVFDYNNWIQSIIAGN",
+    "sha256": "e74e1476f85d7bb059d9f5039c1ca1d3f44cb1f5351089ba0fe59e4c2b9e14bd",
+    "downloaded_utc": "2026-11-29T07:24:22Z",
+    "url": "https://files.rcsb.org/download/3s9a.pdb"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "note": "Small, monomeric, cysteine-poor domains used as binder scaffolds. All are experimental structures of natural domains chosen for stability and cheap recombinant expression. The design run keeps the buried core and redesigns surface and interface positions with ProteinMPNN.",
+  "scaffolds": [
+    {
+      "id": "ubiquitin",
+      "name": "Ubiquitin",
+      "pdb_id": "1UBQ",
+      "chain": "A",
+      "uniprot": "P0CG48",
+      "length": 76,
+      "cysteines": 0,
+      "note": "Highly stable alpha/beta fold, no cysteines, well expressed in E. coli."
+    },
+    {
+      "id": "gb1",
+      "name": "Protein G B1 domain",
+      "pdb_id": "1GB1",
+      "chain": "A",
+      "uniprot": "P06654",
+      "length": 56,
+      "cysteines": 0,
+      "note": "Three-helix bundle, among the most stable small domains known; common binder scaffold."
+    },
+    {
+      "id": "zdomain",
+      "name": "Z domain (affibody scaffold)",
+      "pdb_id": "1Q2N",
+      "chain": "A",
+      "uniprot": "P04608",
+      "length": 58,
+      "cysteines": 0,
+      "note": "Engineered three-helix bundle from staphylococcal protein A; established binder scaffold with a flat interface."
+    },
+    {
+      "id": "sh3",
+      "name": "SH3 domain",
+      "pdb_id": "1SHG",
+      "chain": "A",
+      "uniprot": "P12931",
+      "length": 57,
+      "cysteines": 0,
+      "note": "Compact beta-barrel with two loops; no cysteines, good expression."
+    },
+    {
+      "id": "fn3",
+      "name": "Fibronectin type III domain",
+      "pdb_id": "1FNA",
+      "chain": "A",
+      "uniprot": "P02751",
+      "length": 91,
+      "cysteines": 0,
+      "note": "Beta-sandwich, no cysteines; the basis of the monobody class of binder scaffolds."
+    },
+    {
+      "id": "titin_i27",
+      "name": "Titin I27 domain",
+      "pdb_id": "1TIT",
+      "chain": "A",
+      "uniprot": "P0C2W0",
+      "length": 89,
+      "cysteines": 2,
+      "note": "Beta-sandwich with high mechanical and thermodynamic stability; two buried cysteines, no disulfide required."
+    }
+  ]
+}

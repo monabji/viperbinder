@@ -1,0 +1,15 @@
+Repository link: PENDING PUBLIC REMOTE
+
+The project is committed locally in this folder. A public GitHub repository has
+not been created because this build machine has no GitHub credentials or remote.
+
+Before submission:
+  1. Create a public repository (suggested name: viperbinder).
+  2. From this folder:
+       git remote add origin git@github.com:<owner>/viperbinder.git
+       git branch -M main
+       git push -u origin main
+  3. Put the public URL in this file and in the Drive folder.
+
+Do not upload the repository with secrets. None are present; .gitignore excludes
+the virtual environments and model weights.

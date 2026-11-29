@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:20,470
+Snakebite kills tens of thousands of people in India every year. Russell's viper and the saw-scaled viper cause bleeding and clotting damage. Today's antivenom is made from animal plasma. It works unevenly, can cause serum reactions, and needs a cold chain.
+
+2
+00:00:21,270 --> 00:00:33,340
+ViperBinder is a ranked atlas of small protein binders against five Indian viper toxins. The output is a shortlist for laboratory testing, not a medicine.
+
+3
+00:00:34,140 --> 00:00:59,120
+Five targets with real structures or labelled AlphaFold models. A surface hotspot set for each. Six stable scaffolds are docked to the hotspots, ProteinMPNN redesigns the interface, and Boltz-2 predicts each complex. Every candidate carries pLDDT, interface confidence, buried area and developability scores.
+
+4
+00:00:59,920 --> 00:01:21,660
+Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eight-column cross-reactivity matrix. Each score is component-level: binding, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report.
+
+5
+00:01:22,460 --> 00:01:39,380
+The matrix asks a practical question: if a binder works on one viper toxin, does it recognise its relatives? That is what a field shortlist needs. The candidates are small, cysteine-poor domains that are cheap to express.
+
+6
+00:01:40,180 --> 00:01:57,320
+These are computational candidates. None has been synthesised or tested. The predicted interface confidence is low to moderate, and the app says so instead of hiding it. The next step is synthesis and a binding assay.
+
+7
+00:01:58,120 --> 00:02:15,400
+ViperBinder is a static site built for S3 and CloudFront, with a FastAPI Lambda for shortlists and filters. The design run is offline and reproducible. ViperBinder: a first shortlist for antivenom research.

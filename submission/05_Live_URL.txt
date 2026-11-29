@@ -1,0 +1,18 @@
+Live URL: PENDING AWS DEPLOYMENT
+
+This build machine has no AWS CLI and no AWS credentials, so the CloudFront
+distribution could not be created. The deployment is prepared and syntax-checked:
+
+  - Dockerfile            Lambda container image (app.handler)
+  - deploy.sh             S3 + CloudFront + Lambda Function URL + DynamoDB + alarms
+  - api/app.py            FastAPI + Mangum, tested locally (14 tests)
+  - docs/deploy.md        exact commands and post-deploy checks
+
+Local production build (verified): http://localhost:8080/web/
+
+Before submission:
+  1. aws configure
+  2. create the $20 budget alarm (deploy.sh prints the command)
+  3. VB_BUDGET_CONFIRMED=1 ./deploy.sh
+  4. deploy.sh writes the CloudFront URL into this file and docs/deploy.md
+  5. open the live URL on mobile data and repeat the 390 px check.

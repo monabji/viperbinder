@@ -1,0 +1,37 @@
+[
+  {
+    "id": "01_problem",
+    "text": "Snakebite kills tens of thousands of people in India every year. Russell's viper and the saw-scaled viper cause bleeding and clotting damage. Today's antivenom is made from animal plasma. It works unevenly, can cause serum reactions, and needs a cold chain.",
+    "seconds": 20.47
+  },
+  {
+    "id": "02_idea",
+    "text": "ViperBinder is a ranked atlas of small protein binders against five Indian viper toxins. The output is a shortlist for laboratory testing, not a medicine.",
+    "seconds": 12.07
+  },
+  {
+    "id": "03_pipeline",
+    "text": "Five targets with real structures or labelled AlphaFold models. A surface hotspot set for each. Six stable scaffolds are docked to the hotspots, ProteinMPNN redesigns the interface, and Boltz-2 predicts each complex. Every candidate carries pLDDT, interface confidence, buried area and developability scores.",
+    "seconds": 24.98
+  },
+  {
+    "id": "04_app",
+    "text": "Pick a toxin. The ledger re-ranks. Open a candidate to see the predicted complex, the sequence, and the eight-column cross-reactivity matrix. Each score is component-level: binding, stability, coverage. Add candidates to a shortlist, copy a share link, or print the comparison report.",
+    "seconds": 21.74
+  },
+  {
+    "id": "05_india",
+    "text": "The matrix asks a practical question: if a binder works on one viper toxin, does it recognise its relatives? That is what a field shortlist needs. The candidates are small, cysteine-poor domains that are cheap to express.",
+    "seconds": 16.92
+  },
+  {
+    "id": "06_caveat",
+    "text": "These are computational candidates. None has been synthesised or tested. The predicted interface confidence is low to moderate, and the app says so instead of hiding it. The next step is synthesis and a binding assay.",
+    "seconds": 17.14
+  },
+  {
+    "id": "07_close",
+    "text": "ViperBinder is a static site built for S3 and CloudFront, with a FastAPI Lambda for shortlists and filters. The design run is offline and reproducible. ViperBinder: a first shortlist for antivenom research.",
+    "seconds": 17.28
+  }
+]

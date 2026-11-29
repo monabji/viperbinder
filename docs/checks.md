@@ -2,6 +2,8 @@
 
 Generated 2026-11-29 from the repository root. Commands and their actual output.
 
+Public repository: https://github.com/monabji/viperbinder
+
 ## Data validation
 ```
 $ .venv/bin/python pipeline/validate.py
@@ -18,7 +20,7 @@ $ cd api && DATA_DIR=../data ../.venv/bin/pytest -q test_api.py
 ## API curl transcript
 ```
 == GET /health
-{"status":"ok","generated_utc":"2026-11-29T08:38:55Z","candidates":30,"storage":"memory"}
+{"status":"ok","generated_utc":"2026-11-29T08:53:57Z","candidates":30,"storage":"memory"}
 == GET /meta
 candidates 30 model boltz-2 (single-sequence mode)
 caveat: Computational candidates only. No therapeutic, dose, treatment plan or clinical 
@@ -37,9 +39,9 @@ count 5
 == GET /candidate/VB-001
 VB-001 daboia_pla2 87.7 11 matrix columns
 == POST /shortlist
-{"id":"gJBBnmU3-a0","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:44:23Z","expires_at":1798533863,"storage":"memory"}
-== GET /shortlist/gJBBnmU3-a0
-{"id":"gJBBnmU3-a0","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:44:23Z","expires_at":1798533863,"storage":"memory"}
+{"id":"SXLXSytsTMQ","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:58:12Z","expires_at":1798534692,"storage":"memory"}
+== GET /shortlist/SXLXSytsTMQ
+{"id":"SXLXSytsTMQ","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:58:12Z","expires_at":1798534692,"storage":"memory"}
 == 404 invalid target
 404
 == 404 unknown shortlist
@@ -54,7 +56,7 @@ width=1440
 height=900
 codec_name=aac
 duration=140.000000
-size=22028615
+size=22442595
 ```
 
 ## Briefs
@@ -82,12 +84,13 @@ folds: {'designs_folded': 43, 'designs_failed': 0, 'passed_hard_filters': 31, 'e
 
 ## Repository
 ```
-$ git log --oneline
+$ git log --oneline -6
+c52ab9d docs: record public repository URL
+c33fc9b docs: clarify coverage filter in API readme
+0ed3f65 fix: final council pass; restrict CORS, document coverage denominator, refresh data and video
 e755aa8 fix: correct homologue transfer, add six-homolog panel, harden deploy and UI
 e2ddcf8 phase 6-7: deploy script, briefs, demo video and submission package
 5e3432d phase 4-5: FastAPI shortlist service and field-notebook atlas UI
-5bd5a5c phase 2-3: design run, Boltz fold, score and export 30 candidates
-2581ce7 phase 0-1: lock targets, fetch structures, validate hotspots
 $ du -sh data structures runs submission
 252K	data
 7.1M	structures

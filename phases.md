@@ -11,7 +11,7 @@ The product definition is in [`PRD.md`](./PRD.md). The operating rules are in [`
 | 0. Bootstrap and evidence lock | done | consolidated final gate | 2026-11-29 | 5 targets, 3 species, sources and schema locked |
 | 1. Structures and hotspots | done | consolidated final gate | 2026-11-29 | 5/5 targets and 6/6 homologues pass QC; ecarin epitope changed to exposed loop |
 | 2. Design run | done | consolidated final gate | 2026-11-29 | 60 poses, 120 sequences, 43 folded; scaffold docking fallback documented |
-| 3. Scoring and export | done | consolidated final gate | 2026-11-29 | 30 candidates, 8 columns, 885/885 validation checks |
+| 3. Scoring and export | done | consolidated final gate | 2026-11-29 | 30 candidates, 11 columns, 885/885 validation checks |
 | 4. API | done | consolidated final gate | 2026-11-29 | 14 tests pass; local curl evidence in docs/api_checks.txt |
 | 5. UI | done | consolidated final gate | 2026-11-29 | 390 px and 1440 px screenshots; caveat on every screen |
 | 6. AWS deployment | blocked | local checks pass | 2026-11-29 | no AWS CLI or credentials; deploy.sh ready |

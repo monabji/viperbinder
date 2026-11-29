@@ -55,7 +55,7 @@
           <div><dt>Species</dt><dd id="stat-species">3</dd></div>
           <div><dt>Toxins</dt><dd id="stat-targets">5</dd></div>
           <div><dt>Candidates</dt><dd id="stat-candidates">30</dd></div>
-          <div><dt>Matrix columns</dt><dd id="stat-columns">8</dd></div>
+          <div><dt>Matrix columns</dt><dd id="stat-columns">11</dd></div>
         </dl>
       </div>
       <figure class="specimen-plate" aria-labelledby="plate-caption">
@@ -330,7 +330,7 @@
           <h2>Scoring</h2>
           <p><strong>Interface score</strong> averages the normalised ipSAE, the normalised ipTM, and the interface area divided by 900 Å², each clamped to 0–1. The data field is named <code>binding</code> for the PRD schema; the app labels it Interface so a low ipTM is not read as affinity.</p>
           <p><strong>Stability</strong> combines binder pLDDT (50%), ESM-2 pseudo-likelihood (20%), a net-charge penalty (15%) and a cysteine penalty (15%).</p>
-          <p><strong>Coverage</strong> is the fraction of the homologue columns that retain at least 40% of the measured cognate interface score (with a 0.08 floor). The PRD's absolute 0.60 threshold returns zero for every candidate in Round 1; that count is reported as zero rather than hidden.</p>
+          <p><strong>Coverage</strong> is the fraction of the ten non-cognate panel columns that retain at least 40% of the measured cognate interface score (with a 0.08 floor). The PRD's absolute 0.60 threshold returns zero for every candidate in Round 1; that count is reported as zero rather than hidden.</p>
           <p><strong>Final</strong> is 0.60 × binding + 0.25 × stability + 0.15 × coverage, by default. The sliders change the weights in the browser; the component scores never change.</p>
           <h3>Cross-reactivity</h3>
           <p>The cognate column is the measured Boltz-2 interface confidence. The other columns superpose a homologue onto the cognate toxin, transfer the predicted binder, and score retained contacts divided by cognate contacts, weighted by sequence identity and a clash penalty, then anchored to the measured cognate confidence. This is a homology-transfer estimate, not independent folding runs. It is the matrix's main limitation and it is stated in the app.</p>
@@ -389,7 +389,7 @@
     </div>
     <div class="download-grid">
       <a class="download" href="../data/candidates.json" download><span class="download-name">candidates.json</span><span class="download-meta">30 ranked candidates, metrics, sequences, component scores</span></a>
-      <a class="download" href="../data/cross_reactivity.json" download><span class="download-name">cross_reactivity.json</span><span class="download-meta">8-column matrix and measured cognate pairs</span></a>
+      <a class="download" href="../data/cross_reactivity.json" download><span class="download-name">cross_reactivity.json</span><span class="download-meta">11-column matrix and measured cognate pairs</span></a>
       <a class="download" href="../data/candidates.csv" download><span class="download-name">candidates.csv</span><span class="download-meta">flat table for a spreadsheet</span></a>
       <a class="download" href="../data/targets.json" download><span class="download-name">targets.json</span><span class="download-meta">5 targets, structures, hotspots, rationale</span></a>
       <a class="download" href="../data/sources.md" download><span class="download-name">sources.md</span><span class="download-meta">every link and access date</span></a>
@@ -426,7 +426,7 @@
     </div>
     <div>
       <p class="footer-head">Provenance</p>
-      <p class="footer-note"><a href="../data/sources.md">Sources</a> · <a href="../data/methods.md">Methods</a> · <a href="../data/schema.md">Schema</a> · <a href="../README.md" id="repo-link">README</a></p>
+      <p class="footer-note"><a href="../data/sources.md">Sources</a> · <a href="../data/methods.md">Methods</a> · <a href="../data/schema.md">Schema</a> · <a href="../data/sources.md">Sources</a></p>
     </div>
   </div>
   <p class="footer-fine">Candidates are computational and untested. Every score traces to a recorded pipeline output.</p>

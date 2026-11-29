@@ -14,7 +14,6 @@ COPY data ./data
 COPY structures/candidates ./structures/candidates
 
 ENV DATA_DIR=/var/task/data \
-    ALLOWED_ORIGINS=* \
-    AWS_REGION=ap-south-1
+    ALLOWED_ORIGINS=*
 
 CMD ["app.handler"]

@@ -14,7 +14,7 @@ Round 1, ViperBinder. This page is the lab notebook: what was run, on what, with
 | `gramineus_pla2` | *Craspedocephalus gramineus* | Phospholipase A2 (IIA) | AlphaFold DB AF-P20476-F1, mean pLDDT 90.5 | mature chain, residues 17–138 |
 | `gramineus_disintegrin` | *Craspedocephalus gramineus* | Disintegrin (RGD) | AlphaFold DB AF-P17495-F1, mean pLDDT 87.1 | full chain, residues 1–73 |
 
-The cross-reactivity matrix adds three related toxins: *D. siamensis* PLA2 RV-7 (1OQS chain A), echistatin (1RO3 model 1) and RVV-V (3S9A chain A).
+The cross-reactivity matrix adds six related toxins: *D. siamensis* PLA2 RV-7 (1OQS chain A), a second *D. russelii* PLA2 isoform (1Q6V chain A), *Bothrops moojeni* PLA2 (1XXS chain A), *Crotalus atrox* PLA2 (1PP2 chain L), echistatin (1RO3 model 1) and RVV-V (3S9A chain A).
 
 Every experimental structure was downloaded from RCSB, reduced to one protein chain, stripped of waters and non-protein hetero atoms, and checked by `pipeline/prepare_targets.py`. Hotspots are 3–8 residues, must exist in the file with the declared residue name, and must span a compact patch (≤ 32 Å CA–CA). Per-residue solvent accessibility is Shrake–Rupley on the single chain with a 1.4 Å probe.
 
@@ -88,7 +88,7 @@ The PRD defines coverage as the fraction of homologue columns at or above 0.60. 
 
 ```
 threshold = max(0.08, 0.40 * measured_cognate_confidence)
-coverage  = fraction of the homologue columns with score >= threshold
+coverage  = fraction of the ten non-cognate panel columns with score >= threshold
 ```
 
 This asks whether a candidate retains at least 40% of its cognate interface score on related toxins. It is a relative breadth measure, not a claim that the homologue complexes pass 0.60. The absolute count (`strict_absolute_coverage_pass`) is reported as 0. This deviation is recorded in `docs/DECISIONS.md`.
@@ -110,7 +110,7 @@ The cognate column is the measured Boltz-2 interface confidence `max(ipTM, ipSAE
 3. Apply the same transform to the predicted binder and count heavy-atom contacts (< 4.5 Å) and clashes (< 2.2 Å) against the homologue.
 4. Transfer ratio = (contacts / cognate contacts) × identity^0.35 × (1 − clashes/60), clamped to [0, 1.2]. Score = measured cognate confidence × transfer ratio, clamped to [0, 1].
 
-If the alignment has fewer than 30 matched residues or identity < 25%, the score is 0. This is a transfer estimate, not an independent folding run. It is the main limitation of the matrix and is stated in the app.
+If the alignment has fewer than 30 matched residues, identity < 30%, aligned coverage below 65% of the shorter sequence, or a CA RMSD above 4 Å after superposition, the score is 0. This is a transfer estimate, not an independent folding run. It is the main limitation of the matrix and is stated in the app.
 
 ## 5. Filters
 
@@ -141,7 +141,7 @@ The exported set applies pLDDT, area, cysteine, charge, repeat and clash filters
 - The predicted complex can differ from the docked pose; metrics come from the prediction, not the pose.
 - Ecarin is the catalytic domain construct, not the full ectodomain.
 - The two *C. gramineus* structures are AlphaFold predictions, not experiments.
-- The cross-reactivity matrix is one measured column per candidate plus seven transfer estimates.
+- The cross-reactivity matrix is one measured column per candidate plus transfer estimates for the other panel columns.
 - Boltz ran in single-sequence mode. A full MSA would change the confidence values.
 - No clinical use, no dose, no treatment plan, no venom production guidance.
 

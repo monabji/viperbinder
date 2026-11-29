@@ -139,7 +139,7 @@ aws lambda wait function-active --function-name "$FN" --region "$REGION"
 URL_JSON="$(aws lambda get-function-url-config --function-name "$FN" --region "$REGION" 2>/dev/null || true)"
 if [ -z "$URL_JSON" ]; then
   URL_JSON="$(aws lambda create-function-url-config --function-name "$FN" --region "$REGION" \
-    --auth-type NONE --cors '{"AllowOrigins":["*"],"AllowMethods":["GET","POST"],"AllowHeaders":["content-type"],"MaxAge":86400}')"
+    --auth-type NONE)"
   aws lambda add-permission --function-name "$FN" --region "$REGION" \
     --statement-id FunctionURLAllowPublicAccess --action lambda:InvokeFunctionUrl \
     --principal '*' --function-url-auth-type NONE >/dev/null
@@ -209,7 +209,8 @@ DIST_ARN="arn:aws:cloudfront::${ACCOUNT}:distribution/${DIST_ID}"
 DIST_DOMAIN="$(aws cloudfront get-distribution --id "$DIST_ID" \
   --query 'Distribution.DomainName' --output text)"
 
-# Restrict CORS to the site after the distribution exists (PRD section 12).
+# Restrict the app CORS to the site after the distribution exists. CORS lives in
+# FastAPI only; the Function URL has no CORS config, avoiding duplicate headers.
 aws lambda update-function-configuration --function-name "$FN" --region "$REGION" \
   --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=${TABLE},ALLOWED_ORIGINS=https://${DIST_DOMAIN}}" >/dev/null
 aws lambda wait function-updated --function-name "$FN" --region "$REGION" || true

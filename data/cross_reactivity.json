@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-11-29T08:38:55Z",
+  "generated_utc": "2026-11-29T08:53:57Z",
   "columns": [
     {
       "id": "daboia_pla2",
@@ -61,7 +61,7 @@
   "threshold": 0.6,
   "coverage_relative_fraction": 0.4,
   "coverage_floor": 0.08,
-  "method": "Cognate column: measured Boltz-2 interface confidence max(ipTM, ipSAE). Other columns: homologue superposition onto the cognate toxin and transfer of the predicted binder, scored by retained contacts divided by cognate contacts, weighted by sequence identity and a clash penalty, then anchored to the measured cognate confidence. Coverage is the fraction of the seven homologue columns at or above max(0.08, 0.4 x cognate confidence); the absolute 0.60 floor is reported separately and is zero in Round 1. See data/methods.md.",
+  "method": "Cognate column: measured Boltz-2 interface confidence max(ipTM, ipSAE). Other columns: homologue superposition onto the cognate toxin and transfer of the predicted binder, scored by retained contacts divided by cognate contacts, weighted by sequence identity and a clash penalty, then anchored to the measured cognate confidence. Coverage is the fraction of the non-cognate panel columns at or above max(0.08, 0.4 x cognate confidence); the absolute 0.60 floor is reported separately and is zero in Round 1. See data/methods.md.",
   "rows": [
     {
       "candidate_id": "VB-001",

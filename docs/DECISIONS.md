@@ -8,7 +8,7 @@ Round 1, started 2026-11-29. This file records the choices that are not fixed by
 |---|---|---|
 | Species | Daboia russelii, Echis carinatus, Craspedocephalus gramineus | Three medically important Indian vipers with public sequence data. D. russelii and E. carinatus have experimental structures; C. gramineus does not, so AlphaFold DB models are used and labelled. |
 | Targets | PLA2 (D. russelii), ecarin (E. carinatus), PLA2 (E. carinatus), PLA2 (C. gramineus), trigramin disintegrin (C. gramineus) | Five targets across three toxin families. All have a structure or a high-confidence model and a defensible surface hotspot set. |
-| Cross-reactivity columns | Five targets plus D. siamensis PLA2, echistatin and RVV-V | Eight columns, six to ten required. Two are close homologues, one is an out-of-family serine protease control. |
+| Cross-reactivity columns | Five targets plus six homologues (D. siamensis PLA2, D. russelii PLA2 isoform, Bothrops PLA2, Crotalus PLA2, echistatin, RVV-V) | Eleven columns; six homologues meets the six-to-ten requirement. Four are close or distant PLA2 homologues, one is an out-of-family serine protease control. |
 | Banner | Persistent strip under the header, repeated in the footer and in the PDF report | The caveat must be impossible to miss on every screen. |
 | Shortlist | Browser localStorage with a shareable URL fragment, plus the same JSON shape the API accepts | Round 1 has no login. The API and DynamoDB path are implemented and tested locally; the static build works without a backend. |
 | PDF report | Generated in the browser with `window.print()` on a dedicated report view | No server-side PDF dependency, no extra AWS cost. |

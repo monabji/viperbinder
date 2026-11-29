@@ -459,6 +459,8 @@
       try { localStorage.setItem("viperbinder.share.v1", body.id); } catch { /* private mode */ }
       return body.id;
     } catch {
+      state.shareId = null;
+      try { localStorage.removeItem("viperbinder.share.v1"); } catch { /* private mode */ }
       return null; // offline is fine; the URL fragment remains the fallback
     }
   }
@@ -579,6 +581,8 @@
       const fromUrl = parseShortlistFromUrl();
       if (fromUrl) {
         state.shortlist = [...new Set([...fromUrl, ...state.shortlist])].slice(0, MAX_SHORTLIST);
+        state.shareId = null;
+        try { localStorage.removeItem("viperbinder.share.v1"); } catch { /* private mode */ }
         saveShortlist();
         renderShortlistCount();
       }
@@ -695,6 +699,10 @@
   }
 
   function boot() {
+    if (!state.shortlist.length) {
+      state.shareId = null;
+      try { localStorage.removeItem("viperbinder.share.v1"); } catch { /* private mode */ }
+    }
     bindControls();
     renderShortlistCount();
     window.addEventListener("hashchange", () => {

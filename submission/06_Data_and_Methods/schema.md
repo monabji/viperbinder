@@ -139,7 +139,7 @@ Field rules
 - `metrics.plddt`, `ptm`, `iptm`, `ipsae` are `null` when the folding model did not run; the app shows `n/a` and the methods page explains why. They are never filled with a guessed number.
 - `metrics.interface_area` is A^2 from Shrake-Rupley (probe 1.4 A) on the predicted complex.
 - `component_scores` are 0-1 after clamping and normalisation. `final_score = 0.60 * binding + 0.25 * stability + 0.15 * coverage`, optionally re-weighted in the browser by the visible sliders.
-- `cross_reactivity` has one key per matrix column, values 0-1. `coverage` is the fraction of the homologue columns at or above `max(0.08, 0.4 * measured cognate confidence)`; the absolute 0.60 count is reported in `counts.strict_absolute_coverage_pass` and is zero in Round 1. `coverage_threshold_used` records the per-candidate threshold.
+- `cross_reactivity` has one key per matrix column, values 0-1. `coverage` is the fraction of the non-cognate panel columns at or above `max(0.08, 0.4 * measured cognate confidence)`; the absolute 0.60 count is reported in `counts.strict_absolute_coverage_pass` and is zero in Round 1. `coverage_threshold_used` records the per-candidate threshold.
 - `structure_path` is the predicted complex with chain A = toxin and chain B = binder. It is copied to `structures/candidates/` so the static site can serve it.
 - `status` is one of `candidate`, `shortlisted`, `rejected`.
 

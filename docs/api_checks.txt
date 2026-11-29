@@ -1,5 +1,5 @@
 == GET /health
-{"status":"ok","generated_utc":"2026-11-29T08:38:55Z","candidates":30,"storage":"memory"}
+{"status":"ok","generated_utc":"2026-11-29T08:53:57Z","candidates":30,"storage":"memory"}
 == GET /meta
 candidates 30 model boltz-2 (single-sequence mode)
 caveat: Computational candidates only. No therapeutic, dose, treatment plan or clinical 
@@ -18,9 +18,9 @@ count 5
 == GET /candidate/VB-001
 VB-001 daboia_pla2 87.7 11 matrix columns
 == POST /shortlist
-{"id":"gJBBnmU3-a0","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:44:23Z","expires_at":1798533863,"storage":"memory"}
-== GET /shortlist/gJBBnmU3-a0
-{"id":"gJBBnmU3-a0","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:44:23Z","expires_at":1798533863,"storage":"memory"}
+{"id":"SXLXSytsTMQ","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:58:12Z","expires_at":1798534692,"storage":"memory"}
+== GET /shortlist/SXLXSytsTMQ
+{"id":"SXLXSytsTMQ","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:58:12Z","expires_at":1798534692,"storage":"memory"}
 == 404 invalid target
 404
 == 404 unknown shortlist

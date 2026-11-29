@@ -23,7 +23,7 @@ Open http://127.0.0.1:8000/docs for the generated OpenAPI UI.
 | GET | `/targets` | three species, five targets, structures, hotspots, candidate counts |
 | GET | `/candidates` | ranked list with filters and sorting |
 | GET | `/candidate/{id}` | one candidate plus its cross-reactivity row |
-| GET | `/cross_reactivity` | the 8-column matrix |
+| GET | `/cross_reactivity` | the 11-column matrix |
 | POST | `/shortlist` | store up to ten candidate ids; returns a share id |
 | GET | `/shortlist/{id}` | read a stored shortlist |
 

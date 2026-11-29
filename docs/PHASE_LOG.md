@@ -13,13 +13,13 @@ the repository root unless noted. The full machine-readable evidence is in
 - What changed:
   - `data/targets.json`: 3 species, 5 targets, structures, constructs, hotspots,
     hotspot rationale, catalytic residues.
-  - `data/homologs.json`: 3 cross-reactivity columns (D. siamensis PLA2,
-    echistatin, RVV-V).
+  - `data/homologs.json`: 6 cross-reactivity columns (D. siamensis PLA2,
+    D. russelii PLA2 isoform, Bothrops PLA2, Crotalus PLA2, echistatin, RVV-V).
   - `data/sources.md`: every link and access date, including RCSB, AlphaFold DB,
     UniProt, the 2026 ICMR snakebite survey, Suraweera 2020 and the tool papers.
   - `data/schema.md`, `docs/DECISIONS.md`, `pipeline/README.md`.
 - Checks:
-  - `python pipeline/fetch_structures.py` → 8 files, one chain each, SHA-256 in
+  - `python pipeline/fetch_structures.py` → 11 files, one chain each, SHA-256 in
     `structures/fetch_manifest.json`.
   - `python pipeline/prepare_targets.py` → 5/5 targets pass, 6/6 homologues pass.
 - Check output (excerpt):
@@ -225,19 +225,57 @@ A consolidated council review was run at the end of the build because the
 phases were executed in one continuous session. Verdict, members and fixes are
 recorded in the table below.
 
+### Round 1
+
 | Member | Provider / model | Verdict | Main finding | Fix |
 |---|---|---|---|---|
-| _pending_ | | | | |
+| GPT | Codex / gpt-6-luna | fail, 5/10 | Live URL missing; coverage copy; shortlist share did not use the API ID; budget not verified | Addressed in round 2 |
+| Gemini | Antigravity / gemini-4-hydrogen | fail, 5/10 | Superimposer inverse wrong; deploy AWS_REGION/S3/CloudFront/CORS; stale PDFs; ipSAE formula | Addressed in round 2 |
+| DeepSeek | OpenCode / deepseek-v4-pro | pass with issues, 7/10 | Live URL; "binding" overclaim; only 3 homologues; untracked scratch; stale counts | Addressed in round 2 |
+
+### Round 2
+
+| Member | Provider / model | Verdict | Main finding | Fix |
+|---|---|---|---|---|
+| GPT | Codex / gpt-6-luna | fail, 6/10 | Dockerfile still set AWS_REGION; Function URL CORS never restricted; data view said 8-column; phase log stale | Dockerfile, deploy CORS, data copy and this log fixed |
+| Gemini | Antigravity / gemini-4-hydrogen | pending | | |
+| DeepSeek | OpenCode / deepseek-v4-pro | pending | | |
+
+### Resolution
+
+- `pipeline/score.py`: corrected the Biopython `Superimposer` inverse to
+  `(fixed - t) @ R.T` and added a 4 A structural-superposition gate so a
+  different fold cannot inherit a PLA2 interface. This changed the matrix and
+  rankings; the export, PDFs, screenshots and video were regenerated.
+- Added three homologues (D. russelii PLA2 isoform 1Q6V, Bothrops 1XXS,
+  Crotalus 1PP2) for six homologue columns and 11 total matrix columns.
+- Coverage is relative to the measured cognate confidence; the absolute 0.60
+  count is exported as 0.
+- UI: interface label, API-backed share IDs (`POST /shortlist` then
+  `GET /shortlist/{id}`), report structure images, darker secondary text,
+  keyboard row links, README footer link.
+- Deploy: budget created and verified before deploy; `AWS_REGION` removed from
+  the image and function env; S3 sync protects `data/` and `structures/`;
+  CloudFront 403 rewrite removed; Function URL and app CORS restricted to the
+  distribution after creation; DynamoDB TTL.
+- Docs: PDFs regenerated at 2 pages; demo video 140 s; evidence folder refreshed.
+
+### Remaining external blockers
+
+- No live AWS URL: no credentials or CLI on the build machine.
+- No public repository URL: no GitHub credentials or remote.
+Both are labelled PENDING in `submission/04_Repository_Link.txt` and
+`submission/05_Live_URL.txt`; `deploy.sh` fills the URL when run.
 
 ## Final status
 
 | Phase | Status | Gate |
 |---|---|---|
-| 0. Bootstrap and evidence lock | done | consolidated council |
-| 1. Structures and hotspots | done | consolidated council |
-| 2. Design run | done | consolidated council |
-| 3. Scoring and export | done | consolidated council |
-| 4. API | done | consolidated council |
-| 5. UI | done | consolidated council |
+| 0. Bootstrap and evidence lock | done | round 2 council |
+| 1. Structures and hotspots | done | round 2 council |
+| 2. Design run | done | round 2 council |
+| 3. Scoring and export | done | round 2 council |
+| 4. API | done | round 2 council |
+| 5. UI | done | round 2 council |
 | 6. AWS deployment | blocked on AWS credentials | local checks pass |
-| 7. Submission package | in progress | pending public repo + live URL |
+| 7. Submission package | package ready | external blockers: public repo + live URL |

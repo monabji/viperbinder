@@ -291,7 +291,7 @@ def main() -> int:
             # a homologue column cannot claim more confidence than the measured
             # cognate interface. The raw score carries the retained-contact
             # fraction, identity weight and clash penalty.
-            ratio = min(1.2, raw) if raw else 0.0
+            ratio = raw if raw else 0.0
             scores[cid] = round(min(1.0, c["interface_confidence"] * ratio), 4)
         c["cross_reactivity"] = scores
         # Absolute 0.60 coverage is unattainable in Round 1 (the best measured
@@ -385,7 +385,11 @@ def main() -> int:
             "strict_interface_area_500_pass": sum(
                 1 for c in selected if c["metrics"]["interface_area"] >= THRESHOLDS["interface_area_prd"]
             ),
-            "strict_absolute_coverage_pass": 0,
+            "strict_absolute_coverage_pass": sum(
+                1 for c in selected
+                if any(v >= THRESHOLDS["coverage_threshold"]
+                       for k, v in c["cross_reactivity"].items() if k != c["target_id"])
+            ),
         },
         "species": targets["species"],
         "targets": [
@@ -434,7 +438,7 @@ def main() -> int:
             "Other columns: homologue superposition onto the cognate toxin and transfer of the "
             "predicted binder, scored by retained contacts divided by cognate contacts, weighted "
             "by sequence identity and a clash penalty, then anchored to the measured cognate "
-            "confidence. Coverage is the fraction of the homologue columns at or above "
+            "confidence. Coverage is the fraction of the non-cognate panel columns at or above "
             "max(0.08, 0.4 x cognate confidence); the absolute 0.60 floor is reported separately "
             "and is zero in Round 1. See data/methods.md."
         ),

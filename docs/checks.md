@@ -83,6 +83,7 @@ folds: {'designs_folded': 43, 'designs_failed': 0, 'passed_hard_filters': 31, 'e
 ## Repository
 ```
 $ git log --oneline
+e755aa8 fix: correct homologue transfer, add six-homolog panel, harden deploy and UI
 e2ddcf8 phase 6-7: deploy script, briefs, demo video and submission package
 5e3432d phase 4-5: FastAPI shortlist service and field-notebook atlas UI
 5bd5a5c phase 2-3: design run, Boltz fold, score and export 30 candidates
@@ -91,5 +92,5 @@ $ du -sh data structures runs submission
 252K	data
 7.1M	structures
 34M	runs
-113M	submission
+22M	submission
 ```

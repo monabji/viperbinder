@@ -33,7 +33,7 @@ The original plan was RFdiffusion or BoltzGen backbones, ProteinMPNN sequences a
 3. **Docking.** Six cysteine-poor scaffold domains (ubiquitin, GB1, Z domain, SH3, FN3, titin I27) are placed on the hotspot patch by rigid-body surface-pair alignment, spun in the interface plane, translated along the patch normal, and scored on hotspot coverage, contacts, clashes and buried area.
 4. **Sequence design.** ProteinMPNN v_48_020 redesigns surface and interface positions; the buried scaffold core and all cysteines are fixed.
 5. **Folding.** Boltz-2 2.2.1 predicts each complex from sequence in single-sequence mode and reports pLDDT, pTM and ipTM. The predicted complex, not the docked pose, supplies the metrics.
-6. **Scoring.** The interface score (field `binding`) averages normalised ipSAE, ipTM and interface area. Stability combines pLDDT, ESM-2 pseudo-likelihood, charge and cysteine penalties. Coverage is the fraction of the homologue columns retaining at least 40% of the measured cognate score (floor 0.08); the absolute 0.60 count is zero in Round 1 and is reported as such. Final = 0.60 binding + 0.25 stability + 0.15 coverage.
+6. **Scoring.** The interface score (field `binding`) averages normalised ipSAE, ipTM and interface area. Stability combines pLDDT, ESM-2 pseudo-likelihood, charge and cysteine penalties. Coverage is the fraction of the ten non-cognate panel columns retaining at least 40% of the measured cognate score (floor 0.08); the absolute 0.60 count is zero in Round 1 and is reported as such. Final = 0.60 binding + 0.25 stability + 0.15 coverage.
 
 ## Data sources
 

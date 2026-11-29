@@ -45,4 +45,4 @@ The primary user is a structural biology or antivenom R&D group. They want a sho
 
 ## Sources
 
-RCSB PDB 1FB2, 9CLP, 1OZ6, 1OQS, 1RO3, 3S9A; AlphaFold DB P20476 and P17495; UniProt P59071, Q90495, Q7T3S7, P20476, P17495, P31100, P17347, P18965; ICMR National Task Force snakebite survey (2026); Suraweera et al., eLife 2020; WHO snakebite fact sheet. Full links and access dates: `data/sources.md`.
+RCSB PDB 1FB2, 9CLP, 1OZ6, 1OQS, 1RO3, 3S9A, 1Q6V, 1XXS, 1PP2; AlphaFold DB P20476 and P17495; UniProt P59071, Q90495, Q7T3S7, P20476, P17495, P31100, P17347, P18965; ICMR National Task Force snakebite survey (2026); Suraweera et al., eLife 2020; WHO snakebite fact sheet. Full links and access dates: `data/sources.md`.

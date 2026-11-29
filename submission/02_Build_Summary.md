@@ -37,7 +37,7 @@ The original plan was RFdiffusion or BoltzGen backbones, ProteinMPNN sequences a
 
 ## Data sources
 
-Experimental structures from RCSB PDB (1FB2, 9CLP, 1OZ6, 1OQS, 1RO3, 3S9A); predicted structures from AlphaFold DB (P20476, P17495); sequences and active-site annotation from UniProt. Problem evidence from the ICMR National Task Force snakebite survey (2026), Suraweera et al. (eLife 2020) and the WHO fact sheet. Every link and access date is in `data/sources.md`.
+Experimental structures from RCSB PDB (1FB2, 9CLP, 1OZ6, 1OQS, 1RO3, 3S9A, 1Q6V, 1XXS, 1PP2); predicted structures from AlphaFold DB (P20476, P17495); sequences and active-site annotation from UniProt. Problem evidence from the ICMR National Task Force snakebite survey (2026), Suraweera et al. (eLife 2020) and the WHO fact sheet. Every link and access date is in `data/sources.md`.
 
 ## What the build proves
 

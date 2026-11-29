@@ -239,8 +239,20 @@ recorded in the table below.
 | Member | Provider / model | Verdict | Main finding | Fix |
 |---|---|---|---|---|
 | GPT | Codex / gpt-6-luna | fail, 6/10 | Dockerfile still set AWS_REGION; Function URL CORS never restricted; data view said 8-column; phase log stale | Dockerfile, deploy CORS, data copy and this log fixed |
-| Gemini | Antigravity / gemini-4-hydrogen | pending | | |
-| DeepSeek | OpenCode / deepseek-v4-pro | pending | | |
+| Gemini | Antigravity / gemini-4-hydrogen | pass with issues, 7/10 | Function URL CORS, footer 403, stale shareId, stale counts | Addressed in round 3 |
+| DeepSeek | OpenCode / deepseek-v4-pro | pass with issues, 8/10 | Coverage denominator, stale counts, identity gate docs, hardcoded coverage count | Addressed in round 3 |
+
+### Round 3
+
+| Member | Provider / model | Verdict | Main finding | Fix |
+|---|---|---|---|---|
+| GPT | Codex / gpt-6-luna | pass with issues, 8/10 | External live URL; stale video size; API coverage docs | Checks refreshed; API doc clarified |
+| Gemini | Antigravity / gemini-4-hydrogen | pass with issues, 8/10 | Footer duplicate Sources; methods 1.2 clamp; stale shareId; missing sources; deploy env example | Footer, methods, shareId, sources and deploy example fixed |
+| DeepSeek | OpenCode / deepseek-v4-pro | pass with issues, 9/10 | Phase table 8 columns; duplicate footer Sources | Both fixed |
+
+**Gate: pass with issues.** The remaining issues are the external live AWS URL
+and the Drive upload. No unresolved code or data blocker was reported by the
+three members.
 
 ### Resolution
 
@@ -264,19 +276,20 @@ recorded in the table below.
 ### Remaining external blockers
 
 - No live AWS URL: no credentials or CLI on the build machine.
-- No public repository URL: no GitHub credentials or remote.
-Both are labelled PENDING in `submission/04_Repository_Link.txt` and
-`submission/05_Live_URL.txt`; `deploy.sh` fills the URL when run.
+- The public repository is done: https://github.com/monabji/viperbinder.
+- The live URL is labelled PENDING in `submission/05_Live_URL.txt`; `deploy.sh`
+  fills it when run with account access. The Drive folder is packaged but not
+  uploaded (no Drive credentials).
 
 ## Final status
 
 | Phase | Status | Gate |
 |---|---|---|
-| 0. Bootstrap and evidence lock | done | round 2 council |
-| 1. Structures and hotspots | done | round 2 council |
-| 2. Design run | done | round 2 council |
-| 3. Scoring and export | done | round 2 council |
-| 4. API | done | round 2 council |
-| 5. UI | done | round 2 council |
+| 0. Bootstrap and evidence lock | done | round 3 council |
+| 1. Structures and hotspots | done | round 3 council |
+| 2. Design run | done | round 3 council |
+| 3. Scoring and export | done | round 3 council |
+| 4. API | done | round 3 council |
+| 5. UI | done | round 3 council |
 | 6. AWS deployment | blocked on AWS credentials | local checks pass |
 | 7. Submission package | package ready | public repo done; live URL pending credentials |

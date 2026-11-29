@@ -75,5 +75,5 @@ domain and update the Lambda environment:
 
 ```bash
 aws lambda update-function-configuration --function-name viperbinder-api \
-  --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=viperbinder-shortlists,ALLOWED_ORIGINS=https://<distribution>.cloudfront.net,AWS_REGION=ap-south-1}"
+  --environment "Variables={DATA_DIR=/var/task/data,SHORTLIST_TABLE=viperbinder-shortlists,ALLOWED_ORIGINS=https://<distribution>.cloudfront.net}"
 ```

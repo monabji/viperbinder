@@ -425,7 +425,12 @@
       return;
     } else state.shortlist.push(id);
     saveShortlist();
-    await syncShortlistToApi();
+    if (!state.shortlist.length) {
+      state.shareId = null;
+      try { localStorage.removeItem("viperbinder.share.v1"); } catch { /* private mode */ }
+    } else {
+      await syncShortlistToApi();
+    }
     renderShortlistCount();
     setShortlistButton();
     if (state.view === "atlas") renderLedger();

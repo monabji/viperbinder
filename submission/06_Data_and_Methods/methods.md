@@ -108,7 +108,7 @@ The cognate column is the measured Boltz-2 interface confidence `max(ipTM, ipSAE
 1. Align the homologue sequence to the cognate toxin sequence (BLOSUM62, global, gap open −10, extend −0.5).
 2. Superpose the homologous CA atoms onto the predicted complex's toxin chain.
 3. Apply the same transform to the predicted binder and count heavy-atom contacts (< 4.5 Å) and clashes (< 2.2 Å) against the homologue.
-4. Transfer ratio = (contacts / cognate contacts) × identity^0.35 × (1 − clashes/60), clamped to [0, 1.2]. Score = measured cognate confidence × transfer ratio, clamped to [0, 1].
+4. Transfer ratio = (contacts / cognate contacts) × identity^0.35 × (1 − clashes/60), clamped to [0, 1.0]. Score = measured cognate confidence × transfer ratio, clamped to [0, 1].
 
 If the alignment has fewer than 30 matched residues, identity < 30%, aligned coverage below 65% of the shorter sequence, or a CA RMSD above 4 Å after superposition, the score is 0. This is a transfer estimate, not an independent folding run. It is the main limitation of the matrix and is stated in the app.
 

@@ -1,0 +1,9 @@
+{
+  "designs_folded": 43,
+  "designs_failed": 0,
+  "passed_hard_filters": 31,
+  "exported": 30,
+  "strict_interface_confidence_pass": 0,
+  "strict_interface_area_500_pass": 28,
+  "strict_absolute_coverage_pass": 0
+}

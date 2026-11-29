@@ -1,0 +1,1464 @@
+{
+  "D010": {
+    "plddt": 84.35,
+    "plddt_complex": 61.33,
+    "interface_area": 391.8,
+    "interface_contacts": 31,
+    "clashes": 1,
+    "polar_contacts": 3,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D010",
+    "target_id": "echis_ecarin",
+    "scaffold": "fn3",
+    "pose_id": "echis_ecarin__fn3__01",
+    "sequence": "MTLRVVSSTPTSLVIEWDKPSVPVAYYTITYSVKGGTAAAKTFTVPGSQNSATITGLTPGTTYTITVTAVTASGSGPGSAPPITIDYTTPL",
+    "ptm": 0.4679,
+    "iptm": 0.0926,
+    "confidence_score": 0.5103,
+    "complex_plddt": 0.61,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.6349778175354004,
+        "1": 0.09263432770967484
+      },
+      "1": {
+        "0": 0.0711909607052803,
+        "1": 0.9468371868133545
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D010.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D001": {
+    "plddt": 87.84,
+    "plddt_complex": 87.28,
+    "interface_area": 479.9,
+    "interface_contacts": 48,
+    "clashes": 2,
+    "polar_contacts": 5,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D001",
+    "target_id": "daboia_pla2",
+    "scaffold": "fn3",
+    "pose_id": "daboia_pla2__fn3__03",
+    "sequence": "MTLRVSSSTPTSLLISWDKPSVPVEHYIITYGVKGGSEAPKTFTVPGSQNSATITGLTPGTTYTITVTAVTASGSGPGSVPPVTIEYTTPL",
+    "ptm": 0.5487,
+    "iptm": 0.1775,
+    "confidence_score": 0.7302,
+    "complex_plddt": 0.87,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.839787483215332,
+        "1": 0.17749735713005066
+      },
+      "1": {
+        "0": 0.16782110929489136,
+        "1": 0.9396464824676514
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D001.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D002": {
+    "plddt": 85.05,
+    "plddt_complex": 84.83,
+    "interface_area": 537.2,
+    "interface_contacts": 53,
+    "clashes": 0,
+    "polar_contacts": 5,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D002",
+    "target_id": "daboia_pla2",
+    "scaffold": "fn3",
+    "pose_id": "daboia_pla2__fn3__02",
+    "sequence": "MKLSVVDSSPTSLRIKWDKPSKPVKYYIITYSVKGGTEPPKSFTVPGSETSATITGLTPGTTYTITVTAVTDEGEGPDSAPPVSIDYTTPL",
+    "ptm": 0.5283,
+    "iptm": 0.1509,
+    "confidence_score": 0.7073,
+    "complex_plddt": 0.85,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.8398333787918091,
+        "1": 0.1509295552968979
+      },
+      "1": {
+        "0": 0.11923142522573471,
+        "1": 0.9292406439781189
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D002.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D003": {
+    "plddt": 86.31,
+    "plddt_complex": 86.48,
+    "interface_area": 256.8,
+    "interface_contacts": 21,
+    "clashes": 0,
+    "polar_contacts": 0,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D003",
+    "target_id": "daboia_pla2",
+    "scaffold": "fn3",
+    "pose_id": "daboia_pla2__fn3__02",
+    "sequence": "MKLSVVRNTPTSLIIKWDKPSVPVKYYEITYSVKGGTAPAKSFTVPGSENSAEITGLTPGTTYTITVKAVTDSGSGPGSVPPVTIDYTTPL",
+    "ptm": 0.5863,
+    "iptm": 0.1967,
+    "confidence_score": 0.7286,
+    "complex_plddt": 0.86,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.8918527960777283,
+        "1": 0.19665685296058655
+      },
+      "1": {
+        "0": 0.19591201841831207,
+        "1": 0.9526455998420715
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D003.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D004": {
+    "plddt": 87.66,
+    "plddt_complex": 87.4,
+    "interface_area": 218.0,
+    "interface_contacts": 12,
+    "clashes": 0,
+    "polar_contacts": 1,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D004",
+    "target_id": "daboia_pla2",
+    "scaffold": "titin_i27",
+    "pose_id": "daboia_pla2__titin_i27__04",
+    "sequence": "PVFALTQLTGVTVTEGGTATFTITLDNPGVTGTWSINGTTPTPDERCTLTSTGSTHTLTLTGCTVADTGTVTFTAGTATSTATLTVTPP",
+    "ptm": 0.571,
+    "iptm": 0.1042,
+    "confidence_score": 0.7198,
+    "complex_plddt": 0.87,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.9337835907936096,
+        "1": 0.10421325266361237
+      },
+      "1": {
+        "0": 0.08359559625387192,
+        "1": 0.9607752561569214
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D004.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D005": {
+    "plddt": 87.03,
+    "plddt_complex": 86.56,
+    "interface_area": 483.3,
+    "interface_contacts": 40,
+    "clashes": 0,
+    "polar_contacts": 8,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D005",
+    "target_id": "daboia_pla2",
+    "scaffold": "titin_i27",
+    "pose_id": "daboia_pla2__titin_i27__05",
+    "sequence": "SITVKKRLEGVTVVEGETATFTITLDDPTVSGTWSINGTTPTPDARCTITSTGDEHTLTLPGCTVEDTGTVTFTAGTATSTATLTVVPP",
+    "ptm": 0.5763,
+    "iptm": 0.2851,
+    "confidence_score": 0.7484,
+    "complex_plddt": 0.86,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.8097343444824219,
+        "1": 0.28513675928115845
+      },
+      "1": {
+        "0": 0.27049365639686584,
+        "1": 0.9544622898101807
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D005.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D006": {
+    "plddt": 91.76,
+    "plddt_complex": 89.58,
+    "interface_area": 322.6,
+    "interface_contacts": 23,
+    "clashes": 0,
+    "polar_contacts": 2,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D006",
+    "target_id": "daboia_pla2",
+    "scaffold": "titin_i27",
+    "pose_id": "daboia_pla2__titin_i27__05",
+    "sequence": "SITVKKNLEGVTVTEGETATFTIELDDPGVTGTWSINGKVPEPGARCELTSTGATHTLTLKGCTKEDTGTVTFTAGSATSTATLTVVPP",
+    "ptm": 0.5655,
+    "iptm": 0.1365,
+    "confidence_score": 0.7429,
+    "complex_plddt": 0.89,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.910789430141449,
+        "1": 0.13645648956298828
+      },
+      "1": {
+        "0": 0.10492045432329178,
+        "1": 0.9685318470001221
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D006.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D007": {
+    "plddt": 80.01,
+    "plddt_complex": 75.21,
+    "interface_area": 762.7,
+    "interface_contacts": 82,
+    "clashes": 0,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 58,
+    "status": "ok",
+    "design_id": "D007",
+    "target_id": "daboia_pla2",
+    "scaffold": "zdomain",
+    "pose_id": "daboia_pla2__zdomain__01",
+    "sequence": "SLDEFTEEQLEAEREILSLPHLTPEQRAAFLAGLRADPERSPELLAAARALNAATAPP",
+    "ptm": 0.5419,
+    "iptm": 0.2713,
+    "confidence_score": 0.6562,
+    "complex_plddt": 0.75,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.6987446546554565,
+        "1": 0.2020312398672104
+      },
+      "1": {
+        "0": 0.27126988768577576,
+        "1": 0.9340971112251282
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D007.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D008": {
+    "plddt": 87.7,
+    "plddt_complex": 88.55,
+    "interface_area": 505.6,
+    "interface_contacts": 32,
+    "clashes": 0,
+    "polar_contacts": 1,
+    "ipsae": 0.012,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 58,
+    "status": "ok",
+    "design_id": "D008",
+    "target_id": "daboia_pla2",
+    "scaffold": "zdomain",
+    "pose_id": "daboia_pla2__zdomain__01",
+    "sequence": "SLGEYTKEQLEAMKAILNLKNLTEEEKKKFLEGLKKNPEKSKELLEEAKKLNEEKAKK",
+    "ptm": 0.6787,
+    "iptm": 0.4443,
+    "confidence_score": 0.7961,
+    "complex_plddt": 0.88,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.8233049511909485,
+        "1": 0.3643041253089905
+      },
+      "1": {
+        "0": 0.444258451461792,
+        "1": 0.9454862475395203
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D008.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D009": {
+    "plddt": 60.18,
+    "plddt_complex": 77.81,
+    "interface_area": 873.9,
+    "interface_contacts": 65,
+    "clashes": 0,
+    "polar_contacts": 4,
+    "ipsae": 0.0,
+    "n_residues_toxin": 121,
+    "n_residues_binder": 58,
+    "status": "ok",
+    "design_id": "D009",
+    "target_id": "daboia_pla2",
+    "scaffold": "zdomain",
+    "pose_id": "daboia_pla2__zdomain__00",
+    "sequence": "ELGKYNKEQLEALEKIKKLKNITPEEKKKYIEGLRKNPEKSKELLEEALKYNEANGPP",
+    "ptm": 0.4879,
+    "iptm": 0.1512,
+    "confidence_score": 0.6542,
+    "complex_plddt": 0.78,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.6703716516494751,
+        "1": 0.15118296444416046
+      },
+      "1": {
+        "0": 0.12783391773700714,
+        "1": 0.562409520149231
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D009.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D011": {
+    "plddt": 84.24,
+    "plddt_complex": 58.29,
+    "interface_area": 821.3,
+    "interface_contacts": 68,
+    "clashes": 1,
+    "polar_contacts": 7,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D011",
+    "target_id": "echis_ecarin",
+    "scaffold": "fn3",
+    "pose_id": "echis_ecarin__fn3__00",
+    "sequence": "MELSVVDRTPTSLVIEWDKPDVPVKYYIITYGVTGGTAAPKSFTVPGSENSATITGLTPGTTYTITVTAVTDEGEGPEAVPPVSITYTTPL",
+    "ptm": 0.465,
+    "iptm": 0.2882,
+    "confidence_score": 0.5275,
+    "complex_plddt": 0.59,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.5413092970848083,
+        "1": 0.21693536639213562
+      },
+      "1": {
+        "0": 0.2881590723991394,
+        "1": 0.9444248080253601
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D011.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D012": {
+    "plddt": 83.06,
+    "plddt_complex": 61.03,
+    "interface_area": 1097.0,
+    "interface_contacts": 97,
+    "clashes": 0,
+    "polar_contacts": 12,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D012",
+    "target_id": "echis_ecarin",
+    "scaffold": "fn3",
+    "pose_id": "echis_ecarin__fn3__01",
+    "sequence": "MTLRVVSSSPTSLVIEWDKPSVPVKYYIITYSVTGGTAAPKSFTVPGSQNSATITGLTPGTTYTITVTAVTDLGSGPGSAPPISITYTTPL",
+    "ptm": 0.5429,
+    "iptm": 0.3508,
+    "confidence_score": 0.561,
+    "complex_plddt": 0.61,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.6305972933769226,
+        "1": 0.2951616048812866
+      },
+      "1": {
+        "0": 0.3508365750312805,
+        "1": 0.9413896799087524
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D012.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D013": {
+    "plddt": 84.56,
+    "plddt_complex": 65.06,
+    "interface_area": 1019.7,
+    "interface_contacts": 86,
+    "clashes": 3,
+    "polar_contacts": 16,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D013",
+    "target_id": "echis_ecarin",
+    "scaffold": "titin_i27",
+    "pose_id": "echis_ecarin__titin_i27__02",
+    "sequence": "SIVARTQLTGVTVTEGETATFTITLDEPGVTGTWTINGTTPTPGARCTLTSTGATHTLTLPGCTAADTGTVTFTAGTATSTATLTVTPP",
+    "ptm": 0.5804,
+    "iptm": 0.2585,
+    "confidence_score": 0.578,
+    "complex_plddt": 0.66,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.7132634520530701,
+        "1": 0.258476197719574
+      },
+      "1": {
+        "0": 0.2580987215042114,
+        "1": 0.9434587359428406
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D013.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D014": {
+    "plddt": 86.41,
+    "plddt_complex": 64.69,
+    "interface_area": 777.9,
+    "interface_contacts": 73,
+    "clashes": 1,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D014",
+    "target_id": "echis_ecarin",
+    "scaffold": "titin_i27",
+    "pose_id": "echis_ecarin__titin_i27__02",
+    "sequence": "SITVRTQLTGVTVTEGETATFTITLDNPGVTGTWSINGTVPAPDARCTLTSTGSTHTLTLPGCTAADTGTVTFTAGTATSTATLTVVPP",
+    "ptm": 0.4521,
+    "iptm": 0.1538,
+    "confidence_score": 0.5526,
+    "complex_plddt": 0.65,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.575160562992096,
+        "1": 0.15078525245189667
+      },
+      "1": {
+        "0": 0.15379805862903595,
+        "1": 0.9654191136360168
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D014.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D015": {
+    "plddt": 81.1,
+    "plddt_complex": 59.1,
+    "interface_area": 662.7,
+    "interface_contacts": 57,
+    "clashes": 1,
+    "polar_contacts": 6,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 56,
+    "status": "ok",
+    "design_id": "D015",
+    "target_id": "echis_ecarin",
+    "scaffold": "gb1",
+    "pose_id": "echis_ecarin__gb1__03",
+    "sequence": "MGYTLILKGKKYEGSFTVQAENLTEAYEKFKEEAKKYGVEGKWYFDEENRTFEVED",
+    "ptm": 0.4842,
+    "iptm": 0.1018,
+    "confidence_score": 0.4893,
+    "complex_plddt": 0.59,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.5884761810302734,
+        "1": 0.10028959065675735
+      },
+      "1": {
+        "0": 0.1017519012093544,
+        "1": 0.9216962456703186
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D015.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D016": {
+    "plddt": 65.29,
+    "plddt_complex": 52.89,
+    "interface_area": 667.7,
+    "interface_contacts": 68,
+    "clashes": 0,
+    "polar_contacts": 9,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 56,
+    "status": "ok",
+    "design_id": "D016",
+    "target_id": "echis_ecarin",
+    "scaffold": "gb1",
+    "pose_id": "echis_ecarin__gb1__03",
+    "sequence": "MGYTLVLKGKDYEGEFTVQAENLTEAFEKFKEEAEKYGVEGEWYFDESNRTFEVKD",
+    "ptm": 0.4818,
+    "iptm": 0.0895,
+    "confidence_score": 0.4388,
+    "complex_plddt": 0.53,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.5846213102340698,
+        "1": 0.08951371908187866
+      },
+      "1": {
+        "0": 0.08783303201198578,
+        "1": 0.7808454036712646
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D016.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D017": {
+    "plddt": 73.9,
+    "plddt_complex": 57.32,
+    "interface_area": 763.4,
+    "interface_contacts": 67,
+    "clashes": 1,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 56,
+    "status": "ok",
+    "design_id": "D017",
+    "target_id": "echis_ecarin",
+    "scaffold": "gb1",
+    "pose_id": "echis_ecarin__gb1__03",
+    "sequence": "MGYTLVLNGKNKKDSFTVQAENKTEAFKKFAEKAKEIGVEGKWEFDESNKTFSVTD",
+    "ptm": 0.4785,
+    "iptm": 0.096,
+    "confidence_score": 0.4761,
+    "complex_plddt": 0.57,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.5777290463447571,
+        "1": 0.08341678977012634
+      },
+      "1": {
+        "0": 0.0959574282169342,
+        "1": 0.8878571391105652
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D017.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D018": {
+    "plddt": 85.76,
+    "plddt_complex": 62.23,
+    "interface_area": 716.8,
+    "interface_contacts": 68,
+    "clashes": 1,
+    "polar_contacts": 9,
+    "ipsae": 0.0,
+    "n_residues_toxin": 216,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D018",
+    "target_id": "echis_ecarin",
+    "scaffold": "titin_i27",
+    "pose_id": "echis_ecarin__titin_i27__05",
+    "sequence": "SIVARKQLEGVTVTEGETATFTIELDKPGVTGTWSINGTTPEPGARCTLTSTGATHTLTLTGCTTEDTGTVTFTAGTATSTATLTVVPP",
+    "ptm": 0.4835,
+    "iptm": 0.1941,
+    "confidence_score": 0.5415,
+    "complex_plddt": 0.63,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.6028071641921997,
+        "1": 0.17037789523601532
+      },
+      "1": {
+        "0": 0.1941249817609787,
+        "1": 0.9674652814865112
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D018.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D019": {
+    "plddt": 87.64,
+    "plddt_complex": 54.02,
+    "interface_area": 500.4,
+    "interface_contacts": 53,
+    "clashes": 1,
+    "polar_contacts": 5,
+    "ipsae": 0.0,
+    "n_residues_toxin": 120,
+    "n_residues_binder": 57,
+    "status": "ok",
+    "design_id": "D019",
+    "target_id": "echis_pla2",
+    "scaffold": "sh3",
+    "pose_id": "echis_pla2__sh3__01",
+    "sequence": "SPLVRALKDYEAKAPDEVSMKKGDILRLLDDSDPDWWKVRVGDKVGYVPASYVEKLE",
+    "ptm": 0.4146,
+    "iptm": 0.2773,
+    "confidence_score": 0.4872,
+    "complex_plddt": 0.54,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.2562641203403473,
+        "1": 0.15291795134544373
+      },
+      "1": {
+        "0": 0.2772820293903351,
+        "1": 0.9655280709266663
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D019.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D020": {
+    "plddt": 87.55,
+    "plddt_complex": 57.56,
+    "interface_area": 658.9,
+    "interface_contacts": 65,
+    "clashes": 1,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 120,
+    "n_residues_binder": 57,
+    "status": "ok",
+    "design_id": "D020",
+    "target_id": "echis_pla2",
+    "scaffold": "sh3",
+    "pose_id": "echis_pla2__sh3__05",
+    "sequence": "SKLVRALEDYEAQAPDEVSMKKGDILRLLDDSDPDRWLVRVGDETGYVPASKVEVLE",
+    "ptm": 0.4021,
+    "iptm": 0.1572,
+    "confidence_score": 0.4907,
+    "complex_plddt": 0.57,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.2549745440483093,
+        "1": 0.13600650429725647
+      },
+      "1": {
+        "0": 0.15717342495918274,
+        "1": 0.9662726521492004
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D020.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D021": {
+    "plddt": 85.33,
+    "plddt_complex": 57.27,
+    "interface_area": 471.5,
+    "interface_contacts": 45,
+    "clashes": 1,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 120,
+    "n_residues_binder": 57,
+    "status": "ok",
+    "design_id": "D021",
+    "target_id": "echis_pla2",
+    "scaffold": "sh3",
+    "pose_id": "echis_pla2__sh3__05",
+    "sequence": "RPLVLALKDYKAQRPDEVSMKKGDILELLDDSDPEWWKVRVGDKEGYVPASYVKKLT",
+    "ptm": 0.3921,
+    "iptm": 0.1557,
+    "confidence_score": 0.4879,
+    "complex_plddt": 0.57,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.27041685581207275,
+        "1": 0.11878827214241028
+      },
+      "1": {
+        "0": 0.1557133048772812,
+        "1": 0.9702131152153015
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D021.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D022": {
+    "plddt": 84.96,
+    "plddt_complex": 60.22,
+    "interface_area": 606.1,
+    "interface_contacts": 68,
+    "clashes": 1,
+    "polar_contacts": 12,
+    "ipsae": 0.0,
+    "n_residues_toxin": 120,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D022",
+    "target_id": "echis_pla2",
+    "scaffold": "fn3",
+    "pose_id": "echis_pla2__fn3__03",
+    "sequence": "MSLSVVSSTPTSLTIKWDKPKEPVKYYKITYGVKGGTAAAKSFTVPGSENSATITGLTPGTTYTITVEAVTDKGPGPESAPPISIDYTTPL",
+    "ptm": 0.501,
+    "iptm": 0.1999,
+    "confidence_score": 0.5263,
+    "complex_plddt": 0.61,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.4643288552761078,
+        "1": 0.18003709614276886
+      },
+      "1": {
+        "0": 0.19988393783569336,
+        "1": 0.9327194094657898
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D022.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D023": {
+    "plddt": 86.31,
+    "plddt_complex": 64.48,
+    "interface_area": 736.6,
+    "interface_contacts": 66,
+    "clashes": 3,
+    "polar_contacts": 9,
+    "ipsae": 0.0124,
+    "n_residues_toxin": 120,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D023",
+    "target_id": "echis_pla2",
+    "scaffold": "fn3",
+    "pose_id": "echis_pla2__fn3__00",
+    "sequence": "MKLSVVCSTPTSLLIEWDKPDVPVKYYIITYGVTGGTAAPKSFTVPGSENSARITGLTPGTTYTITVKAVTDEGEGPESVPPISITYTTPL",
+    "ptm": 0.5448,
+    "iptm": 0.2426,
+    "confidence_score": 0.5689,
+    "complex_plddt": 0.65,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.5197204351425171,
+        "1": 0.24263843894004822
+      },
+      "1": {
+        "0": 0.23478029668331146,
+        "1": 0.9502316117286682
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D023.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D024": {
+    "plddt": 84.33,
+    "plddt_complex": 58.11,
+    "interface_area": 685.3,
+    "interface_contacts": 72,
+    "clashes": 2,
+    "polar_contacts": 7,
+    "ipsae": 0.0,
+    "n_residues_toxin": 120,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D024",
+    "target_id": "echis_pla2",
+    "scaffold": "fn3",
+    "pose_id": "echis_pla2__fn3__03",
+    "sequence": "MSLSVVASTPTSLVIKWDKPEVPVKHYIITYGVTGGTAPPKSFTVPGSENTATITGLTPGTTYTITVTAVTDKGEGPESAPPISITFTTPL",
+    "ptm": 0.45,
+    "iptm": 0.0886,
+    "confidence_score": 0.4899,
+    "complex_plddt": 0.59,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.34318310022354126,
+        "1": 0.0886107012629509
+      },
+      "1": {
+        "0": 0.08265917003154755,
+        "1": 0.9303529262542725
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D024.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D025": {
+    "plddt": 84.79,
+    "plddt_complex": 60.2,
+    "interface_area": 834.2,
+    "interface_contacts": 74,
+    "clashes": 0,
+    "polar_contacts": 11,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D025",
+    "target_id": "gramineus_pla2",
+    "scaffold": "fn3",
+    "pose_id": "gramineus_pla2__fn3__01",
+    "sequence": "MTLSVTKSTPTSLVISWDKPSVPVKYYIITYGVTGGTAAPKTFTVPGSQNSATITGLTPGTTYTITVTAVTDTGDGPGSVAPVTITYTTPV",
+    "ptm": 0.4722,
+    "iptm": 0.1302,
+    "confidence_score": 0.5136,
+    "complex_plddt": 0.61,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.41237908601760864,
+        "1": 0.13015541434288025
+      },
+      "1": {
+        "0": 0.09714999794960022,
+        "1": 0.934729278087616
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D025.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D026": {
+    "plddt": 86.91,
+    "plddt_complex": 57.65,
+    "interface_area": 742.8,
+    "interface_contacts": 75,
+    "clashes": 2,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D026",
+    "target_id": "gramineus_pla2",
+    "scaffold": "fn3",
+    "pose_id": "gramineus_pla2__fn3__00",
+    "sequence": "MKLSVVSHTPTSLTIKWDKPDVPVKYYTITYGVKGGTAAPKSFTVPGDKNSATITGLTPGTTYTITVTAVTDEGEGPESVPPISTDFTTPK",
+    "ptm": 0.4774,
+    "iptm": 0.1697,
+    "confidence_score": 0.5005,
+    "complex_plddt": 0.58,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.30888962745666504,
+        "1": 0.13378854095935822
+      },
+      "1": {
+        "0": 0.169709250330925,
+        "1": 0.941880464553833
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D026.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D027": {
+    "plddt": 83.84,
+    "plddt_complex": 56.95,
+    "interface_area": 1044.0,
+    "interface_contacts": 102,
+    "clashes": 0,
+    "polar_contacts": 15,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D027",
+    "target_id": "gramineus_pla2",
+    "scaffold": "fn3",
+    "pose_id": "gramineus_pla2__fn3__00",
+    "sequence": "MKLSVVSHSPTSLTIKWDKPPVPVKYYIITYGVKGGTAAPKSFTVPGSENSATITGLTPGTTYTITVRAVTDEGEGPGSAPPISTDFTTPK",
+    "ptm": 0.4723,
+    "iptm": 0.1329,
+    "confidence_score": 0.4864,
+    "complex_plddt": 0.57,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.2725944221019745,
+        "1": 0.1329188495874405
+      },
+      "1": {
+        "0": 0.0939367264509201,
+        "1": 0.92989581823349
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D027.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D028": {
+    "plddt": 77.33,
+    "plddt_complex": 52.83,
+    "interface_area": 881.2,
+    "interface_contacts": 98,
+    "clashes": 1,
+    "polar_contacts": 17,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D028",
+    "target_id": "gramineus_pla2",
+    "scaffold": "titin_i27",
+    "pose_id": "gramineus_pla2__titin_i27__03",
+    "sequence": "SIKAKKQLTGVTVTTGGTATFTITLDDPGLTGTWSINGTTTTPGANCTLTSTGATHTLTLTGCTVADTGTVTFTAGTATSTATLTVTPP",
+    "ptm": 0.4475,
+    "iptm": 0.1138,
+    "confidence_score": 0.4556,
+    "complex_plddt": 0.54,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.29243385791778564,
+        "1": 0.11384959518909454
+      },
+      "1": {
+        "0": 0.10957350581884384,
+        "1": 0.9076690077781677
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D028.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D029": {
+    "plddt": 88.47,
+    "plddt_complex": 58.16,
+    "interface_area": 721.3,
+    "interface_contacts": 71,
+    "clashes": 2,
+    "polar_contacts": 6,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D029",
+    "target_id": "gramineus_pla2",
+    "scaffold": "titin_i27",
+    "pose_id": "gramineus_pla2__titin_i27__03",
+    "sequence": "SIKVKKQLTGVTVTEGETATFTITLDSSGLTGTWTINGTTPTPGARCKLVSTGSTHTLTLTGCTTADTGTVTFTAGSATSTATLTVTPA",
+    "ptm": 0.4756,
+    "iptm": 0.119,
+    "confidence_score": 0.4992,
+    "complex_plddt": 0.59,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.31014761328697205,
+        "1": 0.11901385337114334
+      },
+      "1": {
+        "0": 0.08042657375335693,
+        "1": 0.9682905077934265
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D029.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D030": {
+    "plddt": 85.01,
+    "plddt_complex": 56.51,
+    "interface_area": 839.2,
+    "interface_contacts": 86,
+    "clashes": 1,
+    "polar_contacts": 12,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 89,
+    "status": "ok",
+    "design_id": "D030",
+    "target_id": "gramineus_pla2",
+    "scaffold": "titin_i27",
+    "pose_id": "gramineus_pla2__titin_i27__02",
+    "sequence": "SIKAKKQLTGVTVTEGETATFTITLTSPGVTGTWSINGTTPAPDERCQLTSTGATHTLTLPGCTTEDTGTVTFTAGTATSTATLTVVPP",
+    "ptm": 0.4767,
+    "iptm": 0.1415,
+    "confidence_score": 0.4893,
+    "complex_plddt": 0.58,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.5683575868606567,
+        "1": 0.14154917001724243
+      },
+      "1": {
+        "0": 0.11189330369234085,
+        "1": 0.9540250301361084
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D030.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D031": {
+    "plddt": 71.34,
+    "plddt_complex": 47.91,
+    "interface_area": 1056.9,
+    "interface_contacts": 85,
+    "clashes": 1,
+    "polar_contacts": 6,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 58,
+    "status": "ok",
+    "design_id": "D031",
+    "target_id": "gramineus_pla2",
+    "scaffold": "zdomain",
+    "pose_id": "gramineus_pla2__zdomain__04",
+    "sequence": "SSSGFTLAQLEARAAIEALPNLTPAQREAFLEGLRADPARSPALLAAALALNAANAPP",
+    "ptm": 0.385,
+    "iptm": 0.2218,
+    "confidence_score": 0.4311,
+    "complex_plddt": 0.48,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.24817971885204315,
+        "1": 0.13270273804664612
+      },
+      "1": {
+        "0": 0.22181002795696259,
+        "1": 0.9158039689064026
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D031.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D032": {
+    "plddt": 74.23,
+    "plddt_complex": 49.7,
+    "interface_area": 696.1,
+    "interface_contacts": 52,
+    "clashes": 1,
+    "polar_contacts": 4,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 58,
+    "status": "ok",
+    "design_id": "D032",
+    "target_id": "gramineus_pla2",
+    "scaffold": "zdomain",
+    "pose_id": "gramineus_pla2__zdomain__04",
+    "sequence": "SLSDFTLEQLKALQAIQALPNLTPEQKAAFIAGLRADPSRSAELLAQAQALNEATGPP",
+    "ptm": 0.374,
+    "iptm": 0.167,
+    "confidence_score": 0.436,
+    "complex_plddt": 0.5,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.26168563961982727,
+        "1": 0.12157332897186279
+      },
+      "1": {
+        "0": 0.1669788658618927,
+        "1": 0.9160925149917603
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D032.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D033": {
+    "plddt": 74.89,
+    "plddt_complex": 52.87,
+    "interface_area": 1387.9,
+    "interface_contacts": 120,
+    "clashes": 2,
+    "polar_contacts": 12,
+    "ipsae": 0.0,
+    "n_residues_toxin": 122,
+    "n_residues_binder": 58,
+    "status": "ok",
+    "design_id": "D033",
+    "target_id": "gramineus_pla2",
+    "scaffold": "zdomain",
+    "pose_id": "gramineus_pla2__zdomain__04",
+    "sequence": "SLSKFTLEQLKALEAILALPNLTPEERERFIKGLEENPEKSQELLEEALAYNAANGPP",
+    "ptm": 0.3925,
+    "iptm": 0.1861,
+    "confidence_score": 0.462,
+    "complex_plddt": 0.53,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.27825605869293213,
+        "1": 0.13829639554023743
+      },
+      "1": {
+        "0": 0.18613587319850922,
+        "1": 0.9270620346069336
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D033.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D034": {
+    "plddt": 89.96,
+    "plddt_complex": 61.75,
+    "interface_area": 599.5,
+    "interface_contacts": 56,
+    "clashes": 0,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 57,
+    "status": "ok",
+    "design_id": "D034",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "sh3",
+    "pose_id": "gramineus_disintegrin__sh3__02",
+    "sequence": "MPRVLALEDYEAQAPDEVSMRKGDILRLLDDSDPDRWRVRVGDEEGWVPASKVRLLE",
+    "ptm": 0.4707,
+    "iptm": 0.0982,
+    "confidence_score": 0.4991,
+    "complex_plddt": 0.6,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.27659907937049866,
+        "1": 0.09817825257778168
+      },
+      "1": {
+        "0": 0.07407999038696289,
+        "1": 0.9556542038917542
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D034.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D035": {
+    "plddt": 88.48,
+    "plddt_complex": 62.56,
+    "interface_area": 894.0,
+    "interface_contacts": 88,
+    "clashes": 0,
+    "polar_contacts": 12,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 57,
+    "status": "ok",
+    "design_id": "D035",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "sh3",
+    "pose_id": "gramineus_disintegrin__sh3__02",
+    "sequence": "MTRVLALEDYTATAPDEVSMKKGDVLQLLDDSHPDWWRVRVGDREGWVPARYVEVLR",
+    "ptm": 0.5125,
+    "iptm": 0.3134,
+    "confidence_score": 0.5505,
+    "complex_plddt": 0.61,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.21300581097602844,
+        "1": 0.16138099133968353
+      },
+      "1": {
+        "0": 0.31342923641204834,
+        "1": 0.9622386693954468
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D035.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D036": {
+    "plddt": 88.78,
+    "plddt_complex": 60.9,
+    "interface_area": 589.3,
+    "interface_contacts": 60,
+    "clashes": 2,
+    "polar_contacts": 9,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 57,
+    "status": "ok",
+    "design_id": "D036",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "sh3",
+    "pose_id": "gramineus_disintegrin__sh3__02",
+    "sequence": "MTRVLALEDYEAQAPDEVSMKKGDVLQLLDDSDPEWWRVRVGDREGLVPASYVEVLE",
+    "ptm": 0.4887,
+    "iptm": 0.1199,
+    "confidence_score": 0.5,
+    "complex_plddt": 0.59,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.19779524207115173,
+        "1": 0.11992800980806351
+      },
+      "1": {
+        "0": 0.06797217577695847,
+        "1": 0.9639080762863159
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D036.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D037": {
+    "plddt": 84.99,
+    "plddt_complex": 64.79,
+    "interface_area": 557.8,
+    "interface_contacts": 45,
+    "clashes": 1,
+    "polar_contacts": 2,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D037",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "fn3",
+    "pose_id": "gramineus_disintegrin__fn3__05",
+    "sequence": "MSLHVVSSTPTSLVIEWDKPPVPVDHYIITYGVAGGTEAPKSFTVPGSQNSATITGLTPGTTYKITVTAVTADGSGPGSAPPVSILYTTPL",
+    "ptm": 0.5862,
+    "iptm": 0.1736,
+    "confidence_score": 0.5474,
+    "complex_plddt": 0.64,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.4048103392124176,
+        "1": 0.17361244559288025
+      },
+      "1": {
+        "0": 0.1319865584373474,
+        "1": 0.9228229522705078
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D037.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D038": {
+    "plddt": 90.77,
+    "plddt_complex": 65.84,
+    "interface_area": 780.4,
+    "interface_contacts": 79,
+    "clashes": 2,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 76,
+    "status": "ok",
+    "design_id": "D038",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "ubiquitin",
+    "pose_id": "gramineus_disintegrin__ubiquitin__01",
+    "sequence": "MRIYVKTEDGKTITLLVEPSDTIAKVKEKIQEKTGIPPEEQKLIYKGEVLEDDKTLADYNIEEESTLELKLVPKGG",
+    "ptm": 0.5463,
+    "iptm": 0.1239,
+    "confidence_score": 0.5377,
+    "complex_plddt": 0.64,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.2239360809326172,
+        "1": 0.12385784834623337
+      },
+      "1": {
+        "0": 0.10316430032253265,
+        "1": 0.9567720293998718
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D038.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D039": {
+    "plddt": 87.7,
+    "plddt_complex": 65.37,
+    "interface_area": 733.3,
+    "interface_contacts": 72,
+    "clashes": 1,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D039",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "fn3",
+    "pose_id": "gramineus_disintegrin__fn3__00",
+    "sequence": "MDLRVVSSTPTSLVIEWDKPDVPVEYYVITYGVTGGTAAPKSFTVPGTENSATITGLTPGTTYTITVTAVTADGLGPDSVPPVSITYTTPL",
+    "ptm": 0.5819,
+    "iptm": 0.1336,
+    "confidence_score": 0.5449,
+    "complex_plddt": 0.65,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.21743299067020416,
+        "1": 0.13359571993350983
+      },
+      "1": {
+        "0": 0.08549918234348297,
+        "1": 0.9457213878631592
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D039.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D040": {
+    "plddt": 88.46,
+    "plddt_complex": 64.97,
+    "interface_area": 729.3,
+    "interface_contacts": 78,
+    "clashes": 1,
+    "polar_contacts": 13,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 76,
+    "status": "ok",
+    "design_id": "D040",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "ubiquitin",
+    "pose_id": "gramineus_disintegrin__ubiquitin__01",
+    "sequence": "MRIYVETEDGTTITLLVEPTDTIAEVKKKIEEKTGIPPEEQVLIYNGKVLEDDKTLADYDIKEGSTLKLVLKPKGG",
+    "ptm": 0.5419,
+    "iptm": 0.1245,
+    "confidence_score": 0.5321,
+    "complex_plddt": 0.63,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.2474215030670166,
+        "1": 0.12445034086704254
+      },
+      "1": {
+        "0": 0.07469423860311508,
+        "1": 0.9475764036178589
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D040.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D041": {
+    "plddt": 86.73,
+    "plddt_complex": 64.87,
+    "interface_area": 904.0,
+    "interface_contacts": 89,
+    "clashes": 1,
+    "polar_contacts": 8,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 91,
+    "status": "ok",
+    "design_id": "D041",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "fn3",
+    "pose_id": "gramineus_disintegrin__fn3__05",
+    "sequence": "MSLHVVSSTPTSLTIEWDKPPVPVKYYVITYGVTGGSAPAKSFTVPGSENSATITGLTPGTTYTITVTAVTDEGEGPGSVPPVSITYTTPL",
+    "ptm": 0.5736,
+    "iptm": 0.1412,
+    "confidence_score": 0.5427,
+    "complex_plddt": 0.64,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.22527457773685455,
+        "1": 0.14117351174354553
+      },
+      "1": {
+        "0": 0.10372979193925858,
+        "1": 0.9250778555870056
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D041.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D042": {
+    "plddt": 91.02,
+    "plddt_complex": 65.88,
+    "interface_area": 607.0,
+    "interface_contacts": 51,
+    "clashes": 0,
+    "polar_contacts": 10,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 76,
+    "status": "ok",
+    "design_id": "D042",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "ubiquitin",
+    "pose_id": "gramineus_disintegrin__ubiquitin__01",
+    "sequence": "MRIYVKREDGTTITLLVKPTDTIAEVKKKIQEKTGIPPEEQVLIYNGKELKDDKTLADYDIKEGSTLELKLKPSGG",
+    "ptm": 0.5393,
+    "iptm": 0.1178,
+    "confidence_score": 0.5363,
+    "complex_plddt": 0.64,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.2499314695596695,
+        "1": 0.11782045662403107
+      },
+      "1": {
+        "0": 0.07185479998588562,
+        "1": 0.9495697021484375
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D042.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  },
+  "D043": {
+    "plddt": 78.02,
+    "plddt_complex": 56.13,
+    "interface_area": 896.9,
+    "interface_contacts": 95,
+    "clashes": 2,
+    "polar_contacts": 11,
+    "ipsae": 0.0,
+    "n_residues_toxin": 73,
+    "n_residues_binder": 56,
+    "status": "ok",
+    "design_id": "D043",
+    "target_id": "gramineus_disintegrin",
+    "scaffold": "gb1",
+    "pose_id": "gramineus_disintegrin__gb1__04",
+    "sequence": "EGYRLILKGKNYEGSFTVEAENLEEAFEKFKEKAKEIGVEGKYYFDEENKTFSVED",
+    "ptm": 0.4329,
+    "iptm": 0.117,
+    "confidence_score": 0.4615,
+    "complex_plddt": 0.55,
+    "pair_chains_iptm": {
+      "0": {
+        "0": 0.18840377032756805,
+        "1": 0.09904234856367111
+      },
+      "1": {
+        "0": 0.11698111891746521,
+        "1": 0.8704638481140137
+      }
+    },
+    "complex_path": "runs/2026-11-29/complexes/D043.pdb",
+    "model": "boltz-2",
+    "ipsae_method": "Dunbrack 2025, cutoff 10 A, max directional"
+  }
+}

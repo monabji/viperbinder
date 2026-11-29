@@ -1,0 +1,1 @@
+window.VB_API = "";

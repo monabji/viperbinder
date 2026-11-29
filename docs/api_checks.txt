@@ -1,0 +1,24 @@
+== GET /health
+{"status":"ok","generated_utc":"2026-11-29T08:15:33Z","candidates":30,"storage":"memory"}
+== GET /targets (summary)
+3 species 5 targets
+  daboia_pla2 5
+  echis_ecarin 6
+  echis_pla2 6
+  gramineus_pla2 5
+  gramineus_disintegrin 8
+== GET /candidates?target=daboia_pla2&sort=binding&limit=3
+count 5
+  VB-003 daboia_pla2 {'binding': 0.5575, 'stability': 0.7463, 'coverage': 0.0}
+  VB-007 daboia_pla2 {'binding': 0.5086, 'stability': 0.6526, 'coverage': 0.0}
+  VB-022 daboia_pla2 {'binding': 0.4166, 'stability': 0.5856, 'coverage': 0.0}
+== GET /candidate/VB-003
+VB-003 daboia_pla2 8 matrix columns
+== POST /shortlist
+{"id":"ZghbR9D6bIo","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:15:58Z","storage":"memory"}
+== GET /shortlist/ZghbR9D6bIo
+{"id":"ZghbR9D6bIo","candidate_ids":["VB-001","VB-002","VB-003"],"created_at":"2026-11-29T08:15:58Z","storage":"memory"}
+== invalid target
+404
+== unknown shortlist
+404
